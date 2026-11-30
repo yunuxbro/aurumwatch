@@ -3,203 +3,203 @@
   "model": "standardized ridge regression",
   "target": "forward 7-market-observation log return of the synthetic 22K LKR/8g gold-and-FX benchmark",
   "horizon_market_observations": 7,
-  "market_as_of_date": "2026-11-27",
-  "latest_benchmark_lkr_per_8g": 287142.78646358213,
-  "forecast_log_return": 0.004785280531755281,
-  "forecast_change_percent": 0.47967482714594833,
-  "forecast_lkr_per_8g": 288520.13812821335,
+  "market_as_of_date": "2026-11-30",
+  "latest_benchmark_lkr_per_8g": 287206.7277752273,
+  "forecast_log_return": 0.007712198936792505,
+  "forecast_change_percent": 0.7742014541685993,
+  "forecast_lkr_per_8g": 289430.28643813316,
   "validation_error_band_percent": [
-    -3.2215367890021662,
-    3.862092405502815
+    -3.2285731772724535,
+    3.8685699820606434
   ],
   "validation_error_band_method": "empirical 10th-90th percentile residuals; descriptive, not guaranteed coverage",
   "selected_alpha": 100.0,
   "validation_tuning": [
     {
       "alpha": 0.01,
-      "mae_bps": 219.5610325300871
+      "mae_bps": 219.1591568450463
     },
     {
       "alpha": 0.1,
-      "mae_bps": 219.56004104447567
+      "mae_bps": 219.15824668914667
     },
     {
       "alpha": 1.0,
-      "mae_bps": 219.54973282616413
+      "mae_bps": 219.14872485186004
     },
     {
       "alpha": 10.0,
-      "mae_bps": 219.43003615182363
+      "mae_bps": 219.03493557592154
     },
     {
       "alpha": 100.0,
-      "mae_bps": 218.60331227676326
+      "mae_bps": 218.22228628737525
     }
   ],
   "test_metrics": {
     "ridge": {
-      "mae_bps": 320.5917369501057,
-      "rmse_bps": 424.30231497314367,
-      "directional_accuracy": 0.5261958997722096
+      "mae_bps": 321.23406658976666,
+      "rmse_bps": 425.474023154186,
+      "directional_accuracy": 0.5284738041002278
     },
     "no_change_baseline": {
-      "mae_bps": 311.6419691066119,
-      "rmse_bps": 411.31205808283863,
+      "mae_bps": 312.13567291447214,
+      "rmse_bps": 412.0065495302033,
       "directional_accuracy": 0.0
     },
-    "mae_difference_ridge_minus_baseline_bps": 8.949767843493817,
+    "mae_difference_ridge_minus_baseline_bps": 9.098393675294517,
     "paired_block_bootstrap_95ci_mae_difference_bps": [
-      -6.060390745721649,
-      21.786456723690392
+      -6.656326214714514,
+      23.294496861521782
     ],
     "ridge_beats_baseline_mae": false
   },
   "evaluation": {
-    "source_rows": 2990,
+    "source_rows": 2991,
     "excluded_invalid_or_duplicate_rows": 0,
-    "labeled_samples": 2923,
+    "labeled_samples": 2924,
     "train_samples": 2039,
-    "validation_samples": 431,
+    "validation_samples": 432,
     "test_samples": 439,
     "train_end_date": "2023-05-12",
     "validation_start_date": "2023-05-24",
-    "validation_end_date": "2025-02-07",
-    "test_start_date": "2025-02-20",
-    "test_end_date": "2026-11-17",
+    "validation_end_date": "2025-02-10",
+    "test_start_date": "2025-02-21",
+    "test_end_date": "2026-11-18",
     "target_embargo_market_observations": 7
   },
   "feature_weights": [
     {
       "feature": "fx_return_mean_20",
-      "standardized_coefficient": 0.004753610776508587
+      "standardized_coefficient": 0.004756716108910063
     },
     {
       "feature": "benchmark_return_volatility_60",
-      "standardized_coefficient": -0.004051745004160686
+      "standardized_coefficient": -0.004051214751264884
     },
     {
       "feature": "gold_return_volatility_20",
-      "standardized_coefficient": 0.003312217968411823
+      "standardized_coefficient": 0.0032790320471736242
     },
     {
       "feature": "fx_return_volatility_60",
-      "standardized_coefficient": 0.0022869830446305747
+      "standardized_coefficient": 0.002315107554074955
     },
     {
       "feature": "gold_return_volatility_5",
-      "standardized_coefficient": 0.002260884077759064
-    },
-    {
-      "feature": "benchmark_return_volatility_5",
-      "standardized_coefficient": -0.0020639521768416264
+      "standardized_coefficient": 0.0022026990794376377
     },
     {
       "feature": "benchmark_return_mean_20",
-      "standardized_coefficient": 0.0020598979593323585
+      "standardized_coefficient": 0.00205903803568909
+    },
+    {
+      "feature": "benchmark_return_volatility_5",
+      "standardized_coefficient": -0.0019597930136610905
     },
     {
       "feature": "fx_return_volatility_5",
-      "standardized_coefficient": 0.001509862186621629
+      "standardized_coefficient": 0.0014580083863610224
     },
     {
       "feature": "gold_return_mean_20",
-      "standardized_coefficient": -0.0014185855315424632
+      "standardized_coefficient": -0.0014186721622158195
     },
     {
       "feature": "fx_return_lag_0",
-      "standardized_coefficient": -0.001317785269815518
+      "standardized_coefficient": -0.0013010638676709387
     },
     {
       "feature": "fx_return_volatility_20",
-      "standardized_coefficient": -0.0011199357929311438
+      "standardized_coefficient": -0.001144526896466988
     },
     {
       "feature": "fx_return_mean_60",
-      "standardized_coefficient": -0.000988889805845683
+      "standardized_coefficient": -0.0010023207036895714
     },
     {
       "feature": "gold_return_mean_5",
-      "standardized_coefficient": -0.0009758623354704602
+      "standardized_coefficient": -0.0009413021183944277
     },
     {
       "feature": "benchmark_return_lag_0",
-      "standardized_coefficient": -0.0007908464136524301
+      "standardized_coefficient": -0.0007964982775976003
     },
     {
       "feature": "fx_return_mean_5",
-      "standardized_coefficient": 0.000678743484815654
+      "standardized_coefficient": 0.0006539898303580932
     },
     {
       "feature": "benchmark_return_mean_60",
-      "standardized_coefficient": -0.000589981912446033
+      "standardized_coefficient": -0.0005709720546258002
     },
     {
       "feature": "fx_return_lag_9",
-      "standardized_coefficient": -0.0005846441198449852
+      "standardized_coefficient": -0.0005667975938932158
     },
     {
       "feature": "gold_return_volatility_60",
-      "standardized_coefficient": -0.0005224093735122815
+      "standardized_coefficient": -0.000515115130604542
     },
     {
       "feature": "gold_return_lag_9",
-      "standardized_coefficient": 0.0005184779338048075
+      "standardized_coefficient": 0.0004878955805688386
     },
     {
       "feature": "benchmark_return_mean_5",
-      "standardized_coefficient": -0.0004535922342504499
+      "standardized_coefficient": -0.0004386662874098175
     },
     {
       "feature": "gold_return_lag_4",
-      "standardized_coefficient": 0.00033381717301792153
-    },
-    {
-      "feature": "fx_return_lag_1",
-      "standardized_coefficient": -0.00029049919364983103
+      "standardized_coefficient": 0.0003250051507091081
     },
     {
       "feature": "gold_return_mean_60",
-      "standardized_coefficient": 0.0002449204957081444
+      "standardized_coefficient": 0.00028334664406722275
+    },
+    {
+      "feature": "fx_return_lag_1",
+      "standardized_coefficient": -0.00027906157715787595
     },
     {
       "feature": "benchmark_return_lag_4",
-      "standardized_coefficient": 0.00021406527449096204
+      "standardized_coefficient": 0.00020982663959061052
     },
     {
       "feature": "gold_return_lag_2",
-      "standardized_coefficient": -0.00016719966551849061
-    },
-    {
-      "feature": "gold_return_lag_1",
-      "standardized_coefficient": 0.00011001121649060406
+      "standardized_coefficient": -0.00018997205043127144
     },
     {
       "feature": "benchmark_return_lag_2",
-      "standardized_coefficient": -0.00010906978280101445
+      "standardized_coefficient": -0.0001129202055641923
     },
     {
       "feature": "fx_return_lag_4",
-      "standardized_coefficient": -0.00010637686752484151
+      "standardized_coefficient": -0.00010161353252627232
     },
     {
-      "feature": "benchmark_return_lag_9",
-      "standardized_coefficient": 8.600025005530131e-05
+      "feature": "gold_return_lag_1",
+      "standardized_coefficient": 9.566774644588669e-05
     },
     {
       "feature": "benchmark_return_lag_1",
-      "standardized_coefficient": -7.99686184037334e-05
+      "standardized_coefficient": -8.513190492778835e-05
     },
     {
       "feature": "fx_return_lag_2",
-      "standardized_coefficient": 5.031631757060959e-05
+      "standardized_coefficient": 7.585848915857658e-05
     },
     {
-      "feature": "benchmark_return_volatility_20",
-      "standardized_coefficient": 3.004289407591695e-05
+      "feature": "benchmark_return_lag_9",
+      "standardized_coefficient": 7.02641242465658e-05
     },
     {
       "feature": "gold_return_lag_0",
-      "standardized_coefficient": -1.6645250462874105e-05
+      "standardized_coefficient": -3.633463872278857e-05
+    },
+    {
+      "feature": "benchmark_return_volatility_20",
+      "standardized_coefficient": 6.784804961704395e-06
     }
   ],
   "assumptions": [
