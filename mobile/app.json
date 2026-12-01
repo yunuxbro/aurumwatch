@@ -34,6 +34,13 @@
       "expo-font"
     ],
     "scheme": "aurumwatch",
-    "backgroundColor": "#090806"
+    "backgroundColor": "#090806",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0
+    }
   }
 }
