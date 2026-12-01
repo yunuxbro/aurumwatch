@@ -1,0 +1,13 @@
+# Only the Next.js app in web/ is deployed; the Python pipeline runs in GitHub Actions.
+/.venv
+/.git
+/.github
+/data
+/docs
+/scripts
+/src
+/tests
+*.pdf
+web/node_modules
+web/.next
+web/.env*

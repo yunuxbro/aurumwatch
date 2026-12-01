@@ -10,3 +10,4 @@ data/logs/
 web/public/cad/
 data/raw/*_yfinance_*.csv
 data/raw/lankabizz_gold_*.csv
+.vercel
