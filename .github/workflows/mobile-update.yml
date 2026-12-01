@@ -54,7 +54,7 @@ jobs:
         run: npm ci
       - name: Publish over-the-air update
         if: steps.token.outputs.ready == 'true' && github.event_name == 'push'
-        run: eas update --channel production --message "${{ github.event.head_commit.message }}" --non-interactive
+        run: eas update --channel production --environment production --message "${{ github.event.head_commit.message }}" --non-interactive
       - name: Build APK in Expo's cloud
         if: steps.token.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.build_apk
         run: eas build --platform android --profile preview --non-interactive --wait --json > build.json
