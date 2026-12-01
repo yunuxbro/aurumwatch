@@ -1,46 +1,81 @@
 {
-  "status": "failed",
-  "started_at": "2026-11-26T04:31:55+00:00",
-  "finished_at": "2026-11-26T04:33:56+00:00",
-  "duration_seconds": 121.4,
-  "last_success_at": "2026-11-20T08:59:08+00:00",
-  "error": "world_gold: RuntimeError: World gold refresh failed for Stooq and Yahoo Finance: 404 Client Error: Not Found for url: https://stooq.com/q/d/l/?s=xauusd&i=d; Yahoo Finance returned no gold-futures closing prices",
+  "status": "success",
+  "started_at": "2026-12-01T05:53:49+00:00",
+  "finished_at": "2026-12-01T05:54:59+00:00",
+  "duration_seconds": 69.9,
+  "last_success_at": "2026-12-01T05:54:59+00:00",
+  "error": null,
   "warnings": [],
   "steps": [
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-11-26T04:31:55+00:00",
+      "started_at": "2026-12-01T05:53:49+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
-      "status": "failed",
-      "started_at": "2026-11-26T04:31:56+00:00",
-      "return_code": 1,
-      "error": "RuntimeError: World gold refresh failed for Stooq and Yahoo Finance: 404 Client Error: Not Found for url: https://stooq.com/q/d/l/?s=xauusd&i=d; Yahoo Finance returned no gold-futures closing prices"
+      "status": "success",
+      "started_at": "2026-12-01T05:53:51+00:00",
+      "return_code": 0,
+      "error": null
+    },
+    {
+      "name": "usd_lkr",
+      "status": "success",
+      "started_at": "2026-12-01T05:53:58+00:00",
+      "return_code": 0,
+      "error": null
+    },
+    {
+      "name": "dealer_prices",
+      "status": "success",
+      "started_at": "2026-12-01T05:54:04+00:00",
+      "return_code": 0,
+      "error": null
+    },
+    {
+      "name": "backtest",
+      "status": "success",
+      "started_at": "2026-12-01T05:54:11+00:00",
+      "return_code": 0,
+      "error": null
+    },
+    {
+      "name": "market_model",
+      "status": "success",
+      "started_at": "2026-12-01T05:54:17+00:00",
+      "return_code": 0,
+      "error": null
+    },
+    {
+      "name": "export",
+      "status": "success",
+      "started_at": "2026-12-01T05:54:54+00:00",
+      "return_code": 0,
+      "error": null
     }
   ],
   "data": {
     "world_gold": {
-      "latest_date": "2026-11-25",
-      "age_days": 1,
-      "rows": 2996,
+      "latest_date": "2026-12-01",
+      "age_days": 0,
+      "rows": 3000,
       "freshness": {
         "status": "current",
-        "working_days_old": 1,
+        "working_days_old": 0,
         "max_working_days": 5
       },
       "source": "futures proxy (GC=F), not spot"
     },
     "usdlkr": {
-      "latest_date": "2026-11-25",
-      "age_days": 1,
-      "rows": 3102,
+      "latest_date": "2026-12-01",
+      "age_days": 0,
+      "rows": 3107,
       "freshness": {
         "status": "current",
-        "working_days_old": 1,
+        "working_days_old": 0,
         "max_working_days": 5
       },
       "source": "Yahoo Finance LKR=X fallback",
@@ -48,25 +83,25 @@
     },
     "pettah": {
       "latest_date": "2026-05-06",
-      "age_days": 204,
+      "age_days": 209,
       "rows": 14,
       "freshness": {
         "status": "stale",
-        "working_days_old": 146,
+        "working_days_old": 149,
         "max_working_days": 3
       },
       "source": "Pettah press archive (Ada Derana and The Morning)"
     },
     "dealer_quotes": {
-      "latest_date": "2026-11-25",
-      "age_days": 1,
-      "observed_at": "2026-11-25T04:23:00+00:00",
-      "fetched_at": "2026-11-25T06:46:02+00:00",
+      "latest_date": "2026-12-01",
+      "age_days": 0,
+      "observed_at": "2026-12-01T04:25:00+00:00",
+      "fetched_at": "2026-12-01T05:54:11+00:00",
       "rows": 51,
       "source": "Published Sri Lankan dealer feed",
       "freshness": {
         "status": "current",
-        "working_days_old": 1,
+        "working_days_old": 0,
         "max_working_days": 3
       }
     }

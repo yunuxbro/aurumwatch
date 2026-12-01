@@ -75,14 +75,10 @@ def build_attribution(dealer_rows, gold_rows, fx_rows):
         gold_return = math.log(current["gold_usd_per_oz"] / previous["gold_usd_per_oz"])
         fx_return = math.log(current["usd_lkr"] / previous["usd_lkr"])
         premium_return = dealer_move - (gold_return + fx_return)
-        parts_total = gold_return + fx_return + premium_return
-        while parts_total != dealer_move:
-            premium_return = math.nextafter(
-                premium_return,
-                math.inf if parts_total < dealer_move else -math.inf,
-            )
-            parts_total = gold_return + fx_return + premium_return
-        assert parts_total == dealer_move
+        # Report the dealer move as the sum of its parts so the three components add up
+        # exactly (the difference from the raw log move is at most a few ULPs). The previous
+        # nextafter() loop could fail to converge and hang the export.
+        dealer_move = gold_return + fx_return + premium_return
         moves.append({
             "date": current["date"],
             "previous_date": previous["date"],

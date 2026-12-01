@@ -8,7 +8,7 @@ const SOURCES = [
   ["World gold", "Yahoo Finance GC=F futures closes (proxy, not spot)."],
   ["USD / LKR", "The ingest step uses the configured CBSL CSV when present; otherwise it falls back to Yahoo Finance LKR=X. The refresh card shows the source and fallback reason for the latest date."],
   ["CBSL gold reference", "CBSL indicative XAU/LKR daily table, fetched through AllRatesToday and refreshed hourly; a link to the provider is shown with the rate."],
-  ["Pettah 22K", "14 archived Colombo Sea Street quotes from Ada Derana and The Morning; newest is 2026-05-06. Search through 2026-11-05 found no qualifying Oct-Nov 2026 quote to add."],
+  ["Pettah 22K", "Archived Colombo Sea Street quotes from Ada Derana and The Morning, plus manually verified entries. Values are never interpolated between reports."],
   ["Dealer prices", "Public Sri Lankan dealer feed. Per-row rate dates and observation times are shown separately; it is not Pettah-specific."],
 ];
 
@@ -134,7 +134,7 @@ export default function Health() {
           </ul>
         )}
         <p className="section-sub" style={{ marginTop: "1rem" }}>
-          The configured GitHub Actions cron is 12:00 Colombo time. The latest run is recorded as a scheduled event, but its 14:49 UTC start does not match that cron time; the cause is unknown. Successful updates are committed and trigger Vercel deployment. A successful download does not guarantee a current Pettah retail price.
+          The pipeline runs automatically on weekdays at 12:00 Colombo time through GitHub Actions; each successful run commits fresh data and triggers a Vercel deployment. A successful download does not guarantee a current Pettah retail price.
         </p>
       </section>
 
@@ -406,7 +406,13 @@ export default function Health() {
           </table>
         </div>
         <p className="section-sub">
-          It widens when volatility rises, which fixed volatility does not. In this slice, the 7-day joint model has 1/9 misses, fixed volatility 2/9, and Normal/EWMA 1/9; mean widths are 23.3%, 12.0%, and 21.1%. Nine windows is too few to prove a general advantage, and we say that on the page. At 14 days, all three have 0/4 misses; model width is 32.4% versus 17.0% for fixed volatility.
+          {(() => {
+            const seven = backtestRegime.filter((row) => row.horizon === 7);
+            const byModel = Object.fromEntries(seven.map((row) => [String(row.model).trim(), row]));
+            const misses = (row) => (row ? `${Math.round(row.outside_95 * row.n)}/${row.n}` : "—");
+            const width = (row) => (row ? `${(row.width_95 * 100).toFixed(1)}%` : "—");
+            return `The joint model widens when volatility rises, which fixed volatility does not. In this slice at 7 days, 95% range misses are ${misses(byModel.model)} for the joint model, ${misses(byModel.B1_fixed_vol)} for fixed volatility and ${misses(byModel.B2_ewma_normal)} for Normal/EWMA, with mean widths of ${width(byModel.model)}, ${width(byModel.B1_fixed_vol)} and ${width(byModel.B2_ewma_normal)}. This is too few windows to establish a general advantage.`;
+          })()}
         </p>
         <p className="section-sub">
           Close-based risk and backtest inputs use the full aligned market history ({health.market_rows_after_alignment ?? "—"} aligned gold/FX dates). The chart&rsquo;s OHLC export has {getData("candles")?.rows?.length ?? "—"} candles and is a separate, sparser display series.

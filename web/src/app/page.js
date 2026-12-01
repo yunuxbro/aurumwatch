@@ -249,7 +249,7 @@ export default function Home() {
                 <p className="panel-sub">
                   Premium level: {pct(Math.expm1(latestDealerObservation.dealer_premium))} above the world equivalent.
                   {dealerMove.world_log_return > 0.02 && dealerMove.dealer_premium_log_return < 0
-                    ? " Dealers repriced with a lag after the roughly 2.8% world-gold rise, so the premium narrowed."
+                    ? ` Dealers repriced with a lag after the roughly ${pct(Math.expm1(dealerMove.world_log_return))} world-gold rise, so the premium narrowed.`
                     : ""}
                 </p>
               )}
