@@ -129,7 +129,7 @@ export default function JewellerCalculator({
             </p>
           </div>
         </div>
-        <span className="badge badge-gold">OUTPUT 2</span>
+        <span className="badge badge-gold">Simulator</span>
       </div>
 
       <div className="calculator-body" style={{ ...s.body, display: "grid", gridTemplateColumns: "1fr", gap: "1.5rem" }}>
@@ -316,7 +316,7 @@ export default function JewellerCalculator({
             {f ? <div className="card-inset" style={{ padding: "1rem" }}>
               <p style={{ fontSize: "0.75rem", fontWeight: 600, color: "var(--text-secondary)",
                 marginBottom: "0.75rem", textTransform: "uppercase", letterSpacing: "0.05em" }}>
-                {horizon}-Day Backend risk range
+                {horizon}-day risk range
               </p>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: "0.5rem" }}>
                 {[
@@ -369,7 +369,7 @@ export default function JewellerCalculator({
                   </div>
                 ))}
               </div>
-            </div> : <p className="section-sub">The backend risk range is unavailable for this horizon.</p>}
+            </div> : <p className="section-sub">The risk range is unavailable for this horizon.</p>}
           </div>
         </div>
 

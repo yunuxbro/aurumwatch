@@ -22,7 +22,10 @@ export default function DealerKaratSummary({ items = [] }) {
     const shop = item.institution;
     if (!grouped.has(shop)) grouped.set(shop, { shop, prices: new Map() });
     const values = grouped.get(shop).prices.get(Number(item.karat)) || [];
-    values.push({ price, side: item.side, date: item.rate_date });
+    // Shops often publish the same rate per gram and per 8 g; show each normalized price once.
+    const duplicate = values.some((quote) =>
+      quote.side === item.side && quote.date === item.rate_date && Math.abs(quote.price - price) < 1);
+    if (!duplicate) values.push({ price, side: item.side, date: item.rate_date });
     grouped.get(shop).prices.set(Number(item.karat), values);
   });
   const shops = [...grouped.values()].sort((a, b) => a.shop.localeCompare(b.shop));

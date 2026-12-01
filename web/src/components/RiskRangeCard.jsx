@@ -2,7 +2,7 @@ import { lkr } from "@/lib/format";
 
 const LEVELS = [1, 5, 25, 50, 75, 95, 99];
 
-export default function RiskRangeCard({ risk, title = "Stock Risk range" }) {
+export default function RiskRangeCard({ risk, title = "Stock risk range" }) {
   return (
     <section className="card panel">
       <div className="section-header">

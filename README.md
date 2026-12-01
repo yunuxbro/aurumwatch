@@ -37,6 +37,56 @@ Python ingesters validate dated source observations and store them in SQLite.
 The analytics and export steps write JSON snapshots to `web/public/data`, which
 the Next.js pages read. The browser does not fill missing market observations.
 
+## Tech stack
+
+| Layer | Tools |
+|---|---|
+| Data pipeline | Python, pandas, NumPy, SQLite, yfinance |
+| Machine learning | scikit-learn (random forest, gradient boosting), custom ridge regression |
+| Risk engine | EWMA volatility, joint gold/FX bootstrap resampling, Kupiec coverage tests |
+| Web app | Next.js (App Router), React, Three.js for CAD preview, jsPDF reports |
+| Accounts | MongoDB Atlas, Google OAuth |
+| Automation | GitHub Actions daily refresh, Vercel deployment |
+
+## Forecasting model
+
+The forecaster predicts the 7-market-day log return of the 22K LKR/8 g gold
+benchmark (world gold × USD/LKR). It is built to avoid look-ahead bias and to
+be compared honestly against simple baselines.
+
+1. **Features (37):** lagged gold, FX and benchmark returns; 5/20/60-day
+   rolling means and volatilities; 20/60/120-day trend distance; 60-day
+   gold–FX correlation. Every feature uses only data available on that day.
+2. **Candidates:** no-change baseline, historical-drift baseline, ridge
+   regression, random forest, gradient boosting, and an equal-weight ensemble.
+3. **Tuning:** each model's hyperparameters are chosen by 5-fold
+   expanding-window walk-forward validation with a 7-observation gap, using
+   only the first 85% of history.
+4. **Selection and testing:** the model with the lowest walk-forward error is
+   selected, then scored once on the untouched final 15% (Feb 2025 – Nov 2026),
+   with a paired block-bootstrap confidence interval against no-change.
+5. **Uncertainty:** an 80% range built from out-of-fold residuals and scaled
+   by current volatility, with its holdout coverage reported.
+6. **Live tracking:** every daily refresh retrains all models on the newest
+   data and logs the forecasts in `web/public/data/forecast_log.json`; each is
+   scored once its 7 observations arrive.
+
+Holdout result (mean absolute error of the 7-day log return, lower is better):
+
+| Model | Holdout MAE (bps) |
+|---|---|
+| Historical drift (selected) | ~313 |
+| No change | ~317 |
+| Gradient boosting | ~323 |
+| Ensemble | ~325 |
+| Random forest | ~327 |
+| Ridge regression | ~327 |
+
+Weekly gold and rupee moves are close to a random walk, so the learned models
+do not beat the simple baselines on recent data. The app reports this openly
+and uses whichever model validates best at each retrain. The Data health page
+shows the live comparison.
+
 ## Run locally
 
 ### Requirements

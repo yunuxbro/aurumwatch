@@ -116,7 +116,7 @@ export default function Home() {
         <p>Current Sri Lankan dealer references with Pettah comparisons when recent shop quotes are available.</p>
       </div>
 
-      <RiskRangeCard risk={risk} title="7-day Stock Risk range" />
+      <RiskRangeCard risk={risk} title="7-day stock risk range" />
 
       <Banner risk={risk} />
 
