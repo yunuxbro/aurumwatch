@@ -4,6 +4,10 @@ import { Figtree, Bricolage_Grotesque } from "next/font/google";
 import NavLinks from "@/components/NavLinks";
 import Image from "next/image";
 import AccountMenu from "@/components/AccountMenu";
+import MotionEffects from "@/components/MotionEffects";
+
+// Applied before first paint so the chosen theme never flashes. Dark gold is the default.
+const THEME_SCRIPT = `try{var t=localStorage.getItem("aw-theme");document.documentElement.classList.toggle("dark",t!=="light")}catch(e){document.documentElement.classList.add("dark")}`;
 
 const body = Figtree({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-display", display: "swap" });
@@ -22,7 +26,12 @@ export default function RootLayout({ children }) {
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body>
+        <div className="ambient" aria-hidden="true"><span /><span /><span /></div>
+        <MotionEffects />
         <header className="site-header">
           <div className="site-header-inner">
             <Link href="/" className="brand">

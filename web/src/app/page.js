@@ -1,6 +1,7 @@
 import { getData } from "@/lib/data";
 import { pct, lkr } from "@/lib/format";
 import Banner from "@/components/Banner";
+import PriceTicker from "@/components/PriceTicker";
 import JewellerCalculator from "@/components/JewellerCalculator";
 import MarketCandles from "@/components/MarketCandles";
 import RiskRangeCard from "@/components/RiskRangeCard";
@@ -116,24 +117,7 @@ export default function Home() {
         <p>Current Sri Lankan dealer references with Pettah comparisons when recent shop quotes are available.</p>
       </div>
 
-      <RiskRangeCard risk={risk} title="7-day stock risk range" />
-
-      <Banner risk={risk} />
-
-      <section className="card panel" aria-label="Pettah report freshness">
-        <div className="section-header">
-          <div>
-            <h2 className="section-title">Pettah report freshness</h2>
-            <p className="section-sub">
-              Dealer listings are the current local reference. Pettah is sparse press data; no values are filled between reports.
-            </p>
-            <p className="section-sub">Latest Pettah report: {lastPettahQuote?.date || "not available"}</p>
-          </div>
-          <span className={`badge ${pettahAgeDays != null && pettahAgeDays > 30 ? "badge-warning" : "badge-info"}`}>
-            {pettahAgeDays == null ? "Pettah age unavailable" : `Days since last Pettah report: ${pettahAgeDays}`}
-          </span>
-        </div>
-      </section>
+      <PriceTicker market={market} candles={candles} dealerPrice={pricing.quoteIsCurrent ? currentPrice : null} />
 
       {/* ── The tray: latest price + trend ── */}
       <section className="hero" aria-label="Current gold price">
@@ -204,6 +188,26 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <RiskRangeCard risk={risk} title="7-day stock risk range" />
+
+      <Banner risk={risk} />
+
+      <section className="card panel" aria-label="Pettah report freshness">
+        <div className="section-header">
+          <div>
+            <h2 className="section-title">Pettah report freshness</h2>
+            <p className="section-sub">
+              Dealer listings are the current local reference. Pettah is sparse press data; no values are filled between reports.
+            </p>
+            <p className="section-sub">Latest Pettah report: {lastPettahQuote?.date || "not available"}</p>
+          </div>
+          <span className={`badge ${pettahAgeDays != null && pettahAgeDays > 30 ? "badge-warning" : "badge-info"}`}>
+            {pettahAgeDays == null ? "Pettah age unavailable" : `Days since last Pettah report: ${pettahAgeDays}`}
+          </span>
+        </div>
+      </section>
+
 
       <div className="two-col market-price-comparison">
         <section className="card panel">

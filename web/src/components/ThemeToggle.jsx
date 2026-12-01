@@ -3,7 +3,7 @@ import { useEffect, useSyncExternalStore } from "react";
 
 function getTheme() {
   const saved = localStorage.getItem("aw-theme");
-  return saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  return saved !== "light";
 }
 
 function subscribeTheme(onChange) {

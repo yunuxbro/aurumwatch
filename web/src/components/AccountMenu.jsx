@@ -58,7 +58,7 @@ export default function AccountMenu() {
       })
       .then((result) => {
         if (active) {
-          setTheme(result?.profile?.theme || localStorage.getItem("aw-theme") || "light");
+          setTheme(result?.profile?.theme || localStorage.getItem("aw-theme") || "dark");
           setAccount(result);
           if (result?.profile?.theme) {
             setTheme(result.profile.theme);
