@@ -11,7 +11,8 @@ export default async function ToolsPage() {
   const { t } = await getT();
   const market = getData("market_reference") || {};
   const rates = latestDealerRates((getData("dealer_quotes") || {}).rows);
-  const best = bestCurrentShopRates(rates, todayInSriLanka());
+  const today = todayInSriLanka();
+  const best = bestCurrentShopRates(rates, today);
   // 24K per gram: the cheapest current shop 24K rate, else the world benchmark.
   const pureGramPrice = best[24] ? best[24] / 8 : market.lkr_per_gram_24k || null;
 
@@ -22,7 +23,7 @@ export default async function ToolsPage() {
         <h1>{t("toolsPage.title")}</h1>
         <p>{t("toolsPage.sub")}</p>
       </header>
-      <BusinessTools pureGramPrice={pureGramPrice} dealerRates={best} />
+      <BusinessTools pureGramPrice={pureGramPrice} dealerRates={best} today={today} />
     </div>
   );
 }

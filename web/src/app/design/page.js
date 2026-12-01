@@ -1,10 +1,14 @@
 import { getData } from "@/lib/data";
 import DesignStudio from "@/components/DesignStudio";
 import { daysSinceDate, todayInSriLanka } from "@/lib/date";
+import { getCurrentPlan } from "@/lib/server-plan";
+import PlanGate from "@/components/PlanGate";
 
 export const dynamic = "force-dynamic";
 
-export default function DesignPage() {
+export default async function DesignPage() {
+  const plan = await getCurrentPlan();
+  const initialPlan = { signedIn: Boolean(plan), plan: plan || { tier: "free", trial_used: false } };
   const candles = getData("candles") || {};
   const dealerQuotes = getData("dealer_quotes") || {};
   const storedMarketReference = getData("market_reference");
@@ -35,12 +39,14 @@ export default function DesignPage() {
         <h1>Jewellery design studio</h1>
         <p>Upload a CAD model, estimate its gold allocation, and plan a budget using current market data or a verified shop quote.</p>
       </header>
-      <DesignStudio
-        marketReference={marketReference}
-        marketCandles={candles}
-        dealerQuoteRows={dealerQuotes.rows || []}
-        today={today}
-      />
+      <PlanGate feature="studio" title="Jewellery design studio" initial={initialPlan}>
+        <DesignStudio
+          marketReference={marketReference}
+          marketCandles={candles}
+          dealerQuoteRows={dealerQuotes.rows || []}
+          today={today}
+        />
+      </PlanGate>
     </div>
   );
 }

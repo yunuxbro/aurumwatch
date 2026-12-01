@@ -170,3 +170,97 @@ html[lang="si"] .account-create-link, html[lang="ta"] .account-create-link { fon
 @media (max-width: 1280px) {
   html[lang="si"] .brand-sub, html[lang="ta"] .brand-sub { display: none; }
 }
+
+/* ---------- Rate card, quotes, pawn estimator, embed widget ---------- */
+.quote-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
+.quote-actions input { flex: 1 1 160px; min-width: 0; }
+.quote-actions .btn { text-decoration: none; }
+.tool-warn { color: var(--danger, #e5675a); font-weight: 600; }
+
+.rate-card-preview {
+  position: relative;
+  overflow: hidden;
+  padding: 1.2rem 1.3rem;
+  border: 1px solid var(--gold-border);
+  border-radius: 20px;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(246, 220, 152, .18), transparent 55%),
+    linear-gradient(160deg, color-mix(in srgb, var(--surface-2) 92%, transparent), var(--surface));
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .25), inset 0 1px 0 rgba(255, 236, 190, .1);
+}
+.rate-card-brand { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: .6rem; }
+.rate-card-brand strong { font-size: 1.05rem; }
+.rate-card-brand span { color: var(--text-muted); font-size: .8rem; }
+.rate-card-row { display: grid; grid-template-columns: 52px 1fr auto; gap: .75rem; align-items: center; padding: .6rem 0; border-top: 1px dashed var(--border); }
+.rate-card-karat { padding: .2rem 0; border-radius: 10px; background: var(--gold-subtle); color: var(--gold); font-weight: 800; text-align: center; }
+.rate-card-row b { font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.rate-card-row small { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.rate-card-contact { margin: .6rem 0 0; color: var(--text-secondary); font-size: .85rem; }
+
+.embed-preview { display: grid; place-items: center; padding: 1rem; border: 1px dashed var(--border); border-radius: 18px; background: var(--surface-2); }
+.embed-preview iframe { max-width: 100%; border: 0; border-radius: 16px; }
+.embed-code { width: 100%; margin-top: .8rem; padding: .7rem; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-2); color: var(--text-primary); font: .78rem/1.45 ui-monospace, SFMono-Regular, Consolas, monospace; resize: vertical; }
+
+/* The printable quote only appears on paper. */
+.quote-sheet { display: none; }
+@media print {
+  html.printing-quote body * { visibility: hidden !important; }
+  html.printing-quote .quote-sheet, html.printing-quote .quote-sheet * { visibility: visible !important; }
+  html.printing-quote .quote-sheet {
+    position: absolute; inset: 0 auto auto 0; display: block; width: 100%;
+    padding: 24px; background: #fff; color: #1d160b; font: 12pt/1.45 Georgia, "Times New Roman", serif;
+  }
+  .quote-head { display: flex; justify-content: space-between; gap: 24px; padding-bottom: 14px; border-bottom: 2px solid #b8892c; }
+  .quote-head h2 { margin: 0 0 4px; font-size: 20pt; color: #8a6418; }
+  .quote-head p { margin: 0; }
+  .quote-meta { display: grid; gap: 2px; text-align: right; }
+  .quote-meta strong { font-size: 14pt; letter-spacing: .08em; text-transform: uppercase; }
+  .quote-table { width: 100%; margin-top: 18px; border-collapse: collapse; }
+  .quote-table td { padding: 8px 4px; border-bottom: 1px solid #e6dcc8; }
+  .quote-table td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+  .quote-total td { border-top: 2px solid #b8892c; border-bottom: 0; font-size: 14pt; font-weight: 700; }
+  .quote-note { margin-top: 18px; color: #6b5a3c; font-size: 9pt; }
+}
+
+/* ---------- Plans and locked features ---------- */
+.plan-billing { display: inline-flex; gap: .3rem; justify-self: center; padding: 4px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface-2); }
+.plan-save { margin-left: .3rem; padding: .05rem .4rem; border-radius: 999px; background: var(--gold-subtle); color: var(--gold); font-size: .7rem; font-weight: 700; }
+.plan-status { margin: 0; padding: .7rem 1rem; border: 1px solid var(--gold-border); border-radius: 14px; background: var(--gold-subtle); text-align: center; }
+.plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; align-items: stretch; }
+.plan-card { position: relative; display: flex; flex-direction: column; gap: .6rem; padding: 1.6rem 1.4rem; overflow: hidden; transition: transform .35s cubic-bezier(.2, .9, .25, 1.1), box-shadow .35s ease; }
+.plan-card:hover { transform: translateY(-4px); }
+.plan-card h2 { margin: 0; font-size: 1.3rem; }
+.plan-card-featured {
+  border-color: var(--gold-border);
+  background:
+    radial-gradient(120% 70% at 100% 0%, rgba(246, 220, 152, .2), transparent 60%),
+    var(--surface);
+  box-shadow: 0 24px 70px rgba(214, 160, 50, .18), inset 0 1px 0 rgba(255, 236, 190, .14);
+}
+.plan-card-current { outline: 2px solid var(--gold); outline-offset: -2px; }
+.plan-ribbon { position: absolute; top: 1rem; right: 1rem; padding: .2rem .6rem; border-radius: 999px; background: linear-gradient(135deg, #f6dc98, #d6a032); color: #1d160b; font-size: .72rem; font-weight: 800; }
+.plan-tagline { margin: 0; color: var(--text-secondary); font-size: .9rem; min-height: 2.6em; }
+.plan-price { display: flex; align-items: baseline; gap: .35rem; margin: .3rem 0; }
+.plan-price b { font-size: 1.9rem; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.plan-price span { color: var(--text-muted); }
+.plan-points { display: grid; gap: .45rem; margin: 0 0 .6rem; padding: 0; list-style: none; font-size: .9rem; }
+.plan-points li { display: flex; gap: .5rem; align-items: center; }
+.plan-tick { flex: 0 0 auto; color: var(--gold); }
+.plan-dash { color: var(--text-muted); }
+.plan-action { margin-top: auto; }
+.plan-action .btn { width: 100%; justify-content: center; text-align: center; text-decoration: none; }
+.plan-soon, .plan-current { cursor: default; opacity: .8; }
+.plan-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.plan-table th, .plan-table td { padding: .65rem .5rem; border-bottom: 1px dashed var(--border); text-align: center; }
+.plan-table th[scope="row"], .plan-table thead th:first-child { text-align: left; font-weight: 500; color: var(--text-secondary); }
+.table-scroll { overflow-x: auto; }
+@media (max-width: 900px) { .plan-grid { grid-template-columns: 1fr; } }
+
+.plan-lock { display: flex; gap: 1.2rem; align-items: flex-start; border-color: var(--gold-border); background: radial-gradient(90% 120% at 0% 0%, rgba(246, 220, 152, .12), transparent 60%), var(--surface); }
+.plan-lock-icon { display: grid; flex: 0 0 auto; place-items: center; width: 56px; height: 56px; border: 1px solid var(--gold-border); border-radius: 18px; background: var(--gold-subtle); color: var(--gold); }
+.plan-lock-body { display: grid; gap: .35rem; }
+.plan-lock-body .section-title { margin: 0; }
+.plan-chip { justify-self: start; padding: .15rem .6rem; border-radius: 999px; background: linear-gradient(135deg, #f6dc98, #d6a032); color: #1d160b; font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
+.plan-loading { min-height: 140px; animation: plan-pulse 1.4s ease-in-out infinite; }
+@keyframes plan-pulse { 50% { opacity: .55; } }
+@media (max-width: 600px) { .plan-lock { flex-direction: column; } }

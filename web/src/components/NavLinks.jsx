@@ -18,6 +18,7 @@ const ICONS = {
   health: "M3 12h4l3 7 4-14 3 7h4",
   app: "M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm4 17h2",
   data: "M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3Zm0 0v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3",
+  plans: "M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5L3 8Zm2 11h14",
   account: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 9a7 7 0 0 1 14 0",
   settings: "M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm7.4-3a7.4 7.4 0 0 0-.1-1.2l2-1.6-2-3.4-2.4 1a7.6 7.6 0 0 0-2-1.2L14.5 3h-5l-.4 2.6a7.6 7.6 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6a7.4 7.4 0 0 0 0 2.4l-2 1.6 2 3.4 2.4-1a7.6 7.6 0 0 0 2 1.2l.4 2.6h5l.4-2.6a7.6 7.6 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6c.1-.4.1-.8.1-1.2Z",
 };
@@ -45,6 +46,7 @@ const MORE_NAV = [
   ["/app", "nav.app", "nav.appHint", "app"],
   ["/data", "nav.data", "nav.dataHint", "data"],
   ["/settings", "nav.settings", "nav.settingsHint", "settings"],
+  ["/pricing", "nav.plans", "nav.plansHint", "plans"],
 ];
 const MORE_PATHS = MORE_NAV.map(([href]) => href);
 

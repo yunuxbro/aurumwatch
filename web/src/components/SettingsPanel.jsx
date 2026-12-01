@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { lkr } from "@/lib/format";
 import { useT } from "./I18nProvider";
 import LanguageSwitcher from "./LanguageSwitcher";
+import { BUSINESS_KEY, EMPTY_BUSINESS, readBusiness, saveBusiness } from "@/lib/business-profile";
 
 export const PREFS_KEY = "aw-prefs";
 export const ALERT_KEY = "aw-alert";
@@ -52,6 +53,8 @@ export default function SettingsPanel({ currentPrice }) {
   const [prefs, setPrefs] = useState(DEFAULT_PREFS);
   const [alert, setAlert] = useState({ above: "", below: "" });
   const [saved, setSaved] = useState("");
+  const [business, setBusiness] = useState(EMPTY_BUSINESS);
+  const setBusinessField = (key) => (event) => setBusiness((current) => ({ ...current, [key]: event.target.value }));
 
   useEffect(() => {
     // Read stored settings after mount (localStorage is browser-only).
@@ -63,6 +66,7 @@ export default function SettingsPanel({ currentPrice }) {
       }
       setPrefs(readJson(PREFS_KEY, DEFAULT_PREFS));
       setAlert(readJson(ALERT_KEY, { above: "", below: "" }));
+      setBusiness(readBusiness());
     }, 0);
     return () => clearTimeout(timer);
   }, []);
@@ -132,13 +136,32 @@ export default function SettingsPanel({ currentPrice }) {
         </form>
       </section>
 
+      <section className="card panel" id="business">
+        <div className="section-header">
+          <div>
+            <h2 className="section-title">{t("business.title")}</h2>
+            <p className="section-sub">{t("business.sub")}</p>
+          </div>
+        </div>
+        <form className="account-form" onSubmit={(event) => { event.preventDefault(); saveBusiness(business); flash(t("settingsWeb.saved")); }}>
+          <div className="studio-field-grid">
+            <label className="studio-field"><span>{t("business.name")}</span><input type="text" maxLength={60} value={business.name} onChange={setBusinessField("name")} placeholder="e.g. Lanka Gold House" /></label>
+            <label className="studio-field"><span>{t("business.phone")}</span><input type="tel" maxLength={30} value={business.phone} onChange={setBusinessField("phone")} placeholder="e.g. 077 123 4567" /></label>
+            <label className="studio-field"><span>{t("business.address")}</span><input type="text" maxLength={120} value={business.address} onChange={setBusinessField("address")} placeholder="e.g. Sea Street, Colombo 11" /></label>
+          </div>
+          <div className="settings-actions">
+            <button type="submit" className="btn btn-primary">{t("business.save")}</button>
+          </div>
+        </form>
+      </section>
+
       <section className="card panel">
         <div className="section-header">
           <div>
             <h2 className="section-title">{t("settingsWeb.privacy")}</h2>
             <p className="section-sub">{t("settingsWeb.privacySub")}</p>
           </div>
-          <button type="button" className="btn btn-secondary" onClick={() => { try { [PREFS_KEY, ALERT_KEY, "aw-theme"].forEach((key) => localStorage.removeItem(key)); } catch { /* nothing stored */ } setPrefs(DEFAULT_PREFS); setAlert({ above: "", below: "" }); applyPrefs(DEFAULT_PREFS); changeTheme("dark"); flash(t("settingsWeb.saved")); }}>{t("settingsWeb.reset")}</button>
+          <button type="button" className="btn btn-secondary" onClick={() => { try { [PREFS_KEY, ALERT_KEY, BUSINESS_KEY, "aw-theme"].forEach((key) => localStorage.removeItem(key)); } catch { /* nothing stored */ } setPrefs(DEFAULT_PREFS); setAlert({ above: "", below: "" }); setBusiness(EMPTY_BUSINESS); window.dispatchEvent(new Event("aw-business-change")); applyPrefs(DEFAULT_PREFS); changeTheme("dark"); flash(t("settingsWeb.saved")); }}>{t("settingsWeb.reset")}</button>
         </div>
       </section>
     </>
