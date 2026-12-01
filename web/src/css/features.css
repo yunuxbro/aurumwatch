@@ -164,7 +164,7 @@ html[lang="si"] body, html[lang="ta"] body { line-height: 1.7; }
 
 /* Sinhala and Tamil words run longer: tighten the header so it never overlaps. */
 html[lang="si"] .nav-link, html[lang="ta"] .nav-link { padding-inline: .55rem; font-size: .84rem; }
-html[lang="si"] .brand-sub, html[lang="ta"] .brand-sub { max-width: 22ch; font-size: .7rem; line-height: 1.3; }
+html[lang="si"] .brand-sub, html[lang="ta"] .brand-sub { font-size: .7rem; }
 html[lang="si"] .account-signin-link, html[lang="ta"] .account-signin-link,
 html[lang="si"] .account-create-link, html[lang="ta"] .account-create-link { font-size: .8rem; white-space: nowrap; }
 @media (max-width: 1280px) {
