@@ -5,6 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import * as Haptics from 'expo-haptics';
 import { colors, goldGradient } from '../theme';
 import { useData } from '../DataContext';
+import { useI18n } from '../i18n';
 
 /** Fades and lifts children in on mount, staggered by `index`. */
 export function FadeIn({ index = 0, children, style }) {
@@ -18,6 +19,7 @@ export function FadeIn({ index = 0, children, style }) {
 
 export function Screen({ title, kicker, children }) {
   const { loading, refresh, offline, savedAt, error, data } = useData();
+  const { t } = useI18n();
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
       <ScrollView
@@ -30,14 +32,14 @@ export function Screen({ title, kicker, children }) {
         </FadeIn>
         {offline ? (
           <View style={styles.notice}>
-            <Text style={styles.noticeText}>Offline · showing data saved {savedAt ? new Date(savedAt).toLocaleString() : 'earlier'}</Text>
+            <Text style={styles.noticeText}>{t('common.offline', { when: savedAt ? new Date(savedAt).toLocaleString() : t('common.earlier') })}</Text>
           </View>
         ) : null}
         {!data && error ? (
-          <View style={styles.notice}><Text style={styles.noticeText}>Could not load prices: {error}. Pull down to retry.</Text></View>
+          <View style={styles.notice}><Text style={styles.noticeText}>{t('common.loadError', { error })}</Text></View>
         ) : null}
         {children}
-        <Text style={styles.footer}>Dated observations and model estimates, not financial advice.</Text>
+        <Text style={styles.footer}>{t('common.disclaimer')}</Text>
       </ScrollView>
     </SafeAreaView>
   );

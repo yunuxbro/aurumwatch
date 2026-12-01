@@ -2,12 +2,14 @@ import { useMemo, useState } from 'react';
 import { Text, View, useWindowDimensions } from 'react-native';
 import Svg, { Circle, Defs, Line, LinearGradient, Path, Stop } from 'react-native-svg';
 import { colors, lkr } from '../theme';
+import { useI18n } from '../i18n';
 
 /** Area chart of 22K closes with a gold gradient; drag across it to read any day. */
 export default function PriceChart({ points = [], height = 180 }) {
   const { width: screen } = useWindowDimensions();
   const width = screen - 36 - 32;
   const [focus, setFocus] = useState(null);
+  const { t } = useI18n();
 
   const geometry = useMemo(() => {
     if (points.length < 2) return null;
@@ -21,7 +23,7 @@ export default function PriceChart({ points = [], height = 180 }) {
     return { line, area: `${line} L${width} ${height} L0 ${height} Z`, x, y, min, max };
   }, [points, width, height]);
 
-  if (!geometry) return <Text style={{ color: colors.muted }}>Not enough history to draw a chart.</Text>;
+  if (!geometry) return <Text style={{ color: colors.muted }}>{t('chart.notEnough')}</Text>;
   const shown = focus ?? points.length - 1;
   const point = points[shown];
   const pick = (event) => {
@@ -50,7 +52,7 @@ export default function PriceChart({ points = [], height = 180 }) {
       </Svg>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}>
         <Text style={{ color: colors.muted, fontSize: 11 }}>{points[0].date}</Text>
-        <Text style={{ color: colors.muted, fontSize: 11 }}>Low {lkr(geometry.min)} · High {lkr(geometry.max)}</Text>
+        <Text style={{ color: colors.muted, fontSize: 11 }}>{t('chart.low')} {lkr(geometry.min)} · {t('chart.high')} {lkr(geometry.max)}</Text>
         <Text style={{ color: colors.muted, fontSize: 11 }}>{points.at(-1).date}</Text>
       </View>
     </View>

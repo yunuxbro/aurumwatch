@@ -1,17 +1,12 @@
 import { Linking, Pressable, Text, View } from 'react-native';
 import { Card, Screen, styles } from '../../src/components/ui';
 import { useData } from '../../src/DataContext';
+import { useI18n } from '../../src/i18n';
 import { colors, lkr } from '../../src/theme';
-
-function ageLabel(date) {
-  const days = Math.round((Date.now() - Date.parse(`${date}T00:00:00+05:30`)) / 864e5);
-  if (days <= 0) return ['Today', colors.up];
-  if (days === 1) return ['Yesterday', colors.up];
-  return [`${days} days old`, days <= 7 ? colors.goldLight : colors.warn];
-}
 
 export default function ShopsScreen() {
   const { data } = useData();
+  const { t } = useI18n();
   const rates = data?.dealer_rates || [];
   const shops = {};
   rates.forEach((rate) => {
@@ -22,20 +17,29 @@ export default function ShopsScreen() {
   const list = Object.values(shops).sort((a, b) => b.latest.localeCompare(a.latest));
   const sell = (shop, karat) => shop.rates.find((r) => r.karat === karat && ['selling', 'listed', 'benchmark'].includes(r.side));
   const buy = (shop, karat) => shop.rates.find((r) => r.karat === karat && r.side === 'buying');
+  const age = (date) => {
+    const days = Math.round((Date.now() - Date.parse(`${date}T00:00:00+05:30`)) / 864e5);
+    if (days <= 0) return [t('shops.today'), colors.up];
+    if (days === 1) return [t('shops.yesterday'), colors.up];
+    return [t('shops.daysOld', { n: days }), days <= 7 ? colors.goldLight : colors.warn];
+  };
+  const typeLabel = (type) => (type === 'benchmark_source' ? t('shops.official') : type === 'gold_dealer' ? t('shops.dealer') : t('shops.jeweller'));
 
   return (
-    <Screen title="Gold shops" kicker={`${list.length} sources tracked`}>
+    <Screen title={t('shops.title')} kicker={t('shops.kicker', { n: list.length })}>
       {list.map((shop, index) => {
-        const [age, ageColor] = ageLabel(shop.latest);
+        const [ageText, ageColor] = age(shop.latest);
         return (
           <Card key={shop.name} index={index + 1}>
-            <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-              <Text style={styles.cardTitle}>{shop.name}</Text>
-              <Text style={{ color: ageColor, fontSize: 12, fontWeight: '700' }}>{age}</Text>
+            <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
+              <Text style={[styles.cardTitle, { flexShrink: 1 }]}>{shop.name}</Text>
+              <Text style={{ color: ageColor, fontSize: 12, fontWeight: '700' }}>{ageText}</Text>
             </View>
-            <Text style={styles.cardSub}>{shop.type === 'benchmark_source' ? 'Official reference' : shop.type === 'gold_dealer' ? 'Gold dealer' : 'Jeweller'} · per 8 g · {shop.latest}</Text>
+            <Text style={styles.cardSub}>{t('shops.meta', { type: typeLabel(shop.type), date: shop.latest })}</Text>
             <View style={{ flexDirection: 'row', borderBottomWidth: 1, borderBottomColor: colors.border, paddingBottom: 6 }}>
-              {['Purity', 'Sells', 'Buys'].map((head) => <Text key={head} style={{ flex: 1, color: colors.muted, fontSize: 11, fontWeight: '700' }}>{head.toUpperCase()}</Text>)}
+              {[t('shops.purity'), t('shops.sells'), t('shops.buys')].map((head) => (
+                <Text key={head} style={{ flex: 1, color: colors.muted, fontSize: 11, fontWeight: '700' }}>{head.toUpperCase()}</Text>
+              ))}
             </View>
             {[24, 22, 18].map((karat) => (
               <View key={karat} style={{ flexDirection: 'row', paddingVertical: 4 }}>
@@ -46,13 +50,13 @@ export default function ShopsScreen() {
             ))}
             {shop.url ? (
               <Pressable onPress={() => Linking.openURL(shop.url)}>
-                <Text style={{ color: colors.gold, fontWeight: '700', marginTop: 4 }}>View published rates ↗</Text>
+                <Text style={{ color: colors.gold, fontWeight: '700', marginTop: 4 }}>{t('shops.viewRates')}</Text>
               </Pressable>
             ) : null}
           </Card>
         );
       })}
-      <Card index={list.length + 1} title="Is your shop missing?" sub="AurumWatch reads shops that publish their daily rate online. Send your rate page from the website's Gold shops page to be added to the daily scan." />
+      <Card index={list.length + 1} title={t('shops.missing')} sub={t('shops.missingSub')} />
     </Screen>
   );
 }

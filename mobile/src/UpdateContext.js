@@ -4,6 +4,7 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useAppUpdates } from './updates';
 import { colors, goldGradient } from './theme';
+import { useI18n } from './i18n';
 
 const UpdateContext = createContext(null);
 
@@ -18,18 +19,19 @@ export const useUpdates = () => useContext(UpdateContext);
 export function UpdateBanner() {
   const updates = useUpdates();
   const insets = useSafeAreaInsets();
+  const { t } = useI18n();
   if (!updates || (!updates.otaReady && !updates.apk)) return null;
   const apk = !updates.otaReady && updates.apk;
   return (
     <View pointerEvents="box-none" style={[styles.wrap, { top: insets.top + 8 }]}>
       <View style={styles.banner}>
         <View style={{ flex: 1 }}>
-          <Text style={styles.title}>{apk ? `Version ${updates.apk.version} is available` : 'An update is ready'}</Text>
-          <Text style={styles.sub}>{apk ? 'Download the new app to install it.' : 'Restart to get the latest features and fixes.'}</Text>
+          <Text style={styles.title}>{apk ? t('update.apkTitle', { v: updates.apk.version }) : t('update.otaTitle')}</Text>
+          <Text style={styles.sub}>{apk ? t('update.apkSub') : t('update.otaSub')}</Text>
         </View>
         <Pressable onPress={apk ? updates.downloadApk : updates.applyOta}>
           <LinearGradient colors={goldGradient} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.button}>
-            <Text style={styles.buttonText}>{apk ? 'Download' : 'Restart'}</Text>
+            <Text style={styles.buttonText}>{apk ? t('update.download') : t('update.restart')}</Text>
           </LinearGradient>
         </Pressable>
       </View>

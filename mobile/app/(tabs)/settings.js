@@ -2,13 +2,16 @@ import { useEffect, useState } from 'react';
 import { Alert, Linking, Pressable, Switch, Text, TextInput, View } from 'react-native';
 import Constants from 'expo-constants';
 import { Card, GoldButton, Row, Screen, styles } from '../../src/components/ui';
+import { LanguageOptions } from '../../src/components/LanguagePicker';
 import { enableNotifications, guidePrice, useData } from '../../src/DataContext';
 import { API_BASE, readSetting, writeSetting } from '../../src/api';
+import { useI18n } from '../../src/i18n';
 import { colors, lkr } from '../../src/theme';
 import { useUpdates } from '../../src/UpdateContext';
 
 export default function SettingsScreen() {
   const { data, refresh } = useData();
+  const { t } = useI18n();
   const updates = useUpdates();
   const [alert, setAlert] = useState({ above: '', below: '', notify: false });
 
@@ -18,7 +21,7 @@ export default function SettingsScreen() {
 
   const save = async (next = alert) => {
     if (next.notify && !(await enableNotifications())) {
-      Alert.alert('Notifications are off', 'Allow notifications for AurumWatch in your phone settings to receive price alerts.');
+      Alert.alert(t('settings.notifOff'), t('settings.notifOffBody'));
       next = { ...next, notify: false };
     }
     setAlert(next);
@@ -26,11 +29,20 @@ export default function SettingsScreen() {
     refresh();
   };
 
+  const updateStatus = updates.status === 'checking' ? t('settings.checking')
+    : updates.otaReady ? t('settings.ready')
+    : updates.apk ? t('settings.available', { v: updates.apk.version })
+    : updates.checkedAt ? t('settings.upToDate') : '—';
+
   return (
-    <Screen title="Settings" kicker="Alerts and about">
-      <Card index={1} title="Price alerts" sub={`Today's 22K guide: ${lkr(guidePrice(data))} per 8 g. Alerts are checked whenever the app opens or refreshes.`}>
+    <Screen title={t('settings.title')} kicker={t('settings.kicker')}>
+      <Card index={1} title={t('settings.language')} sub={t('settings.languageSub')}>
+        <LanguageOptions />
+      </Card>
+
+      <Card index={2} title={t('settings.alerts')} sub={t('settings.alertsSub', { price: lkr(guidePrice(data)) })}>
         <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-          <Text style={{ color: colors.text, fontSize: 15, fontWeight: '600' }}>Phone notifications</Text>
+          <Text style={{ color: colors.text, fontSize: 15, fontWeight: '600', flexShrink: 1 }}>{t('settings.notifications')}</Text>
           <Switch
             value={alert.notify}
             onValueChange={(notify) => save({ ...alert, notify })}
@@ -38,48 +50,39 @@ export default function SettingsScreen() {
             thumbColor={alert.notify ? colors.goldLight : '#BBB'}
           />
         </View>
-        <Text style={styles.label}>Alert when 22K rises above (LKR / 8 g)</Text>
-        <TextInput style={styles.input} keyboardType="number-pad" placeholder="e.g. 330000" placeholderTextColor="#6E6453" value={String(alert.above || '')} onChangeText={(above) => setAlert({ ...alert, above })} />
-        <Text style={styles.label}>Alert when 22K falls below (LKR / 8 g)</Text>
-        <TextInput style={styles.input} keyboardType="number-pad" placeholder="e.g. 300000" placeholderTextColor="#6E6453" value={String(alert.below || '')} onChangeText={(below) => setAlert({ ...alert, below })} />
-        <GoldButton label="Save alert" onPress={() => save()} />
+        <Text style={styles.label}>{t('settings.above')}</Text>
+        <TextInput style={styles.input} keyboardType="number-pad" placeholder="330000" placeholderTextColor="#6E6453" value={String(alert.above || '')} onChangeText={(above) => setAlert({ ...alert, above })} />
+        <Text style={styles.label}>{t('settings.below')}</Text>
+        <TextInput style={styles.input} keyboardType="number-pad" placeholder="300000" placeholderTextColor="#6E6453" value={String(alert.below || '')} onChangeText={(below) => setAlert({ ...alert, below })} />
+        <GoldButton label={t('settings.saveAlert')} onPress={() => save()} />
       </Card>
 
-      <Card index={2} title="Data" sub="Prices refresh in the cloud three times a day, every day.">
-        <Row label="Last pipeline run" value={data?.updated_at ? new Date(data.updated_at).toLocaleString() : '—'} />
-        <Row label="Pipeline status" value={data?.refresh_status || '—'} valueStyle={{ color: data?.refresh_status === 'success' ? colors.up : colors.warn }} />
-        <Row label="Dealer sources" value={String(new Set((data?.dealer_rates || []).map((r) => r.shop)).size)} />
-        <Pressable onPress={() => Linking.openURL(`${API_BASE}/data`)}><Text style={{ color: colors.gold, fontWeight: '700', marginTop: 6 }}>Open datasets and API ↗</Text></Pressable>
-        <Pressable onPress={() => Linking.openURL(API_BASE)}><Text style={{ color: colors.gold, fontWeight: '700', marginTop: 6 }}>Open the full website ↗</Text></Pressable>
-      </Card>
-
-      <Card index={3} title="App updates" sub="New features install automatically. Check now to get the latest version straight away.">
-        <Row label="Installed version" value={updates.info.version} />
-        <Row label="Update channel" value={updates.info.channel} />
-        <Row label="Current update" value={updates.info.updatedAt ? new Date(updates.info.updatedAt).toLocaleString() : 'Built-in'} />
-        <Row
-          label="Status"
-          value={
-            updates.status === 'checking' ? 'Checking…'
-              : updates.otaReady ? 'Update ready'
-              : updates.apk ? `Version ${updates.apk.version} available`
-              : updates.checkedAt ? 'Up to date' : '—'
-          }
-          valueStyle={{ color: updates.otaReady || updates.apk ? colors.goldLight : colors.up }}
-        />
-        {updates.error ? <Text style={[styles.cardSub, { color: colors.warn }]}>{updates.error}</Text> : null}
-        {!updates.info.enabled ? <Text style={styles.cardSub}>Automatic updates run in the installed app, not in Expo Go.</Text> : null}
+      <Card index={3} title={t('settings.updates')} sub={t('settings.updatesSub')}>
+        <Row label={t('settings.installed')} value={updates.info.version} />
+        <Row label={t('settings.channel')} value={updates.info.channel} />
+        <Row label={t('settings.current')} value={updates.info.updatedAt ? new Date(updates.info.updatedAt).toLocaleString() : t('settings.builtIn')} />
+        <Row label={t('settings.updStatus')} value={updateStatus} valueStyle={{ color: updates.otaReady || updates.apk ? colors.goldLight : colors.up }} />
+        {updates.error ? <Text style={[styles.cardSub, { color: colors.warn }]}>{t(updates.error.key, { error: updates.error.detail })}</Text> : null}
+        {!updates.info.enabled ? <Text style={styles.cardSub}>{t('settings.expoGo')}</Text> : null}
         {updates.otaReady ? (
-          <GoldButton label="Restart to update" onPress={updates.applyOta} />
+          <GoldButton label={t('settings.restart')} onPress={updates.applyOta} />
         ) : updates.apk ? (
-          <GoldButton label={`Download version ${updates.apk.version}`} onPress={updates.downloadApk} />
+          <GoldButton label={t('settings.download', { v: updates.apk.version })} onPress={updates.downloadApk} />
         ) : (
-          <GoldButton label={updates.status === 'checking' ? 'Checking…' : 'Check for updates'} onPress={() => updates.check(true)} />
+          <GoldButton label={updates.status === 'checking' ? t('settings.checking') : t('settings.check')} onPress={() => updates.check(true)} />
         )}
       </Card>
 
-      <Card index={4} title="About AurumWatch LK" sub="Dated gold prices, stock risk and pricing tools for Sri Lankan jewellery businesses. Ranges and forecasts are model estimates, never buy or sell advice.">
-        <Row label="App version" value={Constants.expoConfig?.version || '1.0.0'} />
+      <Card index={4} title={t('settings.data')} sub={t('settings.dataSub')}>
+        <Row label={t('settings.lastRun')} value={data?.updated_at ? new Date(data.updated_at).toLocaleString() : '—'} />
+        <Row label={t('settings.status')} value={data?.refresh_status || '—'} valueStyle={{ color: data?.refresh_status === 'success' ? colors.up : colors.warn }} />
+        <Row label={t('settings.sources')} value={String(new Set((data?.dealer_rates || []).map((r) => r.shop)).size)} />
+        <Pressable onPress={() => Linking.openURL(`${API_BASE}/data`)}><Text style={{ color: colors.gold, fontWeight: '700', marginTop: 6 }}>{t('settings.openData')}</Text></Pressable>
+        <Pressable onPress={() => Linking.openURL(API_BASE)}><Text style={{ color: colors.gold, fontWeight: '700', marginTop: 6 }}>{t('settings.openSite')}</Text></Pressable>
+      </Card>
+
+      <Card index={5} title={t('settings.about')} sub={t('settings.aboutSub')}>
+        <Row label={t('settings.appVersion')} value={Constants.expoConfig?.version || '1.0.0'} />
       </Card>
     </Screen>
   );

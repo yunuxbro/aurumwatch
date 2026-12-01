@@ -40,7 +40,7 @@ export function useAppUpdates() {
         }
       }
     } catch (err) {
-      error = `Over-the-air check failed: ${err.message || err}`;
+      error = { key: 'update.otaFailed', detail: String(err.message || err) };
     }
     try {
       const response = await fetch(`${API_BASE}/data/mobile_app.json`, { cache: 'no-store' });
@@ -49,7 +49,7 @@ export function useAppUpdates() {
         if (latest.apk_url && isNewer(latest.version, installedVersion())) apk = latest;
       }
     } catch (err) {
-      if (manual) error = error || `Could not reach the update server: ${err.message || err}`;
+      if (manual) error = error || { key: 'update.serverFailed', detail: String(err.message || err) };
     }
     setState({ status: 'done', otaReady, apk, error, checkedAt: new Date() });
     return { otaReady, apk };

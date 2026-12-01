@@ -3,6 +3,7 @@ import { AppState, Platform } from 'react-native';
 import * as Notifications from 'expo-notifications';
 import { loadSummary, readSetting, writeSetting } from './api';
 import { lkr } from './theme';
+import { storedLanguage, translate } from './i18n';
 
 const DataContext = createContext(null);
 const REFRESH_MS = 15 * 60 * 1000;
@@ -33,11 +34,13 @@ async function checkAlert(data) {
   const price = guidePrice(data);
   if (!price || !alert.notify) return;
   const above = Number(alert.above), below = Number(alert.below);
-  const crossed = (above > 0 && price > above) ? `above your ${lkr(above)} alert` : (below > 0 && price < below) ? `below your ${lkr(below)} alert` : null;
+  const lang = (await storedLanguage()) || 'en';
+  const crossed = (above > 0 && price > above) ? translate(lang, 'alert.above', { level: lkr(above) })
+    : (below > 0 && price < below) ? translate(lang, 'alert.below', { level: lkr(below) }) : null;
   const stamp = `${data.updated_at}:${price}`;
   if (!crossed || alert.lastSent === stamp) return;
   await Notifications.scheduleNotificationAsync({
-    content: { title: '22K gold price alert', body: `22K is ${lkr(price)} per 8 g, ${crossed}.` },
+    content: { title: translate(lang, 'alert.title'), body: translate(lang, 'alert.body', { price: lkr(price), crossed }) },
     trigger: null,
   });
   await writeSetting('alert', { ...alert, lastSent: stamp });
