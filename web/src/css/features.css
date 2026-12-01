@@ -118,3 +118,13 @@ html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after 
 }
 html.reduce-motion .reveal { opacity: 1 !important; transform: none !important; filter: none !important; }
 html.reduce-motion .ambient { display: none; }
+
+/* ---------- Mobile app page ---------- */
+.app-download { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: center; }
+.app-download-main { display: grid; gap: .75rem; justify-items: start; }
+.app-download-button { padding: .85rem 1.8rem; font-size: 1.05rem; }
+.app-steps { display: grid; gap: .4rem; margin: .5rem 0 0; padding-left: 1.2rem; color: var(--text-secondary); }
+.app-qr { display: grid; justify-items: center; gap: .5rem; padding: 1rem; border: 1px solid var(--gold-border); border-radius: var(--radius); background: #fff; }
+.app-qr span { color: #1d1912; font-size: .8rem; font-weight: 600; }
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+@media (max-width: 720px) { .app-download { grid-template-columns: 1fr; } .app-qr { justify-self: start; } }

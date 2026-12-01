@@ -16,6 +16,7 @@ const MORE_NAV = [
   ["/shops", "Gold shops", "Every tracked seller and its latest rates"],
   ["/changes", "Market history", "What moved the price and when"],
   ["/health", "Data health & forecast", "Sources, freshness and model accuracy"],
+  ["/app", "Mobile app", "Download the Android app"],
   ["/data", "Open data & API", "Download datasets or use the API"],
   ["/settings", "Settings", "Theme, alerts and accessibility"],
 ];

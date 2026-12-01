@@ -14,7 +14,7 @@ const THEME_SCRIPT = `try{var d=document.documentElement,t=localStorage.getItem(
 const FOOTER_LINKS = [
   ["Markets", [["/", "Overview"], ["/prices", "Dealer prices"], ["/shops", "Gold shops"], ["/changes", "Market history"]]],
   ["For jewellers", [["/risk", "Stock exposure"], ["/tools", "Business tools"], ["/design", "Design studio"], ["/account", "Your workspace"]]],
-  ["Data", [["/health", "Data health & forecast"], ["/data", "Open data & API"], ["/api/v1/summary", "JSON summary"], ["/settings", "Settings & alerts"]]],
+  ["Data", [["/health", "Data health & forecast"], ["/data", "Open data & API"], ["/app", "Android app"], ["/settings", "Settings & alerts"]]],
 ];
 
 const body = Figtree({ subsets: ["latin"], variable: "--font-body", display: "swap" });

@@ -1,13 +1,22 @@
-name: Publish mobile app update
+name: Mobile app updates
 
-# Sends an over-the-air update to every installed copy of the AurumWatch app
-# whenever the mobile code changes on the default branch.
+# 1. Every push that changes mobile/ sends an over-the-air update to installed apps.
+# 2. "Run workflow" with "Build a new APK" builds a fresh APK in Expo's cloud and publishes
+#    its download link and QR code to the website, where the app checks for new versions.
 on:
   push:
     branches: [main]
     paths:
       - "mobile/**"
   workflow_dispatch:
+    inputs:
+      build_apk:
+        description: "Build a new APK (needed after native changes or a version bump)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
 
 jobs:
   update:
@@ -23,7 +32,7 @@ jobs:
           EXPO_TOKEN: ${{ secrets.EXPO_TOKEN }}
         run: |
           if [ -z "$EXPO_TOKEN" ]; then
-            echo "EXPO_TOKEN secret is not set; skipping the update." >> "$GITHUB_STEP_SUMMARY"
+            echo "Add the EXPO_TOKEN repository secret to enable mobile updates." >> "$GITHUB_STEP_SUMMARY"
             echo "ready=false" >> "$GITHUB_OUTPUT"
           else
             echo "ready=true" >> "$GITHUB_OUTPUT"
@@ -43,5 +52,18 @@ jobs:
           token: ${{ secrets.EXPO_TOKEN }}
       - if: steps.token.outputs.ready == 'true'
         run: npm ci
-      - if: steps.token.outputs.ready == 'true'
-        run: eas update --channel production --message "${{ github.event.head_commit.message || 'Manual update' }}" --non-interactive
+      - name: Publish over-the-air update
+        if: steps.token.outputs.ready == 'true' && github.event_name == 'push'
+        run: eas update --channel production --message "${{ github.event.head_commit.message }}" --non-interactive
+      - name: Build APK in Expo's cloud
+        if: steps.token.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.build_apk
+        run: eas build --platform android --profile preview --non-interactive --wait --json > build.json
+      - name: Publish APK download to the website
+        if: steps.token.outputs.ready == 'true' && github.event_name == 'workflow_dispatch' && inputs.build_apk
+        run: |
+          node scripts/publish-apk-info.js build.json
+          cd ..
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/public/data/mobile_app.json web/public/app-qr.png
+          git diff --cached --quiet || (git commit -m "Publish new Android APK" && git push)

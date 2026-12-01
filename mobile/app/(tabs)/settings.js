@@ -5,9 +5,11 @@ import { Card, GoldButton, Row, Screen, styles } from '../../src/components/ui';
 import { enableNotifications, guidePrice, useData } from '../../src/DataContext';
 import { API_BASE, readSetting, writeSetting } from '../../src/api';
 import { colors, lkr } from '../../src/theme';
+import { useUpdates } from '../../src/UpdateContext';
 
 export default function SettingsScreen() {
   const { data, refresh } = useData();
+  const updates = useUpdates();
   const [alert, setAlert] = useState({ above: '', below: '', notify: false });
 
   useEffect(() => {
@@ -51,7 +53,32 @@ export default function SettingsScreen() {
         <Pressable onPress={() => Linking.openURL(API_BASE)}><Text style={{ color: colors.gold, fontWeight: '700', marginTop: 6 }}>Open the full website ↗</Text></Pressable>
       </Card>
 
-      <Card index={3} title="About AurumWatch LK" sub="Dated gold prices, stock risk and pricing tools for Sri Lankan jewellery businesses. Ranges and forecasts are model estimates, never buy or sell advice.">
+      <Card index={3} title="App updates" sub="New features install automatically. Check now to get the latest version straight away.">
+        <Row label="Installed version" value={updates.info.version} />
+        <Row label="Update channel" value={updates.info.channel} />
+        <Row label="Current update" value={updates.info.updatedAt ? new Date(updates.info.updatedAt).toLocaleString() : 'Built-in'} />
+        <Row
+          label="Status"
+          value={
+            updates.status === 'checking' ? 'Checking…'
+              : updates.otaReady ? 'Update ready'
+              : updates.apk ? `Version ${updates.apk.version} available`
+              : updates.checkedAt ? 'Up to date' : '—'
+          }
+          valueStyle={{ color: updates.otaReady || updates.apk ? colors.goldLight : colors.up }}
+        />
+        {updates.error ? <Text style={[styles.cardSub, { color: colors.warn }]}>{updates.error}</Text> : null}
+        {!updates.info.enabled ? <Text style={styles.cardSub}>Automatic updates run in the installed app, not in Expo Go.</Text> : null}
+        {updates.otaReady ? (
+          <GoldButton label="Restart to update" onPress={updates.applyOta} />
+        ) : updates.apk ? (
+          <GoldButton label={`Download version ${updates.apk.version}`} onPress={updates.downloadApk} />
+        ) : (
+          <GoldButton label={updates.status === 'checking' ? 'Checking…' : 'Check for updates'} onPress={() => updates.check(true)} />
+        )}
+      </Card>
+
+      <Card index={4} title="About AurumWatch LK" sub="Dated gold prices, stock risk and pricing tools for Sri Lankan jewellery businesses. Ranges and forecasts are model estimates, never buy or sell advice.">
         <Row label="App version" value={Constants.expoConfig?.version || '1.0.0'} />
       </Card>
     </Screen>
