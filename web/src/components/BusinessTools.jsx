@@ -2,14 +2,15 @@
 
 import { useMemo, useState } from "react";
 import { lkr } from "@/lib/format";
+import { useT } from "./I18nProvider";
 
 const KARATS = [24, 22, 21, 18, 14, 9];
 const UNITS = [
-  ["g", "Grams", 1],
-  ["sov", "Sovereigns / pawn (8 g)", 8],
-  ["tola", "Tola (11.664 g)", 11.6638],
-  ["ozt", "Troy ounces (31.103 g)", 31.1035],
-  ["kg", "Kilograms", 1000],
+  ["g", "tools.unitGrams", 1],
+  ["sov", "tools.unitSov", 8],
+  ["tola", "tools.unitTola", 11.6638],
+  ["ozt", "tools.unitTroy", 31.1035],
+  ["kg", "tools.unitKg", 1000],
 ];
 
 const num = (value) => {
@@ -38,6 +39,7 @@ function Result({ label, value, strong }) {
 
 /** Price a finished piece: metal + wastage + making + stones, then margin and tax. */
 function PiecePricer({ pureGramPrice }) {
+  const { t } = useT();
   const [form, setForm] = useState({
     weight: "8", karat: "22", wastage: "8", making: "1500", makingMode: "gram", stones: "0", margin: "10", tax: "0",
     gramPrice: pureGramPrice ? String(Math.round(pureGramPrice)) : "",
@@ -60,33 +62,33 @@ function PiecePricer({ pureGramPrice }) {
     <section className="card panel tool-card" id="piece-pricer">
       <div className="section-header">
         <div>
-          <h2 className="section-title">Jewellery price calculator</h2>
-          <p className="section-sub">Price a finished piece from today&rsquo;s gold rate. Example charges are filled in; set your own shop rates.</p>
+          <h2 className="section-title">{t("tools.priceTitle")}</h2>
+          <p className="section-sub">{t("tools.priceSubWeb")}</p>
         </div>
-        <span className="badge badge-info">Live rate</span>
+        <span className="badge badge-info">{t("tools.liveRate")}</span>
       </div>
       <div className="tool-grid">
         <div className="studio-field-grid">
-          <Field label="Piece weight (g)"><input type="number" min="0" step="0.01" value={form.weight} onChange={set("weight")} /></Field>
-          <Field label="Purity"><select value={form.karat} onChange={set("karat")}>{KARATS.map((karat) => <option key={karat} value={karat}>{karat}K · {(karat / 24 * 100).toFixed(1)}%</option>)}</select></Field>
-          <Field label="24K gold rate (LKR / g)" hint="Pre-filled from today’s dealer guide"><input type="number" min="0" step="1" value={form.gramPrice} onChange={set("gramPrice")} /></Field>
-          <Field label="Wastage / loss (%)"><input type="number" min="0" step="0.5" value={form.wastage} onChange={set("wastage")} /></Field>
-          <Field label="Making charge (LKR)"><input type="number" min="0" step="100" value={form.making} onChange={set("making")} /></Field>
-          <Field label="Making charge basis"><select value={form.makingMode} onChange={set("makingMode")}><option value="gram">Per gram</option><option value="flat">Flat per piece</option></select></Field>
-          <Field label="Stones and other materials (LKR)"><input type="number" min="0" step="100" value={form.stones} onChange={set("stones")} /></Field>
-          <Field label="Profit margin (%)"><input type="number" min="0" step="0.5" value={form.margin} onChange={set("margin")} /></Field>
-          <Field label="Tax (%)" hint="Enter the rate that applies to your business"><input type="number" min="0" step="0.5" value={form.tax} onChange={set("tax")} /></Field>
+          <Field label={t("tools.weight")}><input type="number" min="0" step="0.01" value={form.weight} onChange={set("weight")} /></Field>
+          <Field label={t("tools.purity")}><select value={form.karat} onChange={set("karat")}>{KARATS.map((karat) => <option key={karat} value={karat}>{karat}K · {(karat / 24 * 100).toFixed(1)}%</option>)}</select></Field>
+          <Field label={t("tools.rate24")} hint={t("tools.rateHint")}><input type="number" min="0" step="1" value={form.gramPrice} onChange={set("gramPrice")} /></Field>
+          <Field label={t("tools.wastage")}><input type="number" min="0" step="0.5" value={form.wastage} onChange={set("wastage")} /></Field>
+          <Field label={t("tools.makingCharge")}><input type="number" min="0" step="100" value={form.making} onChange={set("making")} /></Field>
+          <Field label={t("tools.makingBasis")}><select value={form.makingMode} onChange={set("makingMode")}><option value="gram">{t("tools.perGramBasis")}</option><option value="flat">{t("tools.flat")}</option></select></Field>
+          <Field label={t("tools.stonesOther")}><input type="number" min="0" step="100" value={form.stones} onChange={set("stones")} /></Field>
+          <Field label={t("tools.margin")}><input type="number" min="0" step="0.5" value={form.margin} onChange={set("margin")} /></Field>
+          <Field label={t("tools.tax")} hint={t("tools.taxHint")}><input type="number" min="0" step="0.5" value={form.tax} onChange={set("tax")} /></Field>
         </div>
         <div className="tool-results">
-          <Result label="Gold content" value={lkr(result.metal)} />
-          <Result label="Wastage" value={lkr(result.wastage)} />
-          <Result label="Making charge" value={lkr(result.making)} />
-          <Result label="Stones and materials" value={lkr(num(form.stones))} />
-          <Result label="Total cost" value={lkr(result.cost)} />
-          <Result label="Margin" value={lkr(result.margin)} />
-          <Result label="Tax" value={lkr(result.tax)} />
-          <Result label="Selling price" value={lkr(result.total)} strong />
-          <p className="tool-foot">{lkr(result.perGram)} per gram of finished piece</p>
+          <Result label={t("tools.goldContent")} value={lkr(result.metal)} />
+          <Result label={t("tools.wastageRow")} value={lkr(result.wastage)} />
+          <Result label={t("tools.makingRow")} value={lkr(result.making)} />
+          <Result label={t("tools.stonesRow")} value={lkr(num(form.stones))} />
+          <Result label={t("tools.totalCost")} value={lkr(result.cost)} />
+          <Result label={t("tools.marginRow")} value={lkr(result.margin)} />
+          <Result label={t("tools.taxRow")} value={lkr(result.tax)} />
+          <Result label={t("tools.sellingPrice")} value={lkr(result.total)} strong />
+          <p className="tool-foot">{t("tools.perGramFinished", { price: lkr(result.perGram) })}</p>
         </div>
       </div>
     </section>
@@ -95,6 +97,7 @@ function PiecePricer({ pureGramPrice }) {
 
 /** Old gold exchange: pure content, 22K equivalent and value after the shop's deduction. */
 function OldGoldExchange({ pureGramPrice }) {
+  const { t } = useT();
   const [form, setForm] = useState({ weight: "10", karat: "22", deduction: "5", gramPrice: pureGramPrice ? String(Math.round(pureGramPrice)) : "" });
   const set = (key) => (event) => setForm((current) => ({ ...current, [key]: event.target.value }));
   const pure = num(form.weight) * num(form.karat) / 24;
@@ -105,23 +108,23 @@ function OldGoldExchange({ pureGramPrice }) {
     <section className="card panel tool-card" id="old-gold">
       <div className="section-header">
         <div>
-          <h2 className="section-title">Old gold exchange</h2>
-          <p className="section-sub">Value a customer&rsquo;s old jewellery by its pure gold content, less your melting and testing deduction.</p>
+          <h2 className="section-title">{t("tools.oldTitle")}</h2>
+          <p className="section-sub">{t("tools.oldSubWeb")}</p>
         </div>
       </div>
       <div className="tool-grid">
         <div className="studio-field-grid">
-          <Field label="Weight (g)"><input type="number" min="0" step="0.01" value={form.weight} onChange={set("weight")} /></Field>
-          <Field label="Tested purity"><select value={form.karat} onChange={set("karat")}>{KARATS.map((karat) => <option key={karat} value={karat}>{karat}K</option>)}</select></Field>
-          <Field label="Deduction (%)"><input type="number" min="0" max="100" step="0.5" value={form.deduction} onChange={set("deduction")} /></Field>
-          <Field label="24K gold rate (LKR / g)"><input type="number" min="0" step="1" value={form.gramPrice} onChange={set("gramPrice")} /></Field>
+          <Field label={t("tools.weight")}><input type="number" min="0" step="0.01" value={form.weight} onChange={set("weight")} /></Field>
+          <Field label={t("tools.testedPurity")}><select value={form.karat} onChange={set("karat")}>{KARATS.map((karat) => <option key={karat} value={karat}>{karat}K</option>)}</select></Field>
+          <Field label={t("tools.deduction")}><input type="number" min="0" max="100" step="0.5" value={form.deduction} onChange={set("deduction")} /></Field>
+          <Field label={t("tools.rate24")}><input type="number" min="0" step="1" value={form.gramPrice} onChange={set("gramPrice")} /></Field>
         </div>
         <div className="tool-results">
-          <Result label="Pure gold (24K)" value={`${pure.toFixed(3)} g`} />
-          <Result label="22K equivalent" value={`${(pure * 24 / 22).toFixed(3)} g · ${(pure * 24 / 22 / 8).toFixed(2)} sov`} />
-          <Result label="Gross value" value={lkr(gross)} />
-          <Result label="Deduction" value={`− ${lkr(deduction)}`} />
-          <Result label="Exchange value" value={lkr(gross - deduction)} strong />
+          <Result label={t("tools.pure24")} value={`${pure.toFixed(3)} g`} />
+          <Result label={t("tools.equiv22")} value={`${(pure * 24 / 22).toFixed(3)} g · ${(pure * 24 / 22 / 8).toFixed(2)} ${t("tools.sov")}`} />
+          <Result label={t("tools.gross")} value={lkr(gross)} />
+          <Result label={t("tools.deduction")} value={`− ${lkr(deduction)}`} />
+          <Result label={t("tools.exchange")} value={lkr(gross - deduction)} strong />
         </div>
       </div>
     </section>
@@ -130,6 +133,7 @@ function OldGoldExchange({ pureGramPrice }) {
 
 /** Weight and purity converter between local and international units. */
 function UnitConverter() {
+  const { t } = useT();
   const [value, setValue] = useState("1");
   const [unit, setUnit] = useState("sov");
   const [fromKarat, setFromKarat] = useState("22");
@@ -140,20 +144,20 @@ function UnitConverter() {
     <section className="card panel tool-card" id="converter">
       <div className="section-header">
         <div>
-          <h2 className="section-title">Weight and purity converter</h2>
-          <p className="section-sub">Convert between grams, sovereigns, tola and troy ounces, and see the equivalent weight at each purity.</p>
+          <h2 className="section-title">{t("tools.convertTitle")}</h2>
+          <p className="section-sub">{t("tools.convertSubWeb")}</p>
         </div>
       </div>
       <div className="tool-grid">
         <div className="studio-field-grid">
-          <Field label="Amount"><input type="number" min="0" step="0.001" value={value} onChange={(event) => setValue(event.target.value)} /></Field>
-          <Field label="Unit"><select value={unit} onChange={(event) => setUnit(event.target.value)}>{UNITS.map(([key, label]) => <option key={key} value={key}>{label}</option>)}</select></Field>
-          <Field label="Purity of this gold"><select value={fromKarat} onChange={(event) => setFromKarat(event.target.value)}>{KARATS.map((karat) => <option key={karat} value={karat}>{karat}K</option>)}</select></Field>
+          <Field label={t("tools.amount")}><input type="number" min="0" step="0.001" value={value} onChange={(event) => setValue(event.target.value)} /></Field>
+          <Field label={t("tools.unit")}><select value={unit} onChange={(event) => setUnit(event.target.value)}>{UNITS.map(([key, label]) => <option key={key} value={key}>{t(label)}</option>)}</select></Field>
+          <Field label={t("tools.purityOf")}><select value={fromKarat} onChange={(event) => setFromKarat(event.target.value)}>{KARATS.map((karat) => <option key={karat} value={karat}>{karat}K</option>)}</select></Field>
         </div>
         <div className="tool-results">
-          {UNITS.map(([key, label, factor]) => <Result key={key} label={label} value={(grams / factor).toLocaleString("en-US", { maximumFractionDigits: 4 })} />)}
-          <p className="tool-foot">Same pure gold at other purities</p>
-          {[24, 22, 18].map((karat) => <Result key={karat} label={`${karat}K weight`} value={`${(pure * 24 / karat).toFixed(3)} g`} />)}
+          {UNITS.map(([key, label, factor]) => <Result key={key} label={t(label)} value={(grams / factor).toLocaleString("en-US", { maximumFractionDigits: 4 })} />)}
+          <p className="tool-foot">{t("tools.samePure")}</p>
+          {[24, 22, 18].map((karat) => <Result key={karat} label={t("tools.weightAt", { k: karat })} value={`${(pure * 24 / karat).toFixed(3)} g`} />)}
         </div>
       </div>
     </section>
@@ -162,6 +166,7 @@ function UnitConverter() {
 
 /** Purchase planner: how much gold a budget buys at today's dealer rates. */
 function BudgetPlanner({ dealerRates }) {
+  const { t } = useT();
   const [budget, setBudget] = useState("1000000");
   const rows = [24, 22, 18].map((karat) => {
     const rate = dealerRates[karat];
@@ -173,20 +178,20 @@ function BudgetPlanner({ dealerRates }) {
     <section className="card panel tool-card" id="planner">
       <div className="section-header">
         <div>
-          <h2 className="section-title">Purchase planner</h2>
-          <p className="section-sub">See how much gold a restocking budget buys at today&rsquo;s best published dealer selling rate for each purity.</p>
+          <h2 className="section-title">{t("tools.planTitle")}</h2>
+          <p className="section-sub">{t("tools.planSub")}</p>
         </div>
       </div>
       <div className="tool-grid">
         <div className="studio-field-grid">
-          <Field label="Budget (LKR)"><input type="number" min="0" step="10000" value={budget} onChange={(event) => setBudget(event.target.value)} /></Field>
+          <Field label={t("tools.budget")}><input type="number" min="0" step="10000" value={budget} onChange={(event) => setBudget(event.target.value)} /></Field>
         </div>
         <div className="tool-results">
           {rows.map((row) => (
             <Result
               key={row.karat}
-              label={`${row.karat}K at ${row.rate ? lkr(row.rate) : "—"} / 8 g`}
-              value={row.grams != null ? `${row.grams.toFixed(2)} g · ${(row.grams / 8).toFixed(2)} sov` : "No current rate"}
+              label={t("tools.planRow", { k: row.karat, rate: row.rate ? lkr(row.rate) : "—" })}
+              value={row.grams != null ? `${row.grams.toFixed(2)} g · ${(row.grams / 8).toFixed(2)} ${t("tools.sov")}` : t("tools.noRate")}
             />
           ))}
         </div>
@@ -196,13 +201,14 @@ function BudgetPlanner({ dealerRates }) {
 }
 
 export default function BusinessTools({ pureGramPrice, dealerRates }) {
+  const { t } = useT();
   return (
     <>
       <nav className="tool-jump" aria-label="Tools on this page">
-        <a href="#piece-pricer">Price a piece</a>
-        <a href="#old-gold">Old gold exchange</a>
-        <a href="#converter">Converter</a>
-        <a href="#planner">Purchase planner</a>
+        <a href="#piece-pricer">{t("tools.jumpPrice")}</a>
+        <a href="#old-gold">{t("tools.jumpOld")}</a>
+        <a href="#converter">{t("tools.jumpConvert")}</a>
+        <a href="#planner">{t("tools.jumpPlan")}</a>
       </nav>
       <PiecePricer pureGramPrice={pureGramPrice} />
       <OldGoldExchange pureGramPrice={pureGramPrice} />

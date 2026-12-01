@@ -1,3 +1,4 @@
+import { getT } from "@/lib/i18n-server";
 import { getData } from "@/lib/data";
 
 export const dynamic = "force-dynamic";
@@ -14,22 +15,23 @@ const ENDPOINTS = [
   ["/data/refresh.json", "Status and timing of the latest pipeline run."],
 ];
 
-export default function DataPage() {
+export default async function DataPage() {
+  const { t } = await getT();
   const catalogue = getData("datasets") || { datasets: [] };
   const refresh = getData("refresh") || {};
 
   return (
     <div className="page">
       <header className="page-head">
-        <p className="page-kicker">Open data</p>
-        <h1>Datasets and API</h1>
-        <p>Download the dated datasets behind every chart and model, or read them programmatically. Data refreshes automatically three times a day.</p>
+        <p className="page-kicker">{t("dataPage.kicker")}</p>
+        <h1>{t("dataPage.title")}</h1>
+        <p>{t("dataPage.sub")}</p>
       </header>
 
       <section className="card panel">
         <div className="section-header">
           <div>
-            <h2 className="section-title">Download datasets (CSV)</h2>
+            <h2 className="section-title">{t("dataPage.download")}</h2>
             <p className="section-sub">Last generated {catalogue.generated_at ? new Date(catalogue.generated_at).toLocaleString("en-GB", { timeZone: "Asia/Colombo" }) : "—"} Colombo time. {catalogue.license}</p>
           </div>
           <span className={`badge ${refresh.status === "success" ? "badge-success" : "badge-warning"}`}>{refresh.status === "success" ? "Pipeline healthy" : "Check data health"}</span>
@@ -42,7 +44,7 @@ export default function DataPage() {
               <p className="section-sub">{dataset.rows.toLocaleString("en-US")} rows · {dataset.first_date || "—"} to {dataset.last_date || "—"} · {dataset.size_kb} KB</p>
               <p className="section-sub">Source: {dataset.source}</p>
               <p className="dataset-columns">{dataset.columns.join(" · ")}</p>
-              <a className="btn btn-secondary" href={dataset.file} download>Download CSV</a>
+              <a className="btn btn-secondary" href={dataset.file} download>{t("dataPage.button")}</a>
             </article>
           ))}
           {catalogue.datasets.length === 0 && <p className="section-sub">Datasets appear after the next pipeline run.</p>}
@@ -52,7 +54,7 @@ export default function DataPage() {
       <section className="card panel">
         <div className="section-header">
           <div>
-            <h2 className="section-title">Public API</h2>
+            <h2 className="section-title">{t("dataPage.api")}</h2>
             <p className="section-sub">Read-only JSON over HTTPS, no key required, CORS enabled. Base URL: https://aurumwatchlk.vercel.app</p>
           </div>
         </div>

@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "mobile/**"
+      - "web/public/i18n/**"
   workflow_dispatch:
     inputs:
       build_apk:
@@ -52,6 +53,9 @@ jobs:
           token: ${{ secrets.EXPO_TOKEN }}
       - if: steps.token.outputs.ready == 'true'
         run: npm ci
+      - name: Bundle the shared translations
+        if: steps.token.outputs.ready == 'true'
+        run: npm run sync-strings
       - name: Publish over-the-air update
         if: steps.token.outputs.ready == 'true' && github.event_name == 'push'
         run: eas update --channel production --environment production --message "${{ github.event.head_commit.message }}" --non-interactive

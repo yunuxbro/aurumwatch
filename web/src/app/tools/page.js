@@ -1,3 +1,4 @@
+import { getT } from "@/lib/i18n-server";
 import { getData } from "@/lib/data";
 import { todayInSriLanka } from "@/lib/date";
 import { bestCurrentShopRates, latestDealerRates } from "@/lib/summary";
@@ -6,7 +7,8 @@ import BusinessTools from "@/components/BusinessTools";
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Business tools | AurumWatch LK" };
 
-export default function ToolsPage() {
+export default async function ToolsPage() {
+  const { t } = await getT();
   const market = getData("market_reference") || {};
   const rates = latestDealerRates((getData("dealer_quotes") || {}).rows);
   const best = bestCurrentShopRates(rates, todayInSriLanka());
@@ -16,9 +18,9 @@ export default function ToolsPage() {
   return (
     <div className="page">
       <header className="page-head">
-        <p className="page-kicker">For jewellery businesses</p>
-        <h1>Business tools</h1>
-        <p>Price a piece, value old gold, convert weights and plan purchases with today&rsquo;s rates. Everything runs in your browser; nothing you type is stored.</p>
+        <p className="page-kicker">{t("toolsPage.kicker")}</p>
+        <h1>{t("toolsPage.title")}</h1>
+        <p>{t("toolsPage.sub")}</p>
       </header>
       <BusinessTools pureGramPrice={pureGramPrice} dealerRates={best} />
     </div>

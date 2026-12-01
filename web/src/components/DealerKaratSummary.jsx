@@ -1,3 +1,4 @@
+import { getT } from "@/lib/i18n-server";
 import { daysSinceDate, todayInSriLanka } from "@/lib/date";
 import { lkr } from "@/lib/format";
 
@@ -11,7 +12,8 @@ function per8g(item) {
   return null;
 }
 
-export default function DealerKaratSummary({ items = [] }) {
+export default async function DealerKaratSummary({ items = [] }) {
+  const { t } = await getT();
   const today = todayInSriLanka();
   const grouped = new Map();
   items.forEach((item) => {
@@ -34,16 +36,16 @@ export default function DealerKaratSummary({ items = [] }) {
     <section className="card panel">
       <div className="section-header">
         <div>
-          <h2 className="section-title">Current dealer prices by purity</h2>
+          <h2 className="section-title">{t("byPurity.title")}</h2>
           <p className="section-sub">
-            Published selling/listed prices normalized to LKR per 8 g. Blank means that shop has no recent listed rate for that karat.
+            {t("byPurity.sub")}
           </p>
         </div>
       </div>
       <div className="scroll-x">
         <table className="data-table">
           <thead>
-            <tr><th scope="col">Seller</th>{KARATS.map((karat) => <th scope="col" key={karat}>{karat}K · LKR / 8 g</th>)}</tr>
+            <tr><th scope="col">{t("byPurity.seller")}</th>{KARATS.map((karat) => <th scope="col" key={karat}>{karat}K · LKR / 8 g</th>)}</tr>
           </thead>
           <tbody>
             {shops.map(({ shop, prices }) => (
@@ -57,7 +59,7 @@ export default function DealerKaratSummary({ items = [] }) {
                         <small>{quote.side} · {quote.date}</small>
                       </span>
                     ))}
-                    {!prices.has(karat) && <span className="text-muted">Not listed</span>}
+                    {!prices.has(karat) && <span className="text-muted">{t("byPurity.notListed")}</span>}
                   </td>
                 ))}
               </tr>
@@ -67,7 +69,7 @@ export default function DealerKaratSummary({ items = [] }) {
         </table>
       </div>
       <p className="section-sub" style={{ marginTop: ".75rem" }}>
-        Only seller-published karat prices are shown; missing rates are not estimated from another purity.
+        {t("byPurity.note")}
       </p>
     </section>
   );

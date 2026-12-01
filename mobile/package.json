@@ -27,7 +27,8 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "sync-strings": "node -e \"require('fs').copyFileSync('../web/public/i18n/strings.json','src/strings.json')\""
   },
   "private": true,
   "devDependencies": {

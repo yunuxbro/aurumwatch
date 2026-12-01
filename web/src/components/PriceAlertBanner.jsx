@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { lkr } from "@/lib/format";
+import { useT } from "./I18nProvider";
 
 const ALERT_KEY = "aw-alert";
 
@@ -17,6 +18,7 @@ function read() {
 /** Shows a banner when the 22K dealer guide crosses a level the user set in Settings. */
 export default function PriceAlertBanner({ price, date }) {
   const [message, setMessage] = useState(null);
+  const { t } = useT();
 
   useEffect(() => {
     const check = () => {
@@ -24,14 +26,14 @@ export default function PriceAlertBanner({ price, date }) {
       const above = Number(alert.above), below = Number(alert.below);
       const stamp = `${date}:${price}`;
       if (!price || alert.dismissed === stamp) return setMessage(null);
-      if (above > 0 && price > above) return setMessage({ stamp, text: `22K is ${lkr(price)} per 8 g, above your alert level of ${lkr(above)}.` });
-      if (below > 0 && price < below) return setMessage({ stamp, text: `22K is ${lkr(price)} per 8 g, below your alert level of ${lkr(below)}.` });
+      if (above > 0 && price > above) return setMessage({ stamp, text: t("alertBanner.above", { price: lkr(price), level: lkr(above) }) });
+      if (below > 0 && price < below) return setMessage({ stamp, text: t("alertBanner.below", { price: lkr(price), level: lkr(below) }) });
       return setMessage(null);
     };
     const timer = setTimeout(check, 0);
     window.addEventListener("aw-alert-change", check);
     return () => { clearTimeout(timer); window.removeEventListener("aw-alert-change", check); };
-  }, [price, date]);
+  }, [price, date, t]);
 
   if (!message) return null;
   const dismiss = () => {
@@ -41,8 +43,8 @@ export default function PriceAlertBanner({ price, date }) {
   return (
     <div className="price-alert" role="status">
       <span className="price-alert-dot" aria-hidden="true" />
-      <p><b>Price alert.</b> {message.text} <Link href="/settings">Change alert</Link></p>
-      <button type="button" className="btn btn-secondary" onClick={dismiss}>Dismiss</button>
+      <p><b>{t("alertBanner.title")}</b> {message.text} <Link href="/settings">{t("alertBanner.change")}</Link></p>
+      <button type="button" className="btn btn-secondary" onClick={dismiss}>{t("alertBanner.dismiss")}</button>
     </div>
   );
 }

@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 import { lkr } from "@/lib/format";
+import { useT } from "./I18nProvider";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 export const PREFS_KEY = "aw-prefs";
 export const ALERT_KEY = "aw-alert";
@@ -45,6 +47,7 @@ function Choice({ label, value, options, onChange }) {
 }
 
 export default function SettingsPanel({ currentPrice }) {
+  const { t } = useT();
   const [theme, setTheme] = useState("dark");
   const [prefs, setPrefs] = useState(DEFAULT_PREFS);
   const [alert, setAlert] = useState({ above: "", below: "" });
@@ -74,7 +77,7 @@ export default function SettingsPanel({ currentPrice }) {
     try { localStorage.setItem("aw-theme", value); } catch { /* applies for this visit */ }
     document.documentElement.classList.toggle("dark", value === "dark");
     window.dispatchEvent(new Event("aw-theme-change"));
-    flash("Theme saved");
+    flash(t("settingsWeb.saved"));
   };
 
   const changePref = (key) => (value) => {
@@ -82,14 +85,14 @@ export default function SettingsPanel({ currentPrice }) {
     setPrefs(next);
     writeJson(PREFS_KEY, next);
     applyPrefs(next);
-    flash("Preference saved");
+    flash(t("settingsWeb.saved"));
   };
 
   const saveAlert = (event) => {
     event.preventDefault();
     writeJson(ALERT_KEY, { above: alert.above, below: alert.below, dismissed: null });
     window.dispatchEvent(new Event("aw-alert-change"));
-    flash(alert.above || alert.below ? "Price alert saved" : "Price alert cleared");
+    flash(t("settingsWeb.saved"));
   };
 
   return (
@@ -97,34 +100,34 @@ export default function SettingsPanel({ currentPrice }) {
       <section className="card panel">
         <div className="section-header">
           <div>
-            <h2 className="section-title">Appearance</h2>
-            <p className="section-sub">Saved on this device. Signed-in users can also keep their theme in their account.</p>
+            <h2 className="section-title">{t("settingsWeb.appearance")}</h2>
+            <p className="section-sub">{t("settingsWeb.appearanceSub")}</p>
           </div>
           {saved && <span className="badge badge-success" role="status">{saved}</span>}
         </div>
-        <Choice label="Theme" value={theme} options={[["dark", "Dark gold"], ["light", "Ivory"]]} onChange={changeTheme} />
-        <Choice label="Animations" value={prefs.motion} options={[["full", "Full"], ["reduced", "Reduced"]]} onChange={changePref("motion")} />
-        <Choice label="Text size" value={prefs.textSize} options={[["normal", "Normal"], ["large", "Large"]]} onChange={changePref("textSize")} />
+        <div className="settings-row"><span className="settings-label">{t("nav.language")}</span><LanguageSwitcher variant="full" /></div>
+        <Choice label={t("settingsWeb.theme")} value={theme} options={[["dark", t("settingsWeb.dark")], ["light", t("settingsWeb.light")]]} onChange={changeTheme} />
+        <Choice label={t("settingsWeb.animations")} value={prefs.motion} options={[["full", t("settingsWeb.full")], ["reduced", t("settingsWeb.reduced")]]} onChange={changePref("motion")} />
+        <Choice label={t("settingsWeb.textSize")} value={prefs.textSize} options={[["normal", t("settingsWeb.normal")], ["large", t("settingsWeb.large")]]} onChange={changePref("textSize")} />
       </section>
 
       <section className="card panel">
         <div className="section-header">
           <div>
-            <h2 className="section-title">Price alerts</h2>
+            <h2 className="section-title">{t("settings.alerts")}</h2>
             <p className="section-sub">
-              Get a banner on any page when the 22K dealer guide crosses your level. Today&rsquo;s guide: <b>{currentPrice ? lkr(currentPrice) : "unavailable"}</b> per 8 g.
-              The mobile app can also send phone notifications.
+              {t("settingsWeb.alertsSub", { price: currentPrice ? lkr(currentPrice) : t("settingsWeb.unavailable") })}
             </p>
           </div>
         </div>
         <form className="account-form" onSubmit={saveAlert}>
           <div className="studio-field-grid">
-            <label className="studio-field"><span>Alert me when 22K rises above (LKR / 8 g)</span><input type="number" min="0" step="500" value={alert.above} onChange={(event) => setAlert((current) => ({ ...current, above: event.target.value }))} placeholder="e.g. 330000" /></label>
-            <label className="studio-field"><span>Alert me when 22K falls below (LKR / 8 g)</span><input type="number" min="0" step="500" value={alert.below} onChange={(event) => setAlert((current) => ({ ...current, below: event.target.value }))} placeholder="e.g. 300000" /></label>
+            <label className="studio-field"><span>{t("settings.above")}</span><input type="number" min="0" step="500" value={alert.above} onChange={(event) => setAlert((current) => ({ ...current, above: event.target.value }))} placeholder="e.g. 330000" /></label>
+            <label className="studio-field"><span>{t("settings.below")}</span><input type="number" min="0" step="500" value={alert.below} onChange={(event) => setAlert((current) => ({ ...current, below: event.target.value }))} placeholder="e.g. 300000" /></label>
           </div>
           <div className="settings-actions">
-            <button type="submit" className="btn btn-primary">Save alert</button>
-            <button type="button" className="btn btn-secondary" onClick={() => { setAlert({ above: "", below: "" }); writeJson(ALERT_KEY, { above: "", below: "" }); window.dispatchEvent(new Event("aw-alert-change")); flash("Price alert cleared"); }}>Clear</button>
+            <button type="submit" className="btn btn-primary">{t("settings.saveAlert")}</button>
+            <button type="button" className="btn btn-secondary" onClick={() => { setAlert({ above: "", below: "" }); writeJson(ALERT_KEY, { above: "", below: "" }); window.dispatchEvent(new Event("aw-alert-change")); flash(t("settingsWeb.saved")); }}>{t("settingsWeb.clear")}</button>
           </div>
         </form>
       </section>
@@ -132,10 +135,10 @@ export default function SettingsPanel({ currentPrice }) {
       <section className="card panel">
         <div className="section-header">
           <div>
-            <h2 className="section-title">Privacy and data</h2>
-            <p className="section-sub">Calculators run in your browser and store nothing. Settings and alerts stay on this device. Account uploads are private and never train the public models.</p>
+            <h2 className="section-title">{t("settingsWeb.privacy")}</h2>
+            <p className="section-sub">{t("settingsWeb.privacySub")}</p>
           </div>
-          <button type="button" className="btn btn-secondary" onClick={() => { try { [PREFS_KEY, ALERT_KEY, "aw-theme"].forEach((key) => localStorage.removeItem(key)); } catch { /* nothing stored */ } setPrefs(DEFAULT_PREFS); setAlert({ above: "", below: "" }); applyPrefs(DEFAULT_PREFS); changeTheme("dark"); flash("Device settings reset"); }}>Reset this device</button>
+          <button type="button" className="btn btn-secondary" onClick={() => { try { [PREFS_KEY, ALERT_KEY, "aw-theme"].forEach((key) => localStorage.removeItem(key)); } catch { /* nothing stored */ } setPrefs(DEFAULT_PREFS); setAlert({ above: "", below: "" }); applyPrefs(DEFAULT_PREFS); changeTheme("dark"); flash(t("settingsWeb.saved")); }}>{t("settingsWeb.reset")}</button>
         </div>
       </section>
     </>

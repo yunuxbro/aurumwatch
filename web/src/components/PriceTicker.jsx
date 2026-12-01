@@ -1,3 +1,4 @@
+import { getT } from "@/lib/i18n-server";
 import { lkr } from "@/lib/format";
 
 function change(latest, previous) {
@@ -16,16 +17,17 @@ function Delta({ value }) {
 }
 
 /** Continuously scrolling strip of the latest benchmark prices (server-rendered, CSS-animated). */
-export default function PriceTicker({ market = {}, candles = {}, dealerPrice = null }) {
+export default async function PriceTicker({ market = {}, candles = {}, dealerPrice = null }) {
+  const { t } = await getT();
   const rows = candles.rows || [];
   const [previous, latest] = rows.slice(-2);
   const items = [
     { label: "24K · 8 g", value: lkr(market.lkr_per_8g_24k), delta: change(latest?.close_24k, previous?.close_24k) },
     { label: "22K · 8 g", value: lkr(market.lkr_per_8g_22k), delta: change(latest?.close_22k ?? latest?.close, previous?.close_22k ?? previous?.close) },
     { label: "18K · 8 g", value: lkr(market.lkr_per_8g_18k), delta: null },
-    { label: "Gold · USD/oz", value: Number.isFinite(market.gold_usd_per_oz) ? `US$ ${market.gold_usd_per_oz.toLocaleString("en-US", { maximumFractionDigits: 1 })}` : null, delta: null },
+    { label: t("ticker.gold"), value: Number.isFinite(market.gold_usd_per_oz) ? `US$ ${market.gold_usd_per_oz.toLocaleString("en-US", { maximumFractionDigits: 1 })}` : null, delta: null },
     { label: "USD / LKR", value: Number.isFinite(market.usd_lkr) ? market.usd_lkr.toFixed(2) : null, delta: null },
-    { label: "Dealer 22K guide", value: dealerPrice ? lkr(dealerPrice) : null, delta: null },
+    { label: t("ticker.dealer"), value: dealerPrice ? lkr(dealerPrice) : null, delta: null },
   ].filter((item) => item.value);
 
   if (items.length === 0) return null;

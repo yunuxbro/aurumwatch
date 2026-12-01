@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { accountRequest } from "@/lib/account-api";
+import { useT } from "./I18nProvider";
 
 function PersonIcon() {
   return (
@@ -15,6 +16,7 @@ function PersonIcon() {
 }
 
 export default function AccountMenu() {
+  const { t } = useT();
   const pathname = usePathname();
   const router = useRouter();
   const menuRef = useRef(null);
@@ -125,10 +127,10 @@ export default function AccountMenu() {
     return (
       <div className="account-actions">
         <Link className="account-signin-link" href="/login?mode=sign_in">
-          Sign in
+          {t("account.signIn")}
         </Link>
         <Link className="account-create-link" href="/login?mode=sign_up">
-          Create account
+          {t("account.create")}
         </Link>
         {status && <span className="account-actions-error" title={status}>Account setup needed</span>}
       </div>

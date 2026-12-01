@@ -3,27 +3,29 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { useT } from "./I18nProvider";
 
 const PRIMARY_NAV = [
-  ["/", "Overview"],
-  ["/prices", "Prices"],
-  ["/risk", "Exposure"],
-  ["/tools", "Tools"],
-  ["/design", "Design studio"],
+  ["/", "nav.overview"],
+  ["/prices", "nav.prices"],
+  ["/risk", "nav.exposure"],
+  ["/tools", "nav.tools"],
+  ["/design", "nav.design"],
 ];
 
 const MORE_NAV = [
-  ["/shops", "Gold shops", "Every tracked seller and its latest rates"],
-  ["/changes", "Market history", "What moved the price and when"],
-  ["/health", "Data health & forecast", "Sources, freshness and model accuracy"],
-  ["/app", "Mobile app", "Download the Android app"],
-  ["/data", "Open data & API", "Download datasets or use the API"],
-  ["/settings", "Settings", "Theme, alerts and accessibility"],
+  ["/shops", "nav.shops", "nav.shopsHint"],
+  ["/changes", "nav.history", "nav.historyHint"],
+  ["/health", "nav.health", "nav.healthHint"],
+  ["/app", "nav.app", "nav.appHint"],
+  ["/data", "nav.data", "nav.dataHint"],
+  ["/settings", "nav.settings", "nav.settingsHint"],
 ];
 const MORE_PATHS = MORE_NAV.map(([href]) => href);
 
 export default function NavLinks() {
   const path = usePathname();
+  const { t } = useT();
   const [moreOpen, setMoreOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const navRef = useRef(null);
@@ -63,7 +65,7 @@ export default function NavLinks() {
             ? <path d="m5 5 10 10M15 5 5 15" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
             : <path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />}
         </svg>
-        <span>{mobileOpen ? "Close" : "Menu"}</span>
+        <span>{mobileOpen ? t("nav.close") : t("nav.menu")}</span>
       </button>
       <div id="primary-navigation" className={`nav-primary-links${mobileOpen ? " nav-primary-links-open" : ""}`}>
         {PRIMARY_NAV.map(([href, label]) => (
@@ -77,7 +79,7 @@ export default function NavLinks() {
               setMobileOpen(false);
             }}
           >
-            {label}
+            {t(label)}
           </Link>
         ))}
         <div className={`nav-more${MORE_PATHS.includes(path) ? " nav-more-active" : ""}${moreOpen ? " nav-more-open" : ""}`}>
@@ -88,7 +90,7 @@ export default function NavLinks() {
             aria-haspopup="true"
             onClick={() => setMoreOpen((open) => !open)}
           >
-            More
+            {t("nav.more")}
             <svg aria-hidden="true" viewBox="0 0 16 16" fill="none">
               <path d="m4 6 4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
@@ -109,8 +111,8 @@ export default function NavLinks() {
                   setMobileOpen(false);
                 }}
               >
-                <strong>{label}</strong>
-                <span>{hint}</span>
+                <strong>{t(label)}</strong>
+                <span>{t(hint)}</span>
               </Link>
             ))}
           </div>

@@ -1,3 +1,4 @@
+import { getT } from "@/lib/i18n-server";
 import Link from "next/link";
 import { getData } from "@/lib/data";
 import DealerPriceTable from "@/components/DealerPriceTable";
@@ -6,15 +7,16 @@ import { ADDITIONAL_GOLD_SHOPS } from "@/lib/dealer-pricing";
 
 export const dynamic = "force-dynamic";
 
-export default function Prices() {
+export default async function Prices() {
+  const { t } = await getT();
   const feed = getData("dealer_quotes") || {};
   const items = Array.isArray(feed.rows) ? feed.rows : [];
 
   return (
     <div className="page">
       <header className="page-head">
-        <p className="page-kicker">Sri Lankan dealer feed</p>
-        <h1>Gold prices</h1>
+        <p className="page-kicker">{t("pricesPage.kicker")}</p>
+        <h1>{t("pricesPage.title")}</h1>
         <p>
           Compare published buying, selling, and listed gold prices in rupees.
           Each price keeps its own rate date and the separate time it was observed.
@@ -26,7 +28,7 @@ export default function Prices() {
       <section className="card panel">
         <div className="section-header">
           <div>
-            <h2 className="section-title">Dealer price board</h2>
+            <h2 className="section-title">{t("pricesPage.board")}</h2>
             <p className="section-sub">
               Source: public Sri Lankan dealer feed
               {feed.last_fetched_at && ` · Last collected ${new Date(feed.last_fetched_at).toLocaleString("en-LK", { timeZone: "Asia/Colombo" })}`}
@@ -49,7 +51,7 @@ export default function Prices() {
       <section className="card panel">
         <div className="section-header">
           <div>
-            <h2 className="section-title">More Sri Lankan gold shops</h2>
+            <h2 className="section-title">{t("pricesPage.more")}</h2>
             <p className="section-sub">
               These five jewellers are available for quote comparison. A shop is not shown with a price unless a dated rate can be verified.
             </p>

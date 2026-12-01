@@ -1,3 +1,4 @@
+import { getT } from "@/lib/i18n-server";
 import { getData } from "@/lib/data";
 import { pct, lkr } from "@/lib/format";
 import Banner from "@/components/Banner";
@@ -68,7 +69,8 @@ function Driver({ name, hint, value, max, total, gold }) {
   );
 }
 
-export default function Home() {
+export default async function Home() {
+  const { t } = await getT();
   const allRisk = getData("risk") || {};
   const risk = allRisk.h7 || {};
   const flags = getData("anomalies") || [];
@@ -112,9 +114,9 @@ export default function Home() {
   return (
     <div className="page">
       <div className="page-head">
-        <p className="page-kicker">Daily market overview</p>
-        <h1>Latest gold brief</h1>
-        <p>Current Sri Lankan dealer references with Pettah comparisons when recent shop quotes are available.</p>
+        <p className="page-kicker">{t("home.kicker")}</p>
+        <h1>{t("home.title")}</h1>
+        <p>{t("home.sub")}</p>
       </div>
 
       <PriceTicker market={market} candles={candles} dealerPrice={pricing.quoteIsCurrent ? currentPrice : null} />
@@ -189,21 +191,21 @@ export default function Home() {
         </div>
       </section>
 
-      <RiskRangeCard risk={risk} title="7-day stock risk range" />
+      <RiskRangeCard risk={risk} title={t("home.riskTitle")} />
 
       <Banner risk={risk} />
 
       <section className="card panel" aria-label="Pettah report freshness">
         <div className="section-header">
           <div>
-            <h2 className="section-title">Pettah report freshness</h2>
+            <h2 className="section-title">{t("home.freshness")}</h2>
             <p className="section-sub">
-              Dealer listings are the current local reference. Pettah is sparse press data; no values are filled between reports.
+              {t("home.freshnessSub")}
             </p>
-            <p className="section-sub">Latest Pettah report: {lastPettahQuote?.date || "not available"}</p>
+            <p className="section-sub">{t("home.latestPettah", { date: lastPettahQuote?.date || "—" })}</p>
           </div>
           <span className={`badge ${pettahAgeDays != null && pettahAgeDays > 30 ? "badge-warning" : "badge-info"}`}>
-            {pettahAgeDays == null ? "Pettah age unavailable" : `Days since last Pettah report: ${pettahAgeDays}`}
+            {pettahAgeDays == null ? "Pettah age unavailable" : t("home.daysSince", { n: pettahAgeDays })}
           </span>
         </div>
       </section>
@@ -213,7 +215,7 @@ export default function Home() {
         <section className="card panel">
           <div className="section-header">
             <div>
-              <h2 className="section-title">Market benchmark by purity</h2>
+              <h2 className="section-title">{t("home.byPurity")}</h2>
               <p className="section-sub">
                 Derived from {market.gold_source || "gold feed"} and {market.fx_source || "USD/LKR feed"} · {market.gold_date || "date unavailable"}
               </p>
