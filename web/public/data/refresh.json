@@ -1,115 +1,80 @@
 {
-  "status": "success",
-  "started_at": "2026-11-30T19:35:25+00:00",
-  "finished_at": "2026-11-30T19:35:33+00:00",
-  "duration_seconds": 7.7,
-  "last_success_at": "2026-11-30T19:35:33+00:00",
-  "error": null,
+  "status": "failed",
+  "started_at": "2026-11-26T04:31:55+00:00",
+  "finished_at": "2026-11-26T04:33:56+00:00",
+  "duration_seconds": 121.4,
+  "last_success_at": "2026-11-20T08:59:08+00:00",
+  "error": "world_gold: RuntimeError: World gold refresh failed for Stooq and Yahoo Finance: 404 Client Error: Not Found for url: https://stooq.com/q/d/l/?s=xauusd&i=d; Yahoo Finance returned no gold-futures closing prices",
   "warnings": [],
   "steps": [
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-11-30T19:35:25+00:00",
+      "started_at": "2026-11-26T04:31:55+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
-      "status": "success",
-      "started_at": "2026-11-30T19:35:25+00:00",
-      "return_code": 0,
-      "error": null
-    },
-    {
-      "name": "usd_lkr",
-      "status": "success",
-      "started_at": "2026-11-30T19:35:27+00:00",
-      "return_code": 0,
-      "error": null
-    },
-    {
-      "name": "dealer_prices",
-      "status": "success",
-      "started_at": "2026-11-30T19:35:28+00:00",
-      "return_code": 0,
-      "error": null
-    },
-    {
-      "name": "backtest",
-      "status": "success",
-      "started_at": "2026-11-30T19:35:30+00:00",
-      "return_code": 0,
-      "error": null
-    },
-    {
-      "name": "market_model",
-      "status": "success",
-      "started_at": "2026-11-30T19:35:31+00:00",
-      "return_code": 0,
-      "error": null
-    },
-    {
-      "name": "export",
-      "status": "success",
-      "started_at": "2026-11-30T19:35:32+00:00",
-      "return_code": 0,
-      "error": null
+      "status": "failed",
+      "started_at": "2026-11-26T04:31:56+00:00",
+      "return_code": 1,
+      "error": "RuntimeError: World gold refresh failed for Stooq and Yahoo Finance: 404 Client Error: Not Found for url: https://stooq.com/q/d/l/?s=xauusd&i=d; Yahoo Finance returned no gold-futures closing prices"
     }
   ],
   "data": {
     "world_gold": {
-      "latest_date": "2026-11-30",
-      "age_days": 0,
-      "rows": 2995,
+      "latest_date": "2026-11-25",
+      "age_days": 1,
+      "rows": 2996,
       "freshness": {
         "status": "current",
-        "working_days_old": 0,
+        "working_days_old": 1,
         "max_working_days": 5
       },
       "source": "futures proxy (GC=F), not spot"
     },
     "usdlkr": {
-      "latest_date": "2026-11-30",
-      "age_days": 0,
-      "rows": 3100,
+      "latest_date": "2026-11-25",
+      "age_days": 1,
+      "rows": 3102,
       "freshness": {
         "status": "current",
-        "working_days_old": 0,
+        "working_days_old": 1,
         "max_working_days": 5
       },
       "source": "Yahoo Finance LKR=X fallback",
-      "source_reason": "No configured data/raw/cbsl_usdlkr.csv was present in the scheduled runner; its FX loader therefore used Yahoo Finance LKR=X. CBSL was not fetched by this pipeline run."
+      "source_reason": "No CBSL CSV was present at data/raw/cbsl_usdlkr.csv; the loader used Yahoo Finance LKR=X fallback."
     },
     "pettah": {
       "latest_date": "2026-05-06",
-      "age_days": 208,
+      "age_days": 204,
       "rows": 14,
       "freshness": {
         "status": "stale",
-        "working_days_old": 148,
+        "working_days_old": 146,
         "max_working_days": 3
       },
       "source": "Pettah press archive (Ada Derana and The Morning)"
     },
     "dealer_quotes": {
-      "latest_date": "2026-11-30",
-      "age_days": 0,
-      "observed_at": "2026-11-30T10:50:00+00:00",
-      "fetched_at": "2026-11-30T19:35:30+00:00",
+      "latest_date": "2026-11-25",
+      "age_days": 1,
+      "observed_at": "2026-11-25T04:23:00+00:00",
+      "fetched_at": "2026-11-25T06:46:02+00:00",
       "rows": 51,
+      "source": "Published Sri Lankan dealer feed",
       "freshness": {
         "status": "current",
-        "working_days_old": 0,
+        "working_days_old": 1,
         "max_working_days": 3
-      },
-      "source": "Published Sri Lankan dealer feed"
+      }
     }
   },
   "source_notes": {
     "world_gold": "Yahoo Finance GC=F futures proxy, not spot.",
-    "usdlkr": "No configured data/raw/cbsl_usdlkr.csv was present in the scheduled runner; its FX loader therefore used Yahoo Finance LKR=X. CBSL was not fetched by this pipeline run. A manual same-date check via AllRatesToday found CBSL Rs 332.7858 and Yahoo Rs 332.5034 on 2026-11-05; this was not substituted. Historical CBSL overrides in derived analytics are limited to 2-4 Nov 2026.",
-    "pettah": "Public-source dated press quotes from Ada Derana and The Morning; loaded from data/pettah_quotes.csv.",
-    "dealer_quotes": "Published Sri Lankan dealer feed; each observation retains its rate date and fetched time and is not identified as Pettah-specific."
+    "usdlkr": "No CBSL CSV was present at data/raw/cbsl_usdlkr.csv; the loader used Yahoo Finance LKR=X fallback. Historical CBSL overrides in derived analytics are limited to 2-4 Nov 2026 and do not override the 5 Nov Yahoo fallback.",
+    "pettah": "Public-source shop quotes require verification and are loaded from data/pettah_quotes.csv.",
+    "dealer_quotes": "Published dealer feed; each row retains its own rate date and crawl time and is not identified as Pettah-specific."
   }
 }

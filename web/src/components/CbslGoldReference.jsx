@@ -11,8 +11,7 @@ export default function CbslGoldReference() {
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(true);
 
-  const refresh = useCallback(async () => {
-    setLoading(true);
+  const load = useCallback(async () => {
     try {
       const response = await fetch("/api/cbsl-gold", { cache: "no-store", signal: AbortSignal.timeout(12_000) });
       const result = await response.json();
@@ -42,11 +41,19 @@ export default function CbslGoldReference() {
     }
   }, []);
 
+  const refresh = useCallback(() => {
+    setLoading(true);
+    return load();
+  }, [load]);
+
   useEffect(() => {
-    refresh();
+    const initial = setTimeout(load, 0);
     const interval = setInterval(refresh, 60 * 60 * 1000);
-    return () => clearInterval(interval);
-  }, [refresh]);
+    return () => {
+      clearTimeout(initial);
+      clearInterval(interval);
+    };
+  }, [load, refresh]);
 
   return (
     <section className="card panel cbsl-reference-card" aria-label="Central Bank gold reference">

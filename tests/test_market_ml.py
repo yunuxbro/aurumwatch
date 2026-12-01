@@ -8,7 +8,11 @@ from market_ml import (
     fit_ridge,
     predict_ridge,
     train_market_forecast,
+    walk_forward_predictions,
+    _random_forest,
+    ConstantModel,
 )
+from train_market_model import update_forecast_log
 
 
 def synthetic_market(rows=900, seed=12):
@@ -73,18 +77,72 @@ def test_ridge_fits_scaling_on_training_features_and_predicts():
     assert prediction[0] == pytest.approx(6.0)
 
 
-def test_model_training_reports_holdout_metrics_and_live_forecast():
-    result = train_market_forecast(synthetic_market(1200), alphas=(0.1, 1.0, 10.0))
+def test_model_training_compares_models_and_reports_holdout_and_forecast():
+    result = train_market_forecast(synthetic_market(1200), alphas=(0.1, 10.0))
 
     assert result["status"] == "available"
     assert result["horizon_market_observations"] == 7
-    assert result["evaluation"]["train_end_date"] < result["evaluation"]["validation_start_date"]
-    assert result["evaluation"]["validation_end_date"] < result["evaluation"]["test_start_date"]
+    families = {item["model"] for item in result["models"]}
+    assert {"no_change", "historical_drift", "ridge", "random_forest", "gradient_boosting", "ensemble"} <= families
+    assert result["champion"] in families
+    assert result["evaluation"]["development_end_date"] < result["evaluation"]["test_start_date"]
     assert result["evaluation"]["test_samples"] > 0
-    assert result["test_metrics"]["ridge"]["mae_bps"] >= 0
-    assert result["test_metrics"]["no_change_baseline"]["mae_bps"] >= 0
+    assert result["test_metrics"]["champion"]["mae_bps"] >= 0
     assert np.isfinite(result["forecast_lkr_per_8g"])
-    assert result["feature_weights"]
+    interval = result["prediction_interval"]
+    assert interval["lower_lkr_per_8g"] < interval["upper_lkr_per_8g"]
+    assert 0 <= interval["holdout_coverage"] <= 1
+    assert result["feature_importance"]
+    scores = [item["walk_forward_mae_bps"] for item in result["models"]]
+    assert scores == sorted(scores)
+    assert result["models"][0]["model"] == result["champion"]
+
+
+def test_walk_forward_training_never_sees_future_rows():
+    seen = []
+
+    class Spy:
+        def fit(self, x, y):
+            seen.append(len(x))
+            self.last_train = len(x)
+            return self
+
+        def predict(self, x):
+            return np.zeros(len(x))
+
+    x = np.arange(200, dtype=float).reshape(-1, 1)
+    indices, _, folds = walk_forward_predictions(x, np.zeros(200), Spy, horizon=7)
+    assert len(folds) == 5
+    assert seen == sorted(seen)
+    assert len(set(indices)) == len(indices)
+
+
+def test_random_forest_learns_a_real_nonlinear_signal():
+    rng = np.random.default_rng(0)
+    x = rng.normal(size=(1500, 3))
+    y = np.where(x[:, 0] > 0, 0.02, -0.02) + rng.normal(0, 0.002, 1500)
+    _, prediction, _ = walk_forward_predictions(x, y, lambda: _random_forest(4, 25), horizon=1)
+    _, baseline, _ = walk_forward_predictions(x, y, lambda: ConstantModel(False), horizon=1)
+    assert np.mean(np.abs(prediction - y[-len(prediction):])) < 0.5 * np.mean(np.abs(baseline - y[-len(baseline):]))
+
+
+def test_forecast_log_scores_matured_forecasts_only():
+    series = [(f"2026-01-{day:02d}", 100.0 + day) for day in range(1, 21)]
+    result = {
+        "market_as_of_date": "2026-01-02", "latest_benchmark_lkr_per_8g": 102.0, "champion": "no_change",
+        "models": [{"model": "no_change", "forecast_lkr_per_8g": 102.0}],
+        "prediction_interval": {"lower_lkr_per_8g": 95.0, "upper_lkr_per_8g": 110.0},
+        "horizon_market_observations": 7,
+    }
+    log = update_forecast_log({}, result, series)
+    assert log["summary"]["scored_forecasts"] == 1
+    assert log["entries"][0]["actual_lkr_per_8g"] == 109.0
+    assert log["summary"]["interval_hit_rate"] == 1.0
+
+    later = dict(result, market_as_of_date="2026-01-18")
+    log = update_forecast_log(log, later, series)
+    assert log["summary"]["scored_forecasts"] == 1
+    assert log["summary"]["pending_forecasts"] == 1
 
 
 def test_model_rejects_insufficient_labeled_history():

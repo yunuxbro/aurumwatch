@@ -24,10 +24,13 @@ export default function LineChart({
   const [refreshing, setRefreshing] = useState(false);
   const [refreshNote, setRefreshNote] = useState("");
 
-  useEffect(() => {
+  const [sourceProps, setSourceProps] = useState({ data, markers });
+  if (sourceProps.data !== data || sourceProps.markers !== markers) {
+    // Reset to new server props during render instead of in an effect (avoids a cascading re-render).
+    setSourceProps({ data, markers });
     setPoints(data);
     setQuoteMarkers(markers);
-  }, [data, markers]);
+  }
 
   const refresh = useCallback(async () => {
     setRefreshing(true);

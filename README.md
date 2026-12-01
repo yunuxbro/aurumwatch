@@ -227,10 +227,16 @@ not manufacturing or casting certificates.
   .\.venv\Scripts\python.exe src\add_quote.py YYYY-MM-DD 22 350000 "Shop name" "https://source.example/quote"
   ```
 
-- The ridge-regression forecast is experimental. It predicts the synthetic
-  gold/FX benchmark, not local shop prices, and is evaluated against a
-  no-change baseline. It is not presented as a proven improvement or financial
-  advice.
+- The market forecast compares ridge regression, a random forest, gradient
+  boosting and an ensemble against no-change and historical-drift baselines.
+  Each model is tuned with 5-fold expanding-window walk-forward validation
+  (7-observation gap), the lowest-error model is selected, and it is scored
+  once on an untouched chronological holdout. A volatility-scaled 80% range is
+  reported with its holdout coverage. Every daily refresh retrains on the newest
+  data and appends to `web/public/data/forecast_log.json`, which scores past
+  forecasts once their 7 observations arrive. It predicts the synthetic
+  gold/FX benchmark, not shop prices, and if no learned model beats the
+  baselines the dashboard says so and uses the baseline. Not financial advice.
 - User-uploaded account records are stored separately from public model data
   and are not used to train the market forecast.
 

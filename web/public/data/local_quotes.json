@@ -308,5 +308,571 @@
       "https://devijewellers.lk/gold-rate"
     ],
     "quote_count": 1
+  },
+  {
+    "date": "2026-11-05",
+    "karat": 22,
+    "price_lkr_per_8g": 337000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Vilva Gold"
+    ],
+    "source_urls": [
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-05",
+    "karat": 24,
+    "price_lkr_per_8g": 368000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Vilva Gold"
+    ],
+    "source_urls": [
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-06",
+    "karat": 22,
+    "price_lkr_per_8g": 336700.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 3
+  },
+  {
+    "date": "2026-11-06",
+    "karat": 24,
+    "price_lkr_per_8g": 366600.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
+      "https://devijewellers.lk/gold-rate",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-07",
+    "karat": 22,
+    "price_lkr_per_8g": 336700.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-07",
+    "karat": 24,
+    "price_lkr_per_8g": 366000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-09",
+    "karat": 22,
+    "price_lkr_per_8g": 338600.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 3
+  },
+  {
+    "date": "2026-11-09",
+    "karat": 24,
+    "price_lkr_per_8g": 368620.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
+      "https://devijewellers.lk/gold-rate",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-10",
+    "karat": 22,
+    "price_lkr_per_8g": 338600.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Ravi Jewellers",
+      "Vilva Gold"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/",
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+    ],
+    "quote_count": 3
+  },
+  {
+    "date": "2026-11-10",
+    "karat": 24,
+    "price_lkr_per_8g": 368000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Vilva Gold"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-11",
+    "karat": 22,
+    "price_lkr_per_8g": 336700.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-11",
+    "karat": 24,
+    "price_lkr_per_8g": 366000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-12",
+    "karat": 22,
+    "price_lkr_per_8g": 334000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 3
+  },
+  {
+    "date": "2026-11-12",
+    "karat": 24,
+    "price_lkr_per_8g": 364080.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-13",
+    "karat": 22,
+    "price_lkr_per_8g": 329120.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-13",
+    "karat": 24,
+    "price_lkr_per_8g": 359040.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-14",
+    "karat": 22,
+    "price_lkr_per_8g": 329400.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-14",
+    "karat": 24,
+    "price_lkr_per_8g": 358000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-16",
+    "karat": 22,
+    "price_lkr_per_8g": 329400.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-16",
+    "karat": 24,
+    "price_lkr_per_8g": 358000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-17",
+    "karat": 22,
+    "price_lkr_per_8g": 329400.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://ravijewellers.lk/"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-18",
+    "karat": 22,
+    "price_lkr_per_8g": 325000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Vilva Gold"
+    ],
+    "source_urls": [
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-18",
+    "karat": 24,
+    "price_lkr_per_8g": 355000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Vilva Gold"
+    ],
+    "source_urls": [
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-19",
+    "karat": 22,
+    "price_lkr_per_8g": 323800.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-19",
+    "karat": 24,
+    "price_lkr_per_8g": 352000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-20",
+    "karat": 22,
+    "price_lkr_per_8g": 317652.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://ravijewellers.lk/",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-20",
+    "karat": 24,
+    "price_lkr_per_8g": 346800.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-21",
+    "karat": 22,
+    "price_lkr_per_8g": 314700.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 3
+  },
+  {
+    "date": "2026-11-21",
+    "karat": 24,
+    "price_lkr_per_8g": 342360.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-23",
+    "karat": 22,
+    "price_lkr_per_8g": 316716.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
+      "https://ravijewellers.lk/"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-23",
+    "karat": 24,
+    "price_lkr_per_8g": 344760.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-24",
+    "karat": 22,
+    "price_lkr_per_8g": 316032.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-24",
+    "karat": 24,
+    "price_lkr_per_8g": 344760.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-27",
+    "karat": 22,
+    "price_lkr_per_8g": 319768.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-27",
+    "karat": 24,
+    "price_lkr_per_8g": 348840.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-11-28",
+    "karat": 22,
+    "price_lkr_per_8g": 317400.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-11-28",
+    "karat": 24,
+    "price_lkr_per_8g": 345000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
   }
 ]

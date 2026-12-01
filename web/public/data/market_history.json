@@ -1,6 +1,6 @@
 {
   "status": "available",
-  "as_of_date": "2026-11-30",
+  "as_of_date": "2026-11-20",
   "rows": [
     {
       "date": "2015-01-02",
@@ -11907,6 +11907,10 @@
       "world_equivalent": 310127.55886313756
     },
     {
+      "date": "2026-11-08",
+      "world_equivalent": 322734.1914287571
+    },
+    {
       "date": "2026-11-09",
       "world_equivalent": 313718.86271296866
     },
@@ -11944,27 +11948,7 @@
     },
     {
       "date": "2026-11-20",
-      "world_equivalent": 267733.79356807255
-    },
-    {
-      "date": "2026-11-23",
-      "world_equivalent": 277237.8644818829
-    },
-    {
-      "date": "2026-11-24",
-      "world_equivalent": 270825.87506562227
-    },
-    {
-      "date": "2026-11-25",
-      "world_equivalent": 268828.1159624131
-    },
-    {
-      "date": "2026-11-27",
-      "world_equivalent": 277145.5663453276
-    },
-    {
-      "date": "2026-11-30",
-      "world_equivalent": 287206.72777522693
+      "world_equivalent": 280947.73622173764
     }
   ],
   "pettah_markers": [

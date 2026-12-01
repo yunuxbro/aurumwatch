@@ -21,6 +21,7 @@ export default function Health() {
   const fxAudit = getData("fx_audit") || {};
   const refresh = getData("refresh") || {};
   const forecast = getData("ml_forecast") || {};
+  const forecastLog = getData("forecast_log") || {};
   const market = getData("market_reference") || {};
   const filterAuditStats = backtestFxSensitivity.find((row) => row.fx_version === "yahoo_reversal_filter") || {};
   const auditDifferenceCount = fxAudit.return_difference_over_threshold_dates ?? 0;
@@ -138,75 +139,79 @@ export default function Health() {
       </section>
 
       <section className="card panel" style={{ order: 100 }}>
-        <details>
-          <summary className="section-title">Experimental ridge forecast — not a demo signal</summary>
-          <p className="section-sub" style={{ marginTop: ".5rem" }}>
-            It doesn’t beat the no-change baseline, and one new day moved it by about 0.9 points, which is why we label it experimental. The forecast changed from +0.32% to +1.20%.
-          </p>
-        <div className="section-header">
+        <details open>
+          <summary className="section-title">Machine-learning forecast · model comparison</summary>
+        <div className="section-header" style={{ marginTop: ".75rem" }}>
           <div>
-            <h2 className="section-title">Supervised market model</h2>
+            <h2 className="section-title">7-observation 22K benchmark forecast</h2>
             <p className="section-sub">
-              Standardized ridge regression predicts the next 7 joined gold/FX market observations for a synthetic 22K benchmark.
-              It does not predict Pettah or individual shop prices.
+              Ridge regression, random forest, gradient boosting and an ensemble compete against no-change and drift baselines.
+              Each is tuned with {forecast.evaluation?.walk_forward_folds ?? 5}-fold expanding-window walk-forward validation and retrained on the newest data at every refresh.
+              It forecasts the synthetic world-gold × USD/LKR benchmark, not Pettah or shop prices.
             </p>
           </div>
           <span className={`badge ${forecastIsCurrent ? "badge-info" : "badge-warning"}`}>
             {forecastIsCurrent ? `Current · ${forecast.market_as_of_date}` : forecast.status === "available" ? `Stale · ${forecast.market_as_of_date}` : "Unavailable"}
           </span>
         </div>
-        {forecast.status === "available" ? (
+        {forecast.status === "available" && forecast.models ? (
           <>
-            <p className="section-sub">
-              Training / validation / holdout: {forecast.evaluation.train_samples} / {forecast.evaluation.validation_samples} / {forecast.evaluation.test_samples} samples.
-              Chronological holdout: {forecast.evaluation.test_start_date} to {forecast.evaluation.test_end_date}; alpha selected on validation.
-              Standardization was fit on training data only, and the 7-observation target was purged at split boundaries.
-            </p>
             <div className="forecast-metrics">
               <div>
-                <p className="k">Ridge 7-observation forecast · 22K / 8 g</p>
+                <p className="k">Selected model · {forecast.model}</p>
                 <p className="v">{lkr(forecast.forecast_lkr_per_8g)}</p>
               </div>
               <div>
-                <p className="k">Predicted benchmark change</p>
+                <p className="k">Predicted change</p>
                 <p className="v">{forecast.forecast_change_percent >= 0 ? "+" : ""}{forecast.forecast_change_percent.toFixed(2)}%</p>
               </div>
+              <div>
+                <p className="k">{Math.round(forecast.prediction_interval.nominal_coverage * 100)}% range</p>
+                <p className="v">{lkr(forecast.prediction_interval.lower_lkr_per_8g)} – {lkr(forecast.prediction_interval.upper_lkr_per_8g)}</p>
+              </div>
             </div>
+            <p className="section-sub" style={{ marginTop: ".5rem" }}>
+              {forecast.champion_is_baseline
+                ? "No learned model beat the simple baselines in walk-forward validation, so a baseline is the selected forecast. Learned-model forecasts are shown below for comparison."
+                : `${forecast.model} had the lowest walk-forward error and is the selected forecast.`}
+              {" "}The range is volatility-scaled; on the holdout it contained the outcome {(forecast.prediction_interval.holdout_coverage * 100).toFixed(1)}% of the time.
+            </p>
             <div className="scroll-x" style={{ marginTop: "1rem" }}>
               <table className="data-table">
                 <thead>
-                  <tr><th scope="col">Holdout metric</th><th scope="col">Ridge model</th><th scope="col">No-change baseline</th></tr>
+                  <tr>
+                    <th scope="col">Model</th>
+                    <th scope="col">Walk-forward MAE (bps)</th>
+                    <th scope="col">Holdout MAE (bps)</th>
+                    <th scope="col">Holdout direction</th>
+                    <th scope="col">Live MAE (bps)</th>
+                    <th scope="col">Forecast</th>
+                  </tr>
                 </thead>
                 <tbody>
-                  <tr>
-                    <td>MAE (basis points)</td>
-                    <td>{forecast.test_metrics.ridge.mae_bps.toFixed(2)}</td>
-                    <td>{forecast.test_metrics.no_change_baseline.mae_bps.toFixed(2)}</td>
-                  </tr>
-                  <tr>
-                    <td>RMSE (basis points)</td>
-                    <td>{forecast.test_metrics.ridge.rmse_bps.toFixed(2)}</td>
-                    <td>{forecast.test_metrics.no_change_baseline.rmse_bps.toFixed(2)}</td>
-                  </tr>
-                  <tr>
-                    <td>Directional accuracy</td>
-                    <td>{(forecast.test_metrics.ridge.directional_accuracy * 100).toFixed(1)}%</td>
-                    <td>Not meaningful for a zero-return prediction</td>
-                  </tr>
+                  {forecast.models.map((item) => (
+                    <tr key={item.model}>
+                      <td>{item.label}{item.model === forecast.champion ? " ★" : ""}</td>
+                      <td>{item.walk_forward_mae_bps.toFixed(1)}</td>
+                      <td>{item.holdout.mae_bps.toFixed(1)}{item.beats_no_change_holdout ? " ✓" : ""}</td>
+                      <td>{item.holdout.directional_accuracy == null ? "—" : `${(item.holdout.directional_accuracy * 100).toFixed(1)}%`}</td>
+                      <td>{forecastLog.summary?.live_mae_bps?.[item.model] != null ? forecastLog.summary.live_mae_bps[item.model].toFixed(1) : "pending"}</td>
+                      <td>{item.forecast_change_percent >= 0 ? "+" : ""}{item.forecast_change_percent.toFixed(2)}%</td>
+                    </tr>
+                  ))}
                 </tbody>
               </table>
             </div>
-              <p className="section-sub" style={{ marginTop: "0.75rem" }}>
-              Paired block-bootstrap 95% CI for ridge-minus-baseline MAE: [
-              {forecast.test_metrics.paired_block_bootstrap_95ci_mae_difference_bps.map((value) => value.toFixed(2)).join(", ")}] bps.
-              {forecast.test_metrics.ridge_beats_baseline_mae
-                ? " Ridge had lower holdout MAE in this evaluation; this is not evidence of future performance."
-                : " Ridge did not beat the no-change MAE baseline on this holdout; treat it as an experimental demonstration, not a validated improvement."}
+            <p className="section-sub" style={{ marginTop: "0.75rem" }}>
+              ★ selected model · ✓ lower holdout MAE than no-change. Holdout {forecast.evaluation.test_start_date} to {forecast.evaluation.test_end_date} ({forecast.evaluation.test_samples} samples) was never used for tuning.
+              Paired block-bootstrap 95% CI for selected-minus-no-change MAE: [{forecast.test_metrics.paired_block_bootstrap_95ci_mae_difference_bps.map((value) => value.toFixed(1)).join(", ")}] bps.
+              Live MAE scores forecasts logged at each refresh once 7 new observations arrive ({forecastLog.summary?.scored_forecasts ?? 0} scored, {forecastLog.summary?.pending_forecasts ?? 0} pending).
             </p>
-            <p className="section-sub">
-              Most influential standardized coefficients: {forecast.feature_weights.slice(0, 5).map((item) => item.feature.replaceAll("_", " ")).join(", ")}.
-              These ridge coefficients are the model explanation; SHAP is not used.
-            </p>
+            {forecast.feature_importance?.length > 0 && (
+              <p className="section-sub">
+                Top drivers ({forecast.feature_importance_method}): {forecast.feature_importance.slice(0, 5).map((item) => `${item.feature.replaceAll("_", " ")} ${(item.importance * 100).toFixed(1)}%`).join(", ")}.
+              </p>
+            )}
           </>
         ) : (
           <p className="refresh-error">{forecast.error || "No trained forecast is available. The model refresh failed or there is not enough valid market history."}</p>
@@ -404,7 +409,7 @@ export default function Health() {
           It widens when volatility rises, which fixed volatility does not. In this slice, the 7-day joint model has 1/9 misses, fixed volatility 2/9, and Normal/EWMA 1/9; mean widths are 23.3%, 12.0%, and 21.1%. Nine windows is too few to prove a general advantage, and we say that on the page. At 14 days, all three have 0/4 misses; model width is 32.4% versus 17.0% for fixed volatility.
         </p>
         <p className="section-sub">
-          Close-based risk and backtest inputs use the full aligned market history ({health.market_rows_after_alignment ?? "—"} aligned gold/FX dates). The chart's OHLC export has {getData("candles")?.rows?.length ?? "—"} candles and is a separate, sparser display series.
+          Close-based risk and backtest inputs use the full aligned market history ({health.market_rows_after_alignment ?? "—"} aligned gold/FX dates). The chart&rsquo;s OHLC export has {getData("candles")?.rows?.length ?? "—"} candles and is a separate, sparser display series.
         </p>
       </section>
     </div>
