@@ -1,0 +1,233 @@
+/* LUXURY PALETTE — "Onyx & Gold" (dark) and "Ivory & Gold" (light).
+   Loaded last: replaces the cool slate/blue tones with warm, cohesive colours. */
+
+/* ---------- Light: ivory, espresso, gold ---------- */
+:root {
+  --brand: #1d1912;
+  --brand-soft: #2c261c;
+  --on-brand: #f8f1e1;
+  --on-brand-dim: #d9cdb3;
+  --gold: #c99a3b;
+  --gold-light: #f1d68f;
+  --gold-dark: #7a5512;
+  --gold-subtle: rgba(201, 154, 59, .13);
+  --gold-border: rgba(170, 125, 40, .32);
+  --gold-gradient: linear-gradient(135deg, #f6dc94 0%, #e2b452 42%, #b8862b 100%);
+
+  --bg: #f6f1e7;
+  --surface: rgba(255, 252, 245, .80);
+  --surface-2: rgba(250, 245, 235, .92);
+  --surface-3: #ece4d3;
+  --border: rgba(120, 92, 40, .13);
+  --border-strong: rgba(120, 92, 40, .26);
+  --text-primary: #1c1812;
+  --text-secondary: #4d4536;
+  --text-muted: #6e6453;
+  --text-on-gold: #1f1606;
+
+  --success: #12795a; --success-bg: #e6f5ee; --success-border: #b5dfcb;
+  --warning: #8a5a00; --warning-bg: #fff3d6; --warning-border: #ecd08a;
+  --danger: #b0302a; --danger-bg: #fdecea; --danger-border: #efbcb6;
+  --info: #7a5a16; --info-bg: #f8eed6; --info-border: #e6d1a0;
+
+  --shadow-sm: 0 4px 14px rgba(60, 44, 16, .06);
+  --shadow-md: 0 14px 36px rgba(60, 44, 16, .10);
+  --shadow-lg: 0 24px 60px rgba(60, 44, 16, .14);
+  --shadow-gold: 0 14px 36px rgba(184, 134, 43, .20);
+}
+
+/* ---------- Dark: onyx, espresso, champagne, gold ---------- */
+html.dark {
+  --brand: #17130d;
+  --brand-soft: #241e15;
+  --on-brand: #f7efdd;
+  --on-brand-dim: #cfc2a5;
+  --gold: #e4b95b;
+  --gold-light: #f6dc98;
+  --gold-dark: #f0cb73;
+  --gold-subtle: rgba(228, 185, 91, .11);
+  --gold-border: rgba(228, 185, 91, .26);
+  --gold-gradient: linear-gradient(135deg, #f8e2a2 0%, #e6b955 45%, #b8852a 100%);
+
+  --bg: #090806;
+  --surface: rgba(23, 20, 15, .74);
+  --surface-2: rgba(31, 27, 20, .86);
+  --surface-3: #2a241a;
+  --border: rgba(228, 185, 91, .10);
+  --border-strong: rgba(228, 185, 91, .22);
+  --text-primary: #f7efdd;
+  --text-secondary: #d8ccb2;
+  --text-muted: #a99d85;
+  --text-on-gold: #1c1404;
+
+  --success: #4fd6a2; --success-bg: rgba(40, 160, 115, .14); --success-border: rgba(79, 214, 162, .30);
+  --warning: #f5c458; --warning-bg: rgba(200, 140, 30, .15); --warning-border: rgba(245, 196, 88, .32);
+  --danger: #ff8278; --danger-bg: rgba(190, 60, 50, .16); --danger-border: rgba(255, 130, 120, .32);
+  --info: #ead199; --info-bg: rgba(228, 185, 91, .10); --info-border: rgba(234, 209, 153, .28);
+
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, .35);
+  --shadow-md: 0 18px 44px rgba(0, 0, 0, .45);
+  --shadow-lg: 0 30px 80px rgba(0, 0, 0, .55);
+  --shadow-gold: 0 18px 50px rgba(214, 160, 50, .14);
+}
+
+/* ---------- Page background: warm, no slate haze ---------- */
+body {
+  background:
+    radial-gradient(ellipse at 10% -5%, rgba(228, 185, 91, .10), transparent 36rem),
+    radial-gradient(ellipse at 95% 20%, rgba(184, 133, 42, .08), transparent 32rem),
+    var(--bg);
+}
+.ambient span:nth-child(3) { background: radial-gradient(circle, #8a5418 0%, transparent 65%); }
+
+/* ---------- Cards: warm glass with a hairline gold top edge ---------- */
+.card, .skeuo-card {
+  background:
+    linear-gradient(180deg, rgba(255, 236, 190, .035), transparent 40%),
+    var(--surface);
+  border-color: var(--border);
+  box-shadow: var(--shadow-md), inset 0 1px 0 rgba(255, 228, 170, .06);
+}
+html:not(.dark) .card { box-shadow: var(--shadow-md), inset 0 1px 0 rgba(255, 255, 255, .7); }
+.metric-tile, .card-inset, .source-card { background: var(--surface-2); border-color: var(--border); }
+
+/* ---------- Hero: espresso-to-onyx with gold light ---------- */
+.hero {
+  border: 1px solid var(--gold-border);
+  background:
+    radial-gradient(ellipse at 85% -10%, rgba(240, 200, 110, .22), transparent 45%),
+    radial-gradient(ellipse at 0% 110%, rgba(184, 133, 42, .16), transparent 50%),
+    linear-gradient(150deg, #221c12 0%, #120f0a 55%, #0b0906 100%);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 228, 170, .10);
+  color: #f7efdd;
+}
+.hero-label { color: #d8ccb2; }
+.chip {
+  border: 1px solid rgba(228, 185, 91, .22);
+  background: rgba(228, 185, 91, .07);
+  color: #efe4cc;
+}
+.chip b { color: #f6dc98; }
+.hero-chart {
+  border: 1px solid rgba(228, 185, 91, .14);
+  background: rgba(0, 0, 0, .28);
+}
+.hero-stat {
+  border: 1px solid rgba(228, 185, 91, .16);
+  background: linear-gradient(180deg, rgba(228, 185, 91, .07), rgba(228, 185, 91, .02));
+}
+.hero-stat .k { color: #cbbd9f; }
+.hero-stat .v { color: #fbe9bd; }
+
+/* ---------- Buttons & active states: gold, not slate ---------- */
+.btn-primary,
+.account-create-link {
+  border-color: transparent;
+  background: var(--gold-gradient);
+  color: var(--text-on-gold);
+  font-weight: 650;
+  box-shadow: 0 8px 24px rgba(184, 134, 43, .28), inset 0 1px 0 rgba(255, 255, 255, .45);
+}
+.btn-primary:hover,
+.account-create-link:hover {
+  background: var(--gold-gradient);
+  filter: brightness(1.07);
+  box-shadow: 0 12px 30px rgba(184, 134, 43, .38), inset 0 1px 0 rgba(255, 255, 255, .5);
+}
+.btn-secondary, .btn-toggle {
+  border-color: var(--border-strong);
+  background: var(--surface-2);
+  color: var(--text-primary);
+}
+.btn-secondary:hover, .btn-toggle:hover { border-color: var(--gold-border); }
+.btn-secondary.active, .btn-toggle.active,
+.btn-secondary[aria-pressed="true"], .btn-toggle[aria-pressed="true"] {
+  border-color: transparent;
+  background: var(--gold-gradient);
+  color: var(--text-on-gold);
+}
+.nav-link.active, .nav-link[aria-current="page"] {
+  background: var(--gold-subtle);
+  color: var(--gold-dark);
+  box-shadow: inset 0 0 0 1px var(--gold-border);
+}
+.input:focus, input:focus, select:focus, textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold-subtle);
+  outline: none;
+}
+
+/* ---------- Simulator panels: warm metal instead of blue steel ---------- */
+.skeuo-card {
+  background: linear-gradient(150deg, #1c1811 0%, #110e09 100%);
+  border: 1px solid rgba(228, 185, 91, .16);
+}
+html:not(.dark) .skeuo-card { background: linear-gradient(150deg, #fffaf0 0%, #f3ead8 100%); }
+.skeuo-screen {
+  background: linear-gradient(180deg, #0c0a07 0%, #15110b 100%);
+  border-color: #050403;
+}
+.rivet { background: radial-gradient(circle at 35% 35%, #d9c9a3 0%, #7d6a45 50%, #2e261a 100%); }
+
+/* ---------- Tables: warm header, gold-tinted highlight rows ---------- */
+.data-table thead th { color: var(--text-muted); letter-spacing: .06em; }
+.data-table tbody tr.row-highlight td { background: var(--gold-subtle); }
+
+/* ---------- Selection & scrollbar ---------- */
+::selection { background: rgba(228, 185, 91, .35); color: var(--text-primary); }
+::-webkit-scrollbar-thumb { background: rgba(228, 185, 91, .28); }
+::-webkit-scrollbar-thumb:hover { background: rgba(228, 185, 91, .45); }
+
+/* ---------- Charts: gold lines, emerald/ruby candles ---------- */
+html:not(.dark) {
+  --chart-grid: rgba(120, 92, 40, .16);
+  --chart-label: #6e6453;
+  --chart-value: #2b2418;
+  --chart-gold: #a87513;
+  --chart-world: #8a7350;
+}
+html.dark {
+  --chart-grid: rgba(228, 185, 91, .12);
+  --chart-label: #b8ab90;
+  --chart-value: #f7efdd;
+  --chart-gold: #f0c766;
+  --chart-world: #c9b48a;
+}
+.market-candle-widget {
+  --candle-grid: rgba(228, 185, 91, .12);
+  --candle-rising: #12875f;
+  --candle-falling: #b8352c;
+  --candle-24k: #b8862b;
+  --candle-pettah: #8a5a00;
+  --candle-dealer: #c99a3b;
+}
+.hero .market-candle-widget {
+  --candle-grid: rgba(228, 185, 91, .13);
+  --candle-rising: #4fd6a2;
+  --candle-falling: #ff8278;
+  --candle-24k: #f0c766;
+  --candle-pettah: #ffd27a;
+  --candle-dealer: #e4b95b;
+}
+.trend .line-world { stroke: rgba(240, 199, 102, .75); }
+.trend text { fill: rgba(247, 239, 221, .65); }
+.hero .market-chart-mode button,
+.hero .live-market-intervals button,
+.hero .market-candle-ranges button {
+  border-color: rgba(228, 185, 91, .22);
+  background: rgba(228, 185, 91, .05);
+  color: #d8ccb2;
+  transition: background-color .25s ease, border-color .25s ease, color .25s ease;
+}
+.hero .market-chart-mode button:hover,
+.hero .live-market-intervals button:hover,
+.hero .market-candle-ranges button:hover { border-color: rgba(228, 185, 91, .5); color: #f7efdd; }
+.hero .market-chart-mode button[aria-pressed="true"],
+.hero .live-market-intervals button[aria-pressed="true"],
+.hero .market-candle-ranges button[aria-pressed="true"] {
+  border-color: transparent;
+  background: var(--gold-gradient);
+  color: var(--text-on-gold);
+  font-weight: 650;
+}
+.hero .market-candle-table th { background: rgba(0, 0, 0, .5); border-bottom-color: rgba(228, 185, 91, .18); }

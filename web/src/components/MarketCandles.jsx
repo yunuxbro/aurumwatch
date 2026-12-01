@@ -316,7 +316,8 @@ export default function MarketCandles({ snapshot, dealerReference, localQuotes =
   const [selectedKarat, setSelectedKarat] = useState(22);
   const [manualChartMode, setManualChartMode] = useState(null);
   const market = useLiveMarket();
-  const chartMode = manualChartMode || (market.configured ? "live" : "history");
+  // Open on daily history so the first view shows a real trend; the live quote is one click away.
+  const chartMode = manualChartMode || "history";
 
   const statusLabel = {
     loading: "Checking live feed",

@@ -332,7 +332,7 @@ export default function JewellerCalculator({
                     textAlign: "center",
                   }}>
                     <p className="stat-label" style={{ marginBottom: "0.2rem" }}>{item.label}</p>
-                    <p style={{ fontSize: "0.8rem", fontWeight: 700, fontFamily: "monospace", ...item.style }}>{lkr(item.val)}</p>
+                    <p style={{ fontSize: "clamp(.72rem, 1.6vw, .9rem)", fontWeight: 700, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap", ...item.style }}>{lkr(item.val)}</p>
                     <p style={{ fontSize: "0.7rem", color: "var(--text-muted)", fontFamily: "monospace" }}>{item.pct}</p>
                   </div>
                 ))}
