@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "AurumWatch LK",
+    "slug": "aurumwatch-lk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "lk.aurumwatch.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#090806",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "lk.aurumwatch.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-notifications",
+        {
+          "color": "#E4B95B"
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "aurumwatch",
+    "backgroundColor": "#090806"
+  }
+}
