@@ -14,7 +14,8 @@ const REVEAL_SELECTOR = [
 const COUNT_SELECTOR = ".hero-price, .hero-stat .v, .stat-value, .forecast-metrics .v";
 const SPOTLIGHT_SELECTOR = ".card, .metric-tile, .source-card, .hero-stat";
 
-const reducedMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reducedMotion = () =>
+  window.matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("reduce-motion");
 
 /** Animate "Rs 317,400" / "+0.50%" / "59" style text from zero to its rendered value. */
 function countUp(element) {

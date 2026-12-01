@@ -1,0 +1,13 @@
+date,horizon_observations,base_lkr_per_8g,model,selected,forecast_lkr_per_8g,actual_date,actual_lkr_per_8g
+2026-11-29,7,290039.6425,historical_drift,True,291483.4013,,
+2026-11-29,7,290039.6425,no_change,False,290039.6425,,
+2026-11-29,7,290039.6425,gradient_boosting,False,288722.5002,,
+2026-11-29,7,290039.6425,random_forest,False,289681.0882,,
+2026-11-29,7,290039.6425,ensemble,False,289092.2880,,
+2026-11-29,7,290039.6425,ridge,False,288874.1934,,
+2026-12-01,7,286931.5918,historical_drift,True,288365.5948,,
+2026-12-01,7,286931.5918,gradient_boosting,False,287467.5185,,
+2026-12-01,7,286931.5918,no_change,False,286931.5918,,
+2026-12-01,7,286931.5918,random_forest,False,286227.0398,,
+2026-12-01,7,286931.5918,ensemble,False,286691.8926,,
+2026-12-01,7,286931.5918,ridge,False,286382.7110,,

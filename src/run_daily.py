@@ -12,15 +12,18 @@ PROJECT_ROOT = pathlib.Path(__file__).resolve().parent.parent
 STATUS_FILE = PROJECT_ROOT / "web" / "public" / "data" / "refresh.json"
 LOG_FILE = PROJECT_ROOT / "data" / "logs" / "daily-refresh.log"
 STEPS = [
+    ("restore_history", "src/restore_history.py"),
     ("load_pettah", "src/load_pettah.py"),
     ("world_gold", "src/ingest_world.py"),
     ("usd_lkr", "src/ingest_fx.py"),
     ("dealer_prices", "src/ingest_lankabizz.py"),
+    ("shop_prices", "src/ingest_shops.py"),
     ("backtest", "src/backtest.py"),
     ("market_model", "src/train_market_model.py"),
     ("export", "src/export_json.py"),
+    ("datasets", "src/export_datasets.py"),
 ]
-OPTIONAL_STEPS = {"dealer_prices"}
+OPTIONAL_STEPS = {"restore_history", "dealer_prices", "shop_prices", "datasets"}
 
 
 def _utc_now():

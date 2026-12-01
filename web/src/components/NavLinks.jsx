@@ -8,9 +8,18 @@ const PRIMARY_NAV = [
   ["/", "Overview"],
   ["/prices", "Prices"],
   ["/risk", "Exposure"],
+  ["/tools", "Tools"],
   ["/design", "Design studio"],
-  ["/changes", "Market history"],
 ];
+
+const MORE_NAV = [
+  ["/shops", "Gold shops", "Every tracked seller and its latest rates"],
+  ["/changes", "Market history", "What moved the price and when"],
+  ["/health", "Data health & forecast", "Sources, freshness and model accuracy"],
+  ["/data", "Open data & API", "Download datasets or use the API"],
+  ["/settings", "Settings", "Theme, alerts and accessibility"],
+];
+const MORE_PATHS = MORE_NAV.map(([href]) => href);
 
 export default function NavLinks() {
   const path = usePathname();
@@ -70,7 +79,7 @@ export default function NavLinks() {
             {label}
           </Link>
         ))}
-        <div className={`nav-more${path === "/health" ? " nav-more-active" : ""}${moreOpen ? " nav-more-open" : ""}`}>
+        <div className={`nav-more${MORE_PATHS.includes(path) ? " nav-more-active" : ""}${moreOpen ? " nav-more-open" : ""}`}>
           <button
             type="button"
             className="nav-link nav-more-trigger"
@@ -88,18 +97,21 @@ export default function NavLinks() {
             aria-hidden={!moreOpen}
             inert={!moreOpen}
           >
-            <Link
-              href="/health"
-              className={`nav-more-item${path === "/health" ? " active" : ""}`}
-              aria-current={path === "/health" ? "page" : undefined}
-              onClick={() => {
-                setMoreOpen(false);
-                setMobileOpen(false);
-              }}
-            >
-              <strong>Data health</strong>
-              <span>Sources, freshness, and validation</span>
-            </Link>
+            {MORE_NAV.map(([href, label, hint]) => (
+              <Link
+                key={href}
+                href={href}
+                className={`nav-more-item${path === href ? " active" : ""}`}
+                aria-current={path === href ? "page" : undefined}
+                onClick={() => {
+                  setMoreOpen(false);
+                  setMobileOpen(false);
+                }}
+              >
+                <strong>{label}</strong>
+                <span>{hint}</span>
+              </Link>
+            ))}
           </div>
         </div>
       </div>

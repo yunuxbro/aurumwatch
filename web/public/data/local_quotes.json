@@ -921,13 +921,15 @@
     "source": "Published dealer listings",
     "contributors": [
       "Devi Jewellers",
-      "Ravi Jewellers"
+      "Ravi Jewellers",
+      "Vogue Jewellers"
     ],
     "source_urls": [
       "https://devijewellers.lk/gold-rate",
-      "https://ravijewellers.lk/"
+      "https://ravijewellers.lk/",
+      "https://www.voguejewellers.com/today-gold-rate/"
     ],
-    "quote_count": 2
+    "quote_count": 3
   },
   {
     "date": "2026-11-30",
@@ -940,6 +942,34 @@
     ],
     "source_urls": [
       "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-12-01",
+    "karat": 22,
+    "price_lkr_per_8g": 316496.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Sujani Jewellers"
+    ],
+    "source_urls": [
+      "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-12-01",
+    "karat": 24,
+    "price_lkr_per_8g": 345200.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Sujani Jewellers"
+    ],
+    "source_urls": [
+      "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
     ],
     "quote_count": 1
   }

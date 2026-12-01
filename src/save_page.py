@@ -3,7 +3,7 @@ from urllib.parse import urlparse
 from db import init_db, log_raw
 from utils import save_raw
 
-HEADERS = {"User-Agent": "ModelX-student-project"}
+HEADERS = {"User-Agent": "AurumWatchLK/1.0 (+https://aurumwatchlk.vercel.app)"}
 
 def allowed(url):
     p = urlparse(url)

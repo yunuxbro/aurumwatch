@@ -49,15 +49,19 @@ def dealer_quotes():
         ).fetchone()[0]
         if latest_fetch is None:
             return {"status": "unavailable", "rows": []}
+        # Each source is crawled separately, so keep every shop's own most recent crawl.
         records = connection.execute(
             """
-            SELECT institution, institution_type, commodity, karat, side, unit,
-                   unit_label, price_lkr, currency, rate_date, observed_at, source_url
-            FROM dealer_quotes
-            WHERE fetched_at = ?
-            ORDER BY institution, karat DESC, side, unit
-            """,
-            (latest_fetch,),
+            SELECT q.institution, q.institution_type, q.commodity, q.karat, q.side, q.unit,
+                   q.unit_label, q.price_lkr, q.currency, q.rate_date, q.observed_at, q.source_url
+            FROM dealer_quotes AS q
+            JOIN (
+                SELECT institution, MAX(fetched_at) AS fetched_at
+                FROM dealer_quotes GROUP BY institution
+            ) AS latest
+              ON latest.institution = q.institution AND latest.fetched_at = q.fetched_at
+            ORDER BY q.institution, q.karat DESC, q.side, q.unit
+            """
         ).fetchall()
     columns = (
         "institution", "institution_type", "commodity", "karat", "side", "unit",

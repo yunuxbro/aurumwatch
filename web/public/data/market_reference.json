@@ -19,21 +19,16 @@
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
-    "rate_date": "2026-11-30",
-    "age_days": 1,
-    "working_days_old": 1,
-    "price_lkr_per_8g": 317400.0,
-    "quote_count": 2,
+    "rate_date": "2026-12-01",
+    "age_days": 0,
+    "working_days_old": 0,
+    "price_lkr_per_8g": 316496.0,
+    "quote_count": 1,
     "institutions": [
       {
-        "name": "Devi Jewellers",
-        "price_lkr_per_8g": 317400.0,
-        "source_url": "https://devijewellers.lk/gold-rate"
-      },
-      {
-        "name": "Ravi Jewellers",
-        "price_lkr_per_8g": 317400.0,
-        "source_url": "https://ravijewellers.lk/"
+        "name": "Sujani Jewellers",
+        "price_lkr_per_8g": 316496.0,
+        "source_url": "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
       }
     ]
   }
