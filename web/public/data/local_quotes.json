@@ -865,6 +865,7 @@
       "CMB Gold"
     ],
     "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
       "https://www.cmbgold.lk/srilanka-gold-price-today"
     ],
     "quote_count": 1
@@ -879,6 +880,7 @@
       "CMB Gold"
     ],
     "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
       "https://www.cmbgold.lk/srilanka-gold-price-today"
     ],
     "quote_count": 1
@@ -972,5 +974,39 @@
       "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
     ],
     "quote_count": 1
+  },
+  {
+    "date": "2026-12-02",
+    "karat": 22,
+    "price_lkr_per_8g": 315600.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Ravi Jewellers",
+      "Sujani Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/",
+      "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+    ],
+    "quote_count": 3
+  },
+  {
+    "date": "2026-12-02",
+    "karat": 24,
+    "price_lkr_per_8g": 343000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Sujani Jewellers"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+    ],
+    "quote_count": 2
   }
 ]
