@@ -1,44 +1,54 @@
 {
   "status": "current",
-  "gold_usd_per_oz": 3658.199951171875,
-  "gold_date": "2026-12-02",
+  "gold_usd_per_oz": 3790.10009765625,
+  "gold_date": "2026-12-03",
   "gold_age_days": 0,
   "gold_age_working_days": 0,
   "gold_source": "futures proxy (GC=F), not spot",
-  "usd_lkr": 332.9533996582031,
-  "fx_date": "2026-12-02",
+  "usd_lkr": 332.93341064453125,
+  "fx_date": "2026-12-03",
   "fx_age_days": 0,
   "fx_age_working_days": 0,
   "fx_source": "Yahoo Finance LKR=X",
-  "lkr_per_gram_24k": 39159.93437660154,
-  "lkr_per_gram_22k": 35896.60651188474,
-  "lkr_per_gram_18k": 29369.950782451153,
-  "lkr_per_8g_24k": 313279.4750128123,
-  "lkr_per_8g_22k": 287172.8520950779,
-  "lkr_per_8g_18k": 234959.60625960922,
+  "lkr_per_gram_24k": 40569.45017146335,
+  "lkr_per_gram_22k": 37188.66265717474,
+  "lkr_per_gram_18k": 30427.087628597514,
+  "lkr_per_8g_24k": 324555.6013717068,
+  "lkr_per_8g_22k": 297509.3012573979,
+  "lkr_per_8g_18k": 243416.7010287801,
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
-    "rate_date": "2026-12-02",
+    "rate_date": "2026-12-03",
     "age_days": 0,
     "working_days_old": 0,
-    "price_lkr_per_8g": 315600.0,
-    "quote_count": 3,
+    "price_lkr_per_8g": 317400.0,
+    "quote_count": 5,
     "institutions": [
       {
+        "name": "CMB Gold",
+        "price_lkr_per_8g": 318272.0,
+        "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
+      },
+      {
         "name": "Devi Jewellers",
-        "price_lkr_per_8g": 315600.0,
+        "price_lkr_per_8g": 317400.0,
         "source_url": "https://devijewellers.lk/gold-rate"
       },
       {
         "name": "Ravi Jewellers",
-        "price_lkr_per_8g": 315600.0,
+        "price_lkr_per_8g": 317400.0,
         "source_url": "https://ravijewellers.lk/"
       },
       {
         "name": "Sujani Jewellers",
-        "price_lkr_per_8g": 314504.0,
+        "price_lkr_per_8g": 316504.0,
         "source_url": "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+      },
+      {
+        "name": "Vilva Gold",
+        "price_lkr_per_8g": 316000.0,
+        "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
       }
     ]
   }
