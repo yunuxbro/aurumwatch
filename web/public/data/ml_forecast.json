@@ -7,18 +7,18 @@
   "selection_method": "lowest mean MAE across 5 expanding-window walk-forward folds (gap = 7 observations) on the development period",
   "target": "forward 7-market-observation log return of the synthetic 22K LKR/8g gold-and-FX benchmark",
   "horizon_market_observations": 7,
-  "market_as_of_date": "2026-12-03",
-  "latest_benchmark_lkr_per_8g": 297509.0793461731,
-  "forecast_log_return": 0.00498648382266308,
-  "forecast_change_percent": 0.499893702374421,
-  "forecast_lkr_per_8g": 298996.30849781673,
+  "market_as_of_date": "2026-12-04",
+  "latest_benchmark_lkr_per_8g": 287335.9428211696,
+  "forecast_log_return": 0.004993073530450552,
+  "forecast_change_percent": 0.5005559694886585,
+  "forecast_lkr_per_8g": 288774.2200354475,
   "prediction_interval": {
     "nominal_coverage": 0.8,
-    "holdout_coverage": 0.7563805104408353,
-    "lower_lkr_per_8g": 276939.0349977669,
-    "upper_lkr_per_8g": 324228.92737531854,
-    "lower_change_percent": -6.914089611521234,
-    "upper_change_percent": 8.981187427243187,
+    "holdout_coverage": 0.7587006960556845,
+    "lower_lkr_per_8g": 270807.6991488247,
+    "upper_lkr_per_8g": 309018.3722250929,
+    "lower_change_percent": -5.752236740751826,
+    "upper_change_percent": 7.546020588666091,
     "method": "10th-90th percentile of walk-forward out-of-fold residuals, scaled by current 20-observation volatility"
   },
   "models": [
@@ -26,24 +26,24 @@
       "model": "historical_drift",
       "label": "Historical drift baseline",
       "params": {},
-      "walk_forward_mae_bps": 216.5745672544359,
+      "walk_forward_mae_bps": 216.50547986855628,
       "walk_forward_fold_mae_bps": [
-        162.28854825879876,
-        206.9906078433782,
-        197.6508537659042,
-        311.05295108860554,
-        204.88987531549276
+        162.19004427270727,
+        207.3309824132705,
+        196.97644506762595,
+        311.1880465350177,
+        204.84188105415996
       ],
       "holdout": {
-        "mae_bps": 312.3203397349637,
-        "rmse_bps": 413.29600316866185,
+        "mae_bps": 311.7473968950639,
+        "rmse_bps": 412.63538814259385,
         "directional_accuracy": 0.5707656612529002,
-        "price_mape_percent": 3.1176039904078174
+        "price_mape_percent": 3.1115985243978144
       },
       "beats_no_change_holdout": true,
-      "forecast_log_return": 0.00498648382266308,
-      "forecast_change_percent": 0.499893702374421,
-      "forecast_lkr_per_8g": 298996.30849781673
+      "forecast_log_return": 0.004993073530450552,
+      "forecast_change_percent": 0.5005559694886585,
+      "forecast_lkr_per_8g": 288774.2200354475
     },
     {
       "model": "gradient_boosting",
@@ -52,47 +52,47 @@
         "learning_rate": 0.02,
         "max_depth": 2
       },
-      "walk_forward_mae_bps": 218.86710665824359,
+      "walk_forward_mae_bps": 219.0861575359755,
       "walk_forward_fold_mae_bps": [
-        164.40736335560337,
-        219.70001819988133,
-        192.8476527531513,
-        312.5593689058353,
-        204.8211300767467
+        165.139187541371,
+        220.41093910582697,
+        191.39002340759427,
+        313.24797621543865,
+        205.2426614096467
       ],
       "holdout": {
-        "mae_bps": 322.16673215567727,
-        "rmse_bps": 421.8896245872937,
-        "directional_accuracy": 0.4965197215777262,
-        "price_mape_percent": 3.2146386804423157
+        "mae_bps": 321.6929615824261,
+        "rmse_bps": 421.57201673929285,
+        "directional_accuracy": 0.48491879350348027,
+        "price_mape_percent": 3.210756804051336
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": -0.006700957287201008,
-      "forecast_change_percent": -0.6678555937676078,
-      "forecast_lkr_per_8g": 295522.14831779315
+      "forecast_log_return": 0.014322680591506253,
+      "forecast_change_percent": 1.4425741630114564,
+      "forecast_lkr_per_8g": 291480.97689335316
     },
     {
       "model": "no_change",
       "label": "No-change baseline",
       "params": {},
-      "walk_forward_mae_bps": 219.50814416581915,
+      "walk_forward_mae_bps": 219.45889276843135,
       "walk_forward_fold_mae_bps": [
-        162.537190595688,
-        211.54922312334998,
-        200.1326501437934,
-        314.4877089974003,
-        208.833947968864
+        162.5409204792225,
+        211.82706670194833,
+        199.65357204906908,
+        314.6218627315427,
+        208.651041880374
       ],
       "holdout": {
-        "mae_bps": 316.37309056462766,
-        "rmse_bps": 416.29199270153987,
+        "mae_bps": 315.79977932218026,
+        "rmse_bps": 415.56812842965473,
         "directional_accuracy": null,
-        "price_mape_percent": 3.173617305206193
+        "price_mape_percent": 3.1675746360872883
       },
       "beats_no_change_holdout": false,
       "forecast_log_return": 0.0,
       "forecast_change_percent": 0.0,
-      "forecast_lkr_per_8g": 297509.0793461731
+      "forecast_lkr_per_8g": 287335.9428211696
     },
     {
       "model": "random_forest",
@@ -101,24 +101,24 @@
         "max_depth": 4,
         "min_samples_leaf": 75
       },
-      "walk_forward_mae_bps": 220.69239081144627,
+      "walk_forward_mae_bps": 220.64626001859452,
       "walk_forward_fold_mae_bps": [
-        166.94548434655087,
-        215.0100780434745,
-        195.7501342080952,
-        318.86075088494545,
-        206.89550657416535
+        167.01573163395835,
+        215.27333239091936,
+        195.08360823041352,
+        318.92741073119214,
+        206.9312171064891
       ],
       "holdout": {
-        "mae_bps": 327.1876268128234,
-        "rmse_bps": 433.07933800853397,
-        "directional_accuracy": 0.5359628770301624,
-        "price_mape_percent": 3.2537506180492137
+        "mae_bps": 326.2613597350951,
+        "rmse_bps": 432.348210240732,
+        "directional_accuracy": 0.5382830626450116,
+        "price_mape_percent": 3.2442178354545175
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.002191462893239301,
-      "forecast_change_percent": 0.21938659030937835,
-      "forecast_lkr_per_8g": 298161.7743712115
+      "forecast_log_return": 0.0011669633752273102,
+      "forecast_change_percent": 0.11676445419266379,
+      "forecast_lkr_per_8g": 287671.4490665041
     },
     {
       "model": "ensemble",
@@ -130,24 +130,24 @@
           "gradient_boosting"
         ]
       },
-      "walk_forward_mae_bps": 222.04735887102828,
+      "walk_forward_mae_bps": 221.9115882436313,
       "walk_forward_fold_mae_bps": [
-        160.69188555133883,
-        222.23096633824287,
-        195.04890934425288,
-        327.5226784805495,
-        204.7423546407574
+        160.50371305834855,
+        222.6217735379378,
+        194.06579351567,
+        327.4164516977727,
+        204.95020940842736
       ],
       "holdout": {
-        "mae_bps": 324.68359433828,
-        "rmse_bps": 426.9328711745108,
-        "directional_accuracy": 0.5266821345707656,
-        "price_mape_percent": 3.2343272455545433
+        "mae_bps": 323.6840380331428,
+        "rmse_bps": 426.12977312092124,
+        "directional_accuracy": 0.5220417633410673,
+        "price_mape_percent": 3.2243812347365646
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": -0.0043084502215027555,
-      "forecast_change_percent": -0.4299182164944848,
-      "forecast_lkr_per_8g": 296230.0336183389
+      "forecast_log_return": 0.008432841997131431,
+      "forecast_change_percent": 0.8468498567473004,
+      "forecast_lkr_per_8g": 289769.2468413342
     },
     {
       "model": "ridge",
@@ -155,57 +155,57 @@
       "params": {
         "alpha": 100.0
       },
-      "walk_forward_mae_bps": 242.1477010343023,
+      "walk_forward_mae_bps": 241.81765123671758,
       "walk_forward_fold_mae_bps": [
-        160.69091387707437,
-        252.6413403993102,
-        204.1707663722452,
-        386.90381083920187,
-        206.3316736836799
+        160.13092935723353,
+        253.4822817536116,
+        202.339942281035,
+        386.86631050508976,
+        206.26879228661798
       ],
       "holdout": {
-        "mae_bps": 327.1558601627457,
-        "rmse_bps": 429.63066709241895,
-        "directional_accuracy": 0.5174013921113689,
-        "price_mape_percent": 3.2587394846133213
+        "mae_bps": 325.8572824344507,
+        "rmse_bps": 428.6151244742255,
+        "directional_accuracy": 0.5197215777262181,
+        "price_mape_percent": 3.245311602277999
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": -0.008415856270546558,
-      "forecast_change_percent": -0.838054208796335,
-      "forecast_lkr_per_8g": 295015.79198516125
+      "forecast_log_return": 0.009808882024660735,
+      "forecast_change_percent": 0.9857146786655502,
+      "forecast_lkr_per_8g": 290168.25538663997
     }
   ],
   "test_metrics": {
     "champion": {
-      "mae_bps": 312.3203397349637,
-      "rmse_bps": 413.29600316866185,
+      "mae_bps": 311.7473968950639,
+      "rmse_bps": 412.63538814259385,
       "directional_accuracy": 0.5707656612529002,
-      "price_mape_percent": 3.1176039904078174
+      "price_mape_percent": 3.1115985243978144
     },
     "no_change_baseline": {
-      "mae_bps": 316.37309056462766,
-      "rmse_bps": 416.29199270153987,
+      "mae_bps": 315.79977932218026,
+      "rmse_bps": 415.56812842965473,
       "directional_accuracy": null,
-      "price_mape_percent": 3.173617305206193
+      "price_mape_percent": 3.1675746360872883
     },
-    "mae_difference_champion_minus_baseline_bps": -4.052750829663978,
+    "mae_difference_champion_minus_baseline_bps": -4.052382427116356,
     "paired_block_bootstrap_95ci_mae_difference_bps": [
-      -12.530077677517061,
-      5.059252058785194
+      -12.289961277809917,
+      5.375039610063778
     ],
     "champion_beats_baseline_mae": true
   },
   "evaluation": {
-    "source_rows": 2994,
+    "source_rows": 2995,
     "excluded_invalid_or_duplicate_rows": 0,
-    "labeled_samples": 2868,
-    "development_samples": 2430,
+    "labeled_samples": 2869,
+    "development_samples": 2431,
     "test_samples": 431,
     "walk_forward_folds": 5,
     "development_start_date": "2015-06-24",
-    "development_end_date": "2025-02-26",
-    "test_start_date": "2025-03-10",
-    "test_end_date": "2026-11-23",
+    "development_end_date": "2025-02-27",
+    "test_start_date": "2025-03-11",
+    "test_end_date": "2026-11-24",
     "target_embargo_market_observations": 7
   },
   "feature_count": 37,
@@ -214,51 +214,51 @@
   "feature_importance": [
     {
       "feature": "benchmark_return_volatility_20",
-      "importance": 0.18547256689051184
+      "importance": 0.1864149594196265
     },
     {
       "feature": "gold_fx_correlation_60",
-      "importance": 0.1787893999802989
+      "importance": 0.18057644780122906
     },
     {
       "feature": "benchmark_return_volatility_60",
-      "importance": 0.07293768515981207
-    },
-    {
-      "feature": "fx_return_mean_60",
-      "importance": 0.04976019547623621
+      "importance": 0.07244882765769683
     },
     {
       "feature": "benchmark_trend_60",
-      "importance": 0.048117047671585575
-    },
-    {
-      "feature": "fx_return_mean_20",
-      "importance": 0.04788036748276636
+      "importance": 0.0493888844495278
     },
     {
       "feature": "gold_return_volatility_20",
-      "importance": 0.04762159701934972
+      "importance": 0.048950853553574085
+    },
+    {
+      "feature": "fx_return_mean_60",
+      "importance": 0.048659311227620385
     },
     {
       "feature": "benchmark_return_volatility_5",
-      "importance": 0.047018335299396335
+      "importance": 0.04818897586779353
+    },
+    {
+      "feature": "fx_return_mean_20",
+      "importance": 0.04643891475722288
     },
     {
       "feature": "gold_return_volatility_60",
-      "importance": 0.042684528993605295
-    },
-    {
-      "feature": "gold_return_volatility_5",
-      "importance": 0.03873409051437802
+      "importance": 0.04618104584413907
     },
     {
       "feature": "fx_return_volatility_20",
-      "importance": 0.038134294203407644
+      "importance": 0.03778783651302611
+    },
+    {
+      "feature": "gold_return_volatility_5",
+      "importance": 0.037420263163143334
     },
     {
       "feature": "fx_return_volatility_5",
-      "importance": 0.03359647485095761
+      "importance": 0.034224940200980075
     }
   ],
   "assumptions": [

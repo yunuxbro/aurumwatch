@@ -1,6 +1,6 @@
 {
   "status": "available",
-  "as_of_date": "2026-12-03",
+  "as_of_date": "2026-12-04",
   "rows": [
     {
       "date": "2015-01-02",
@@ -11976,7 +11976,11 @@
     },
     {
       "date": "2026-12-03",
-      "world_equivalent": 297509.0793461728
+      "world_equivalent": 287194.91225694836
+    },
+    {
+      "date": "2026-12-04",
+      "world_equivalent": 287335.94282116956
     }
   ],
   "pettah_markers": [

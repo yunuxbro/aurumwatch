@@ -1,10 +1,10 @@
 {
-  "world_gold_rows": 2998,
-  "usdlkr_rows": 3103,
+  "world_gold_rows": 2999,
+  "usdlkr_rows": 3104,
   "dates_in_gold_not_fx": 4,
   "dates_in_fx_not_gold": 109,
-  "market_rows_after_alignment": 2994,
-  "risk_engine_close_rows": 2991,
+  "market_rows_after_alignment": 2995,
+  "risk_engine_close_rows": 2992,
   "fx_cbsl_overrides_applied": 3,
   "spike_days_flagged": 12,
   "nonpositive_values": 0,
@@ -12,5 +12,5 @@
   "pettah_dates_22k": 14,
   "pettah_joined_rows": 14,
   "max_lag_days": 1,
-  "market_last_date": "2026-12-03"
+  "market_last_date": "2026-12-04"
 }

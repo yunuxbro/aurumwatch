@@ -1,7 +1,7 @@
 {
   "summary": {
     "scored_forecasts": 0,
-    "pending_forecasts": 4,
+    "pending_forecasts": 5,
     "interval_hit_rate": null,
     "live_mae_bps": {}
   },
@@ -75,6 +75,24 @@
       "interval_lkr_per_8g": [
         276939.0349977669,
         324228.92737531854
+      ],
+      "horizon": 7
+    },
+    {
+      "made_on": "2026-12-04",
+      "base_lkr_per_8g": 287335.9428211696,
+      "champion": "historical_drift",
+      "forecasts_lkr_per_8g": {
+        "historical_drift": 288774.2200354475,
+        "gradient_boosting": 291480.97689335316,
+        "no_change": 287335.9428211696,
+        "random_forest": 287671.4490665041,
+        "ensemble": 289769.2468413342,
+        "ridge": 290168.25538663997
+      },
+      "interval_lkr_per_8g": [
+        270807.6991488247,
+        309018.3722250929
       ],
       "horizon": 7
     }
