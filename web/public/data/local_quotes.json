@@ -1090,5 +1090,35 @@
       "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
     ],
     "quote_count": 3
+  },
+  {
+    "date": "2026-12-05",
+    "karat": 22,
+    "price_lkr_per_8g": 324000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Sujani Jewellers",
+      "Vogue Jewellers"
+    ],
+    "source_urls": [
+      "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/",
+      "https://www.voguejewellers.com/today-gold-rate/"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-12-05",
+    "karat": 24,
+    "price_lkr_per_8g": 352000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Sujani Jewellers"
+    ],
+    "source_urls": [
+      "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+    ],
+    "quote_count": 1
   }
 ]

@@ -80,19 +80,19 @@
     },
     {
       "made_on": "2026-12-04",
-      "base_lkr_per_8g": 287335.9428211696,
+      "base_lkr_per_8g": 288048.37062299787,
       "champion": "historical_drift",
       "forecasts_lkr_per_8g": {
-        "historical_drift": 288774.2200354475,
-        "gradient_boosting": 291480.97689335316,
-        "no_change": 287335.9428211696,
-        "random_forest": 287671.4490665041,
-        "ensemble": 289769.2468413342,
-        "ridge": 290168.25538663997
+        "historical_drift": 289490.4638085865,
+        "gradient_boosting": 291326.89611269283,
+        "no_change": 288048.37062299787,
+        "random_forest": 289028.4955764173,
+        "ensemble": 289593.4798212099,
+        "ridge": 288433.0978733951
       },
       "interval_lkr_per_8g": [
-        270807.6991488247,
-        309018.3722250929
+        271447.87840359466,
+        309822.7486817466
       ],
       "horizon": 7
     }

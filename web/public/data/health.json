@@ -1,8 +1,8 @@
 {
   "world_gold_rows": 2999,
-  "usdlkr_rows": 3104,
+  "usdlkr_rows": 3105,
   "dates_in_gold_not_fx": 4,
-  "dates_in_fx_not_gold": 109,
+  "dates_in_fx_not_gold": 110,
   "market_rows_after_alignment": 2995,
   "risk_engine_close_rows": 2992,
   "fx_cbsl_overrides_applied": 3,
