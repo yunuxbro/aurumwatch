@@ -5,7 +5,7 @@
     "horizon_days": 7,
     "start_price_8g": 324000.0,
     "start_source": "current Sri Lankan 22K dealer median",
-    "dealer_quote_count": 2,
+    "dealer_quote_count": 4,
     "quote_date": "2026-12-05",
     "market_date": "2026-12-04",
     "daily_vol": {
@@ -47,7 +47,7 @@
     "horizon_days": 14,
     "start_price_8g": 324000.0,
     "start_source": "current Sri Lankan 22K dealer median",
-    "dealer_quote_count": 2,
+    "dealer_quote_count": 4,
     "quote_date": "2026-12-05",
     "market_date": "2026-12-04",
     "daily_vol": {

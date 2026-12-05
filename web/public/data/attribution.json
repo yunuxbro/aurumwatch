@@ -560,6 +560,7 @@
         "https://cmbgold.lk/gold-price-sri-lanka",
         "https://devijewellers.lk/gold-rate",
         "https://ravijewellers.lk/",
+        "https://www.cmbgold.lk/srilanka-gold-price-today",
         "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/",
         "https://www.voguejewellers.com/today-gold-rate/"
       ]
@@ -575,10 +576,14 @@
       "fx_date": "2026-12-05",
       "source": "Published dealer listings",
       "institutions": [
+        "Devi Jewellers",
+        "Ravi Jewellers",
         "Sujani Jewellers",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://devijewellers.lk/gold-rate",
+        "https://ravijewellers.lk/",
         "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/",
         "https://www.voguejewellers.com/today-gold-rate/"
       ]
@@ -1181,6 +1186,7 @@
         "https://cmbgold.lk/gold-price-sri-lanka",
         "https://devijewellers.lk/gold-rate",
         "https://ravijewellers.lk/",
+        "https://www.cmbgold.lk/srilanka-gold-price-today",
         "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/",
         "https://www.voguejewellers.com/today-gold-rate/"
       ],
@@ -1198,10 +1204,14 @@
       "world_equivalent_lkr_per_8g": 296975.30023368564,
       "source": "Published dealer listings",
       "institutions": [
+        "Devi Jewellers",
+        "Ravi Jewellers",
         "Sujani Jewellers",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://devijewellers.lk/gold-rate",
+        "https://ravijewellers.lk/",
         "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/",
         "https://www.voguejewellers.com/today-gold-rate/"
       ],

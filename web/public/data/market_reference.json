@@ -23,8 +23,18 @@
     "age_days": 0,
     "working_days_old": 0,
     "price_lkr_per_8g": 324000.0,
-    "quote_count": 2,
+    "quote_count": 4,
     "institutions": [
+      {
+        "name": "Devi Jewellers",
+        "price_lkr_per_8g": 324000.0,
+        "source_url": "https://devijewellers.lk/gold-rate"
+      },
+      {
+        "name": "Ravi Jewellers",
+        "price_lkr_per_8g": 323800.0,
+        "source_url": "https://ravijewellers.lk/"
+      },
       {
         "name": "Sujani Jewellers",
         "price_lkr_per_8g": 324000.0,
