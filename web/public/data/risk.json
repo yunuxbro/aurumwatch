@@ -5,8 +5,8 @@
     "horizon_days": 7,
     "start_price_8g": 324000.0,
     "start_source": "current Sri Lankan 22K dealer median",
-    "dealer_quote_count": 4,
-    "quote_date": "2026-12-05",
+    "dealer_quote_count": 1,
+    "quote_date": "2026-12-06",
     "market_date": "2026-12-04",
     "daily_vol": {
       "world": 0.019664931476614304,
@@ -14,7 +14,7 @@
     },
     "range_8g": {
       "p1": 283131.3339352344,
-      "p5": 296238.7063045968,
+      "p5": 296238.7063045966,
       "p25": 314442.49299778487,
       "p50": 326470.3645386335,
       "p75": 338877.21169529523,
@@ -23,7 +23,7 @@
     },
     "stock_1kg_lkr": {
       "p1": 35391416.7419043,
-      "p5": 37029838.2880746,
+      "p5": 37029838.288074575,
       "p25": 39305311.62472311,
       "p50": 40808795.56732919,
       "p75": 42359651.4619119,
@@ -47,8 +47,8 @@
     "horizon_days": 14,
     "start_price_8g": 324000.0,
     "start_source": "current Sri Lankan 22K dealer median",
-    "dealer_quote_count": 4,
-    "quote_date": "2026-12-05",
+    "dealer_quote_count": 1,
+    "quote_date": "2026-12-06",
     "market_date": "2026-12-04",
     "daily_vol": {
       "world": 0.019664931476614304,
