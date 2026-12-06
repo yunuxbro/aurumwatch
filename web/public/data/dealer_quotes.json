@@ -1,7 +1,7 @@
 {
   "status": "available",
   "source": "Published Sri Lankan dealer feed",
-  "last_fetched_at": "2026-12-05T21:19:22+00:00",
+  "last_fetched_at": "2026-12-06T08:52:24+00:00",
   "rows": [
     {
       "institution": "CMB Gold",
@@ -504,7 +504,7 @@
       "price_lkr": 44000.0,
       "currency": "LKR",
       "rate_date": "2026-12-05",
-      "observed_at": "2026-12-05T21:19:20+00:00",
+      "observed_at": "2026-12-06T08:52:22+00:00",
       "source_url": "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
     },
     {
@@ -518,7 +518,7 @@
       "price_lkr": 40500.0,
       "currency": "LKR",
       "rate_date": "2026-12-05",
-      "observed_at": "2026-12-05T21:19:20+00:00",
+      "observed_at": "2026-12-06T08:52:22+00:00",
       "source_url": "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
     },
     {
@@ -756,7 +756,7 @@
       "price_lkr": 324000.0,
       "currency": "LKR",
       "rate_date": "2026-12-05",
-      "observed_at": "2026-12-05T21:19:20+00:00",
+      "observed_at": "2026-12-06T08:52:22+00:00",
       "source_url": "https://www.voguejewellers.com/today-gold-rate/"
     }
   ]
