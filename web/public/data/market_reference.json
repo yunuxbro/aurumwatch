@@ -1,34 +1,34 @@
 {
   "status": "current",
-  "gold_usd_per_oz": 3783.300048828125,
-  "gold_date": "2026-12-04",
-  "gold_age_days": 2,
+  "gold_usd_per_oz": 3810.699951171875,
+  "gold_date": "2026-12-07",
+  "gold_age_days": 0,
   "gold_age_working_days": 0,
   "gold_source": "futures proxy (GC=F), not spot",
-  "usd_lkr": 332.93341064453125,
-  "fx_date": "2026-12-06",
+  "usd_lkr": 332.973388671875,
+  "fx_date": "2026-12-07",
   "fx_age_days": 0,
   "fx_age_working_days": 0,
   "fx_source": "Yahoo Finance LKR=X",
-  "lkr_per_gram_24k": 40496.66205637722,
-  "lkr_per_gram_22k": 37121.940218345786,
-  "lkr_per_gram_18k": 30372.496542282915,
-  "lkr_per_8g_24k": 323973.2964510178,
-  "lkr_per_8g_22k": 296975.5217467663,
-  "lkr_per_8g_18k": 242979.97233826332,
+  "lkr_per_gram_24k": 40794.85017422386,
+  "lkr_per_gram_22k": 37395.27932637187,
+  "lkr_per_gram_18k": 30596.137630667898,
+  "lkr_per_8g_24k": 326358.80139379087,
+  "lkr_per_8g_22k": 299162.23461097496,
+  "lkr_per_8g_18k": 244769.10104534318,
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
-    "rate_date": "2026-12-06",
+    "rate_date": "2026-12-07",
     "age_days": 0,
     "working_days_old": 0,
-    "price_lkr_per_8g": 324000.0,
+    "price_lkr_per_8g": 322000.0,
     "quote_count": 1,
     "institutions": [
       {
-        "name": "Devi Jewellers",
-        "price_lkr_per_8g": 324000.0,
-        "source_url": "https://devijewellers.lk/gold-rate"
+        "name": "Vogue Jewellers",
+        "price_lkr_per_8g": 322000.0,
+        "source_url": "https://www.voguejewellers.com/today-gold-rate/"
       }
     ]
   }

@@ -1,88 +1,88 @@
 {
   "status": "success",
-  "started_at": "2026-12-06T21:16:52+00:00",
-  "finished_at": "2026-12-06T21:17:22+00:00",
-  "duration_seconds": 29.7,
-  "last_success_at": "2026-12-06T21:17:22+00:00",
+  "started_at": "2026-12-07T09:50:43+00:00",
+  "finished_at": "2026-12-07T09:52:14+00:00",
+  "duration_seconds": 91.6,
+  "last_success_at": "2026-12-07T09:52:14+00:00",
   "error": null,
   "warnings": [],
   "steps": [
     {
       "name": "restore_history",
       "status": "success",
-      "started_at": "2026-12-06T21:16:52+00:00",
+      "started_at": "2026-12-07T09:50:43+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-12-06T21:16:52+00:00",
+      "started_at": "2026-12-07T09:50:43+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
       "status": "success",
-      "started_at": "2026-12-06T21:16:52+00:00",
+      "started_at": "2026-12-07T09:50:43+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "usd_lkr",
       "status": "success",
-      "started_at": "2026-12-06T21:16:54+00:00",
+      "started_at": "2026-12-07T09:51:44+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "dealer_prices",
       "status": "success",
-      "started_at": "2026-12-06T21:16:56+00:00",
+      "started_at": "2026-12-07T09:51:45+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "shop_prices",
       "status": "success",
-      "started_at": "2026-12-06T21:16:57+00:00",
+      "started_at": "2026-12-07T09:51:54+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "backtest",
       "status": "success",
-      "started_at": "2026-12-06T21:16:59+00:00",
+      "started_at": "2026-12-07T09:51:56+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "market_model",
       "status": "success",
-      "started_at": "2026-12-06T21:17:00+00:00",
+      "started_at": "2026-12-07T09:51:58+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "export",
       "status": "success",
-      "started_at": "2026-12-06T21:17:21+00:00",
+      "started_at": "2026-12-07T09:52:13+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "datasets",
       "status": "success",
-      "started_at": "2026-12-06T21:17:22+00:00",
+      "started_at": "2026-12-07T09:52:14+00:00",
       "return_code": 0,
       "error": null
     }
   ],
   "data": {
     "world_gold": {
-      "latest_date": "2026-12-04",
-      "age_days": 2,
-      "rows": 2999,
+      "latest_date": "2026-12-07",
+      "age_days": 0,
+      "rows": 3000,
       "freshness": {
         "status": "current",
         "working_days_old": 0,
@@ -91,7 +91,7 @@
       "source": "futures proxy (GC=F), not spot"
     },
     "usdlkr": {
-      "latest_date": "2026-12-06",
+      "latest_date": "2026-12-07",
       "age_days": 0,
       "rows": 3105,
       "freshness": {
@@ -104,25 +104,25 @@
     },
     "pettah": {
       "latest_date": "2026-05-06",
-      "age_days": 214,
+      "age_days": 215,
       "rows": 14,
       "freshness": {
         "status": "stale",
-        "working_days_old": 152,
+        "working_days_old": 153,
         "max_working_days": 3
       },
       "source": "Pettah press archive (Ada Derana and The Morning)"
     },
     "dealer_quotes": {
       "latest_date": "2026-12-05",
-      "age_days": 1,
-      "observed_at": "2026-12-06T21:16:57+00:00",
-      "fetched_at": "2026-12-06T21:16:59+00:00",
+      "age_days": 2,
+      "observed_at": "2026-12-07T09:51:54+00:00",
+      "fetched_at": "2026-12-07T09:51:56+00:00",
       "rows": 2,
       "source": "Published Sri Lankan dealer feed",
       "freshness": {
         "status": "current",
-        "working_days_old": 0,
+        "working_days_old": 1,
         "max_working_days": 3
       }
     }

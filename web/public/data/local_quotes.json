@@ -1140,12 +1140,14 @@
     "source_type": "dealer",
     "source": "Published dealer listings",
     "contributors": [
-      "Devi Jewellers"
+      "Devi Jewellers",
+      "Ravi Jewellers"
     ],
     "source_urls": [
-      "https://devijewellers.lk/gold-rate"
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/"
     ],
-    "quote_count": 1
+    "quote_count": 2
   },
   {
     "date": "2026-12-06",
@@ -1158,6 +1160,20 @@
     ],
     "source_urls": [
       "https://devijewellers.lk/gold-rate"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-12-07",
+    "karat": 22,
+    "price_lkr_per_8g": 322000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Vogue Jewellers"
+    ],
+    "source_urls": [
+      "https://www.voguejewellers.com/today-gold-rate/"
     ],
     "quote_count": 1
   }
