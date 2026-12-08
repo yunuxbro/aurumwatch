@@ -1202,5 +1202,43 @@
       "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     ],
     "quote_count": 3
+  },
+  {
+    "date": "2026-12-08",
+    "karat": 22,
+    "price_lkr_per_8g": 321500.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Ravi Jewellers",
+      "Sujani Jewellers",
+      "Vilva Gold"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://ravijewellers.lk/",
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
+      "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+    ],
+    "quote_count": 4
+  },
+  {
+    "date": "2026-12-08",
+    "karat": 24,
+    "price_lkr_per_8g": 350000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Devi Jewellers",
+      "Sujani Jewellers",
+      "Vilva Gold"
+    ],
+    "source_urls": [
+      "https://devijewellers.lk/gold-rate",
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
+      "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+    ],
+    "quote_count": 3
   }
 ]
