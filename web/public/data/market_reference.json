@@ -1,30 +1,50 @@
 {
   "status": "current",
-  "gold_usd_per_oz": 3810.699951171875,
+  "gold_usd_per_oz": 3798.5,
   "gold_date": "2026-12-07",
-  "gold_age_days": 0,
-  "gold_age_working_days": 0,
+  "gold_age_days": 1,
+  "gold_age_working_days": 1,
   "gold_source": "futures proxy (GC=F), not spot",
-  "usd_lkr": 332.973388671875,
+  "usd_lkr": 321.9089050292969,
   "fx_date": "2026-12-07",
-  "fx_age_days": 0,
-  "fx_age_working_days": 0,
+  "fx_age_days": 1,
+  "fx_age_working_days": 1,
   "fx_source": "Yahoo Finance LKR=X",
-  "lkr_per_gram_24k": 40794.85017422386,
-  "lkr_per_gram_22k": 37395.27932637187,
-  "lkr_per_gram_18k": 30596.137630667898,
-  "lkr_per_8g_24k": 326358.80139379087,
-  "lkr_per_8g_22k": 299162.23461097496,
-  "lkr_per_8g_18k": 244769.10104534318,
+  "lkr_per_gram_24k": 39312.999752933865,
+  "lkr_per_gram_22k": 36036.91644018937,
+  "lkr_per_gram_18k": 29484.749814700397,
+  "lkr_per_8g_24k": 314503.9980234709,
+  "lkr_per_8g_22k": 288295.331521515,
+  "lkr_per_8g_18k": 235877.99851760318,
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
     "rate_date": "2026-12-07",
-    "age_days": 0,
-    "working_days_old": 0,
+    "age_days": 1,
+    "working_days_old": 1,
     "price_lkr_per_8g": 322000.0,
-    "quote_count": 1,
+    "quote_count": 5,
     "institutions": [
+      {
+        "name": "CMB Gold",
+        "price_lkr_per_8g": 321640.0,
+        "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
+      },
+      {
+        "name": "Devi Jewellers",
+        "price_lkr_per_8g": 322000.0,
+        "source_url": "https://devijewellers.lk/gold-rate"
+      },
+      {
+        "name": "Ravi Jewellers",
+        "price_lkr_per_8g": 322000.0,
+        "source_url": "https://ravijewellers.lk/"
+      },
+      {
+        "name": "Vilva Gold",
+        "price_lkr_per_8g": 321000.0,
+        "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+      },
       {
         "name": "Vogue Jewellers",
         "price_lkr_per_8g": 322000.0,

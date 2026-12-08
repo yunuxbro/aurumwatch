@@ -612,17 +612,25 @@
     {
       "date": "2026-12-07",
       "dealer_price_lkr_per_8g": 322000.0,
-      "world_equivalent_lkr_per_8g": 299162.0114668323,
-      "dealer_premium": 0.0735662745276997,
-      "gold_usd_per_oz": 3810.699951171875,
-      "usd_lkr": 332.973388671875,
+      "world_equivalent_lkr_per_8g": 288295.1164829601,
+      "dealer_premium": 0.11056688005510296,
+      "gold_usd_per_oz": 3798.5,
+      "usd_lkr": 321.9089050292969,
       "gold_date": "2026-12-07",
       "fx_date": "2026-12-07",
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
+        "Devi Jewellers",
+        "Ravi Jewellers",
+        "Vilva Gold",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka",
+        "https://devijewellers.lk/gold-rate",
+        "https://ravijewellers.lk/",
+        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
         "https://www.voguejewellers.com/today-gold-rate/"
       ]
     }
@@ -1283,16 +1291,24 @@
       "date": "2026-12-07",
       "previous_date": "2026-12-06",
       "dealer_log_return": -0.0061919702479205085,
-      "world_log_return": 0.007216228929531621,
-      "rupee_log_return": 0.030640622501773213,
-      "dealer_premium_log_return": -0.044048821679225345,
+      "world_log_return": 0.004009594407111922,
+      "rupee_log_return": -0.003153348503209756,
+      "dealer_premium_log_return": -0.0070482161518226755,
       "dealer_price_lkr_per_8g": 322000.0,
-      "world_equivalent_lkr_per_8g": 299162.0114668323,
+      "world_equivalent_lkr_per_8g": 288295.1164829601,
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
+        "Devi Jewellers",
+        "Ravi Jewellers",
+        "Vilva Gold",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka",
+        "https://devijewellers.lk/gold-rate",
+        "https://ravijewellers.lk/",
+        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
         "https://www.voguejewellers.com/today-gold-rate/"
       ],
       "gold_date": "2026-12-07",
