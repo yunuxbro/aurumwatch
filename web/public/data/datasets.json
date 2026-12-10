@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:47:33+00:00",
+  "generated_at": "2026-12-10T04:11:23+00:00",
   "license": "CC BY 4.0 for AurumWatch-derived data; source terms apply to the underlying observations.",
   "datasets": [
     {
@@ -8,7 +8,7 @@
       "title": "Daily gold benchmark in LKR",
       "description": "World gold (USD/oz) and USD/LKR joined on common trading days, with 24K, 22K and 18K prices per 8 g.",
       "source": "Yahoo Finance GC=F and LKR=X with reviewed CBSL cross-checks",
-      "rows": 2998,
+      "rows": 2999,
       "columns": [
         "date",
         "usd_oz",
@@ -18,8 +18,8 @@
         "lkr_per_8g_18k"
       ],
       "first_date": "2015-01-02",
-      "last_date": "2026-12-09",
-      "size_kb": 188.0
+      "last_date": "2026-12-10",
+      "size_kb": 188.1
     },
     {
       "file": "/data/downloads/dealer_quotes.csv",
@@ -68,7 +68,7 @@
       "title": "Live forecast log",
       "description": "Every model's 7-observation forecast made at each refresh, scored against the outcome once it arrives.",
       "source": "AurumWatch forecasting pipeline",
-      "rows": 48,
+      "rows": 54,
       "columns": [
         "date",
         "horizon_observations",
@@ -80,8 +80,8 @@
         "actual_lkr_per_8g"
       ],
       "first_date": "2026-11-29",
-      "last_date": "2026-12-09",
-      "size_kb": 2.8
+      "last_date": "2026-12-10",
+      "size_kb": 3.2
     }
   ]
 }
