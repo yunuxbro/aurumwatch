@@ -680,10 +680,10 @@
     },
     {
       "date": "2026-12-10",
-      "dealer_price_lkr_per_8g": 319984.0,
-      "world_equivalent_lkr_per_8g": 280976.4776294707,
-      "dealer_premium": 0.1300000382174833,
-      "gold_usd_per_oz": 3690.0,
+      "dealer_price_lkr_per_8g": 319384.0,
+      "world_equivalent_lkr_per_8g": 285225.39393605036,
+      "dealer_premium": 0.11311441697719715,
+      "gold_usd_per_oz": 3745.800048828125,
       "usd_lkr": 322.9620056152344,
       "gold_date": "2026-12-10",
       "fx_date": "2026-12-10",
@@ -703,6 +703,25 @@
         "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
         "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/",
         "https://www.voguejewellers.com/today-gold-rate/"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dealer_price_lkr_per_8g": 318350.0,
+      "world_equivalent_lkr_per_8g": 292657.0392093815,
+      "dealer_premium": 0.08414999767702724,
+      "gold_usd_per_oz": 3728.39990234375,
+      "usd_lkr": 332.92340087890625,
+      "gold_date": "2026-12-11",
+      "fx_date": "2026-12-11",
+      "source": "Published dealer listings",
+      "institutions": [
+        "Devi Jewellers",
+        "Ravi Jewellers"
+      ],
+      "source_urls": [
+        "https://devijewellers.lk/gold-rate",
+        "https://ravijewellers.lk/"
       ]
     }
   ],
@@ -1436,12 +1455,12 @@
     {
       "date": "2026-12-10",
       "previous_date": "2026-12-09",
-      "dealer_log_return": -0.006280551000678258,
-      "world_log_return": -0.02984819358090297,
+      "dealer_log_return": -0.008157404944350688,
+      "world_log_return": -0.01483942628428951,
       "rupee_log_return": -0.00049719188696007,
-      "dealer_premium_log_return": 0.02406483446718478,
-      "dealer_price_lkr_per_8g": 319984.0,
-      "world_equivalent_lkr_per_8g": 280976.4776294707,
+      "dealer_premium_log_return": 0.007179213226898892,
+      "dealer_price_lkr_per_8g": 319384.0,
+      "world_equivalent_lkr_per_8g": 285225.39393605036,
       "source": "Published dealer listings",
       "institutions": [
         "CMB Gold",
@@ -1461,6 +1480,27 @@
       ],
       "gold_date": "2026-12-10",
       "fx_date": "2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "previous_date": "2026-12-10",
+      "dealer_log_return": -0.003242734137023362,
+      "world_log_return": -0.004656064336720398,
+      "rupee_log_return": 0.03037774949986699,
+      "dealer_premium_log_return": -0.028964419300169957,
+      "dealer_price_lkr_per_8g": 318350.0,
+      "world_equivalent_lkr_per_8g": 292657.0392093815,
+      "source": "Published dealer listings",
+      "institutions": [
+        "Devi Jewellers",
+        "Ravi Jewellers"
+      ],
+      "source_urls": [
+        "https://devijewellers.lk/gold-rate",
+        "https://ravijewellers.lk/"
+      ],
+      "gold_date": "2026-12-11",
+      "fx_date": "2026-12-11"
     }
   ],
   "suppressed_moves": [],

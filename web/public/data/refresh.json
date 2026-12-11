@@ -1,102 +1,102 @@
 {
   "status": "success",
-  "started_at": "2026-12-11T00:10:54+00:00",
-  "finished_at": "2026-12-11T00:11:31+00:00",
-  "duration_seconds": 37.2,
-  "last_success_at": "2026-12-11T00:11:31+00:00",
+  "started_at": "2026-12-11T16:24:48+00:00",
+  "finished_at": "2026-12-11T16:25:16+00:00",
+  "duration_seconds": 28.6,
+  "last_success_at": "2026-12-11T16:25:16+00:00",
   "error": null,
   "warnings": [],
   "steps": [
     {
       "name": "restore_history",
       "status": "success",
-      "started_at": "2026-12-11T00:10:54+00:00",
+      "started_at": "2026-12-11T16:24:48+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-12-11T00:10:54+00:00",
+      "started_at": "2026-12-11T16:24:48+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
       "status": "success",
-      "started_at": "2026-12-11T00:10:54+00:00",
+      "started_at": "2026-12-11T16:24:48+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "usd_lkr",
       "status": "success",
-      "started_at": "2026-12-11T00:10:56+00:00",
+      "started_at": "2026-12-11T16:24:50+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "dealer_prices",
       "status": "success",
-      "started_at": "2026-12-11T00:10:57+00:00",
+      "started_at": "2026-12-11T16:24:51+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "shop_prices",
       "status": "success",
-      "started_at": "2026-12-11T00:10:59+00:00",
+      "started_at": "2026-12-11T16:24:52+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "backtest",
       "status": "success",
-      "started_at": "2026-12-11T00:11:01+00:00",
+      "started_at": "2026-12-11T16:24:54+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "market_model",
       "status": "success",
-      "started_at": "2026-12-11T00:11:03+00:00",
+      "started_at": "2026-12-11T16:24:55+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "export",
       "status": "success",
-      "started_at": "2026-12-11T00:11:30+00:00",
+      "started_at": "2026-12-11T16:25:15+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "datasets",
       "status": "success",
-      "started_at": "2026-12-11T00:11:31+00:00",
+      "started_at": "2026-12-11T16:25:16+00:00",
       "return_code": 0,
       "error": null
     }
   ],
   "data": {
     "world_gold": {
-      "latest_date": "2026-12-10",
-      "age_days": 1,
-      "rows": 3003,
+      "latest_date": "2026-12-11",
+      "age_days": 0,
+      "rows": 3004,
       "freshness": {
         "status": "current",
-        "working_days_old": 1,
+        "working_days_old": 0,
         "max_working_days": 5
       },
       "source": "futures proxy (GC=F), not spot"
     },
     "usdlkr": {
-      "latest_date": "2026-12-10",
-      "age_days": 1,
-      "rows": 3108,
+      "latest_date": "2026-12-11",
+      "age_days": 0,
+      "rows": 3109,
       "freshness": {
         "status": "current",
-        "working_days_old": 1,
+        "working_days_old": 0,
         "max_working_days": 5
       },
       "source": "Yahoo Finance LKR=X fallback",
@@ -116,8 +116,8 @@
     "dealer_quotes": {
       "latest_date": "2026-12-10",
       "age_days": 1,
-      "observed_at": "2026-12-11T00:10:59+00:00",
-      "fetched_at": "2026-12-11T00:11:01+00:00",
+      "observed_at": "2026-12-11T16:24:52+00:00",
+      "fetched_at": "2026-12-11T16:24:54+00:00",
       "rows": 2,
       "source": "Published Sri Lankan dealer feed",
       "freshness": {

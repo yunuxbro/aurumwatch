@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:11:31+00:00",
+  "generated_at": "2026-12-11T16:25:16+00:00",
   "license": "CC BY 4.0 for AurumWatch-derived data; source terms apply to the underlying observations.",
   "datasets": [
     {
@@ -8,7 +8,7 @@
       "title": "Daily gold benchmark in LKR",
       "description": "World gold (USD/oz) and USD/LKR joined on common trading days, with 24K, 22K and 18K prices per 8 g.",
       "source": "Yahoo Finance GC=F and LKR=X with reviewed CBSL cross-checks",
-      "rows": 2999,
+      "rows": 3000,
       "columns": [
         "date",
         "usd_oz",
@@ -18,7 +18,7 @@
         "lkr_per_8g_18k"
       ],
       "first_date": "2015-01-02",
-      "last_date": "2026-12-10",
+      "last_date": "2026-12-11",
       "size_kb": 188.1
     },
     {
@@ -27,7 +27,7 @@
       "title": "Sri Lankan dealer gold rates",
       "description": "Published buying, selling and listed rates by shop, karat and unit, each with its own rate date and source link.",
       "source": "Published dealer websites and the CBSL indicative rate",
-      "rows": 755,
+      "rows": 766,
       "columns": [
         "date",
         "institution",
@@ -41,8 +41,8 @@
         "fetched_at"
       ],
       "first_date": "2026-10-12",
-      "last_date": "2026-12-10",
-      "size_kb": 116.9
+      "last_date": "2026-12-11",
+      "size_kb": 118.6
     },
     {
       "file": "/data/downloads/pettah_quotes.csv",
@@ -68,7 +68,7 @@
       "title": "Live forecast log",
       "description": "Every model's 7-observation forecast made at each refresh, scored against the outcome once it arrives.",
       "source": "AurumWatch forecasting pipeline",
-      "rows": 54,
+      "rows": 60,
       "columns": [
         "date",
         "horizon_observations",
@@ -80,8 +80,8 @@
         "actual_lkr_per_8g"
       ],
       "first_date": "2026-11-29",
-      "last_date": "2026-12-10",
-      "size_kb": 3.2
+      "last_date": "2026-12-11",
+      "size_kb": 3.7
     }
   ]
 }
