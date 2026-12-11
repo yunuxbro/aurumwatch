@@ -1,79 +1,79 @@
 {
   "status": "success",
-  "started_at": "2026-12-10T04:09:55+00:00",
-  "finished_at": "2026-12-10T04:11:23+00:00",
-  "duration_seconds": 88.1,
-  "last_success_at": "2026-12-10T04:11:23+00:00",
+  "started_at": "2026-12-11T00:10:54+00:00",
+  "finished_at": "2026-12-11T00:11:31+00:00",
+  "duration_seconds": 37.2,
+  "last_success_at": "2026-12-11T00:11:31+00:00",
   "error": null,
   "warnings": [],
   "steps": [
     {
       "name": "restore_history",
       "status": "success",
-      "started_at": "2026-12-10T04:09:55+00:00",
+      "started_at": "2026-12-11T00:10:54+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-12-10T04:09:55+00:00",
+      "started_at": "2026-12-11T00:10:54+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
       "status": "success",
-      "started_at": "2026-12-10T04:09:55+00:00",
+      "started_at": "2026-12-11T00:10:54+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "usd_lkr",
       "status": "success",
-      "started_at": "2026-12-10T04:10:57+00:00",
+      "started_at": "2026-12-11T00:10:56+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "dealer_prices",
       "status": "success",
-      "started_at": "2026-12-10T04:10:58+00:00",
+      "started_at": "2026-12-11T00:10:57+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "shop_prices",
       "status": "success",
-      "started_at": "2026-12-10T04:10:59+00:00",
+      "started_at": "2026-12-11T00:10:59+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "backtest",
       "status": "success",
-      "started_at": "2026-12-10T04:11:01+00:00",
+      "started_at": "2026-12-11T00:11:01+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "market_model",
       "status": "success",
-      "started_at": "2026-12-10T04:11:02+00:00",
+      "started_at": "2026-12-11T00:11:03+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "export",
       "status": "success",
-      "started_at": "2026-12-10T04:11:22+00:00",
+      "started_at": "2026-12-11T00:11:30+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "datasets",
       "status": "success",
-      "started_at": "2026-12-10T04:11:23+00:00",
+      "started_at": "2026-12-11T00:11:31+00:00",
       "return_code": 0,
       "error": null
     }
@@ -81,22 +81,22 @@
   "data": {
     "world_gold": {
       "latest_date": "2026-12-10",
-      "age_days": 0,
+      "age_days": 1,
       "rows": 3003,
       "freshness": {
         "status": "current",
-        "working_days_old": 0,
+        "working_days_old": 1,
         "max_working_days": 5
       },
       "source": "futures proxy (GC=F), not spot"
     },
     "usdlkr": {
       "latest_date": "2026-12-10",
-      "age_days": 0,
+      "age_days": 1,
       "rows": 3108,
       "freshness": {
         "status": "current",
-        "working_days_old": 0,
+        "working_days_old": 1,
         "max_working_days": 5
       },
       "source": "Yahoo Finance LKR=X fallback",
@@ -104,25 +104,25 @@
     },
     "pettah": {
       "latest_date": "2026-05-06",
-      "age_days": 218,
+      "age_days": 219,
       "rows": 14,
       "freshness": {
         "status": "stale",
-        "working_days_old": 156,
+        "working_days_old": 157,
         "max_working_days": 3
       },
       "source": "Pettah press archive (Ada Derana and The Morning)"
     },
     "dealer_quotes": {
-      "latest_date": "2026-12-08",
-      "age_days": 2,
-      "observed_at": "2026-12-10T04:10:59+00:00",
-      "fetched_at": "2026-12-10T04:11:01+00:00",
+      "latest_date": "2026-12-10",
+      "age_days": 1,
+      "observed_at": "2026-12-11T00:10:59+00:00",
+      "fetched_at": "2026-12-11T00:11:01+00:00",
       "rows": 2,
       "source": "Published Sri Lankan dealer feed",
       "freshness": {
         "status": "current",
-        "working_days_old": 2,
+        "working_days_old": 1,
         "max_working_days": 3
       }
     }
