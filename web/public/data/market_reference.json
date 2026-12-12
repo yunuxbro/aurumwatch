@@ -1,39 +1,44 @@
 {
   "status": "current",
-  "gold_usd_per_oz": 3728.39990234375,
+  "gold_usd_per_oz": 3743.699951171875,
   "gold_date": "2026-12-11",
-  "gold_age_days": 0,
+  "gold_age_days": 1,
   "gold_age_working_days": 0,
   "gold_source": "futures proxy (GC=F), not spot",
   "usd_lkr": 332.92340087890625,
-  "fx_date": "2026-12-11",
+  "fx_date": "2026-12-12",
   "fx_age_days": 0,
   "fx_age_working_days": 0,
   "fx_source": "Yahoo Finance LKR=X",
-  "lkr_per_gram_24k": 39907.807841111295,
-  "lkr_per_gram_22k": 36582.15718768535,
-  "lkr_per_gram_18k": 29930.855880833475,
-  "lkr_per_8g_24k": 319262.46272889036,
-  "lkr_per_8g_22k": 292657.2575014828,
-  "lkr_per_8g_18k": 239446.8470466678,
+  "lkr_per_gram_24k": 40071.575522847525,
+  "lkr_per_gram_22k": 36732.27756261023,
+  "lkr_per_gram_18k": 30053.681642135645,
+  "lkr_per_8g_24k": 320572.6041827802,
+  "lkr_per_8g_22k": 293858.22050088184,
+  "lkr_per_8g_18k": 240429.45313708516,
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
-    "rate_date": "2026-12-11",
+    "rate_date": "2026-12-12",
     "age_days": 0,
     "working_days_old": 0,
-    "price_lkr_per_8g": 318350.0,
-    "quote_count": 2,
+    "price_lkr_per_8g": 319000.0,
+    "quote_count": 3,
     "institutions": [
       {
-        "name": "Devi Jewellers",
-        "price_lkr_per_8g": 317400.0,
-        "source_url": "https://devijewellers.lk/gold-rate"
+        "name": "Ravi Jewellers",
+        "price_lkr_per_8g": 320200.0,
+        "source_url": "https://ravijewellers.lk/"
       },
       {
-        "name": "Ravi Jewellers",
-        "price_lkr_per_8g": 319300.0,
-        "source_url": "https://ravijewellers.lk/"
+        "name": "Sujani Jewellers",
+        "price_lkr_per_8g": 318000.0,
+        "source_url": "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+      },
+      {
+        "name": "Vilva Gold",
+        "price_lkr_per_8g": 319000.0,
+        "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
       }
     ]
   }
