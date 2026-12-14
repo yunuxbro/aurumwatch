@@ -1362,6 +1362,7 @@
       "Vilva Gold"
     ],
     "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
       "https://ravijewellers.lk/",
       "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
       "https://www.cmbgold.lk/srilanka-gold-price-today",
@@ -1381,6 +1382,7 @@
       "Vilva Gold"
     ],
     "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
       "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
       "https://www.cmbgold.lk/srilanka-gold-price-today",
       "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
@@ -1390,16 +1392,18 @@
   {
     "date": "2026-12-13",
     "karat": 22,
-    "price_lkr_per_8g": 318904.0,
+    "price_lkr_per_8g": 318952.0,
     "source_type": "dealer",
     "source": "Published dealer listings",
     "contributors": [
-      "Sujani Jewellers"
+      "Sujani Jewellers",
+      "Vilva Gold"
     ],
     "source_urls": [
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
       "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
     ],
-    "quote_count": 1
+    "quote_count": 2
   },
   {
     "date": "2026-12-13",
@@ -1408,10 +1412,26 @@
     "source_type": "dealer",
     "source": "Published dealer listings",
     "contributors": [
-      "Sujani Jewellers"
+      "Sujani Jewellers",
+      "Vilva Gold"
     ],
     "source_urls": [
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
       "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+    ],
+    "quote_count": 2
+  },
+  {
+    "date": "2026-12-14",
+    "karat": 22,
+    "price_lkr_per_8g": 320200.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://ravijewellers.lk/"
     ],
     "quote_count": 1
   }

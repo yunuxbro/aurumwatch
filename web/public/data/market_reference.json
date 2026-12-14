@@ -1,34 +1,34 @@
 {
   "status": "current",
-  "gold_usd_per_oz": 3743.699951171875,
-  "gold_date": "2026-12-11",
-  "gold_age_days": 2,
+  "gold_usd_per_oz": 3694.300048828125,
+  "gold_date": "2026-12-14",
+  "gold_age_days": 0,
   "gold_age_working_days": 0,
   "gold_source": "futures proxy (GC=F), not spot",
-  "usd_lkr": 332.92340087890625,
-  "fx_date": "2026-12-13",
+  "usd_lkr": 332.8833923339844,
+  "fx_date": "2026-12-14",
   "fx_age_days": 0,
   "fx_age_working_days": 0,
   "fx_source": "Yahoo Finance LKR=X",
-  "lkr_per_gram_24k": 40071.575522847525,
-  "lkr_per_gram_22k": 36732.27756261023,
-  "lkr_per_gram_18k": 30053.681642135645,
-  "lkr_per_8g_24k": 320572.6041827802,
-  "lkr_per_8g_22k": 293858.22050088184,
-  "lkr_per_8g_18k": 240429.45313708516,
+  "lkr_per_gram_24k": 39538.06002014252,
+  "lkr_per_gram_22k": 36243.221685130644,
+  "lkr_per_gram_18k": 29653.54501510689,
+  "lkr_per_8g_24k": 316304.48016114015,
+  "lkr_per_8g_22k": 289945.77348104515,
+  "lkr_per_8g_18k": 237228.36012085513,
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
-    "rate_date": "2026-12-13",
+    "rate_date": "2026-12-14",
     "age_days": 0,
     "working_days_old": 0,
-    "price_lkr_per_8g": 318904.0,
+    "price_lkr_per_8g": 320200.0,
     "quote_count": 1,
     "institutions": [
       {
-        "name": "Sujani Jewellers",
-        "price_lkr_per_8g": 318904.0,
-        "source_url": "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
+        "name": "Ravi Jewellers",
+        "price_lkr_per_8g": 320200.0,
+        "source_url": "https://ravijewellers.lk/"
       }
     ]
   }
