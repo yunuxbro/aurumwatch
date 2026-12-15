@@ -1,88 +1,88 @@
 {
   "status": "success",
-  "started_at": "2026-12-14T15:39:23+00:00",
-  "finished_at": "2026-12-14T15:40:08+00:00",
-  "duration_seconds": 44.5,
-  "last_success_at": "2026-12-14T15:40:08+00:00",
+  "started_at": "2026-12-15T20:20:24+00:00",
+  "finished_at": "2026-12-15T20:21:03+00:00",
+  "duration_seconds": 39.2,
+  "last_success_at": "2026-12-15T20:21:03+00:00",
   "error": null,
   "warnings": [],
   "steps": [
     {
       "name": "restore_history",
       "status": "success",
-      "started_at": "2026-12-14T15:39:23+00:00",
+      "started_at": "2026-12-15T20:20:24+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-12-14T15:39:23+00:00",
+      "started_at": "2026-12-15T20:20:24+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
       "status": "success",
-      "started_at": "2026-12-14T15:39:23+00:00",
+      "started_at": "2026-12-15T20:20:24+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "usd_lkr",
       "status": "success",
-      "started_at": "2026-12-14T15:39:25+00:00",
+      "started_at": "2026-12-15T20:20:26+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "dealer_prices",
       "status": "success",
-      "started_at": "2026-12-14T15:39:26+00:00",
+      "started_at": "2026-12-15T20:20:27+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "shop_prices",
       "status": "success",
-      "started_at": "2026-12-14T15:39:28+00:00",
+      "started_at": "2026-12-15T20:20:29+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "backtest",
       "status": "success",
-      "started_at": "2026-12-14T15:39:38+00:00",
+      "started_at": "2026-12-15T20:20:40+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "market_model",
       "status": "success",
-      "started_at": "2026-12-14T15:39:40+00:00",
+      "started_at": "2026-12-15T20:20:42+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "export",
       "status": "success",
-      "started_at": "2026-12-14T15:40:06+00:00",
+      "started_at": "2026-12-15T20:21:02+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "datasets",
       "status": "success",
-      "started_at": "2026-12-14T15:40:07+00:00",
+      "started_at": "2026-12-15T20:21:03+00:00",
       "return_code": 0,
       "error": null
     }
   ],
   "data": {
     "world_gold": {
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "age_days": 0,
-      "rows": 3005,
+      "rows": 3006,
       "freshness": {
         "status": "current",
         "working_days_old": 0,
@@ -91,9 +91,9 @@
       "source": "futures proxy (GC=F), not spot"
     },
     "usdlkr": {
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "age_days": 0,
-      "rows": 3110,
+      "rows": 3111,
       "freshness": {
         "status": "current",
         "working_days_old": 0,
@@ -104,25 +104,25 @@
     },
     "pettah": {
       "latest_date": "2026-05-06",
-      "age_days": 222,
+      "age_days": 223,
       "rows": 14,
       "freshness": {
         "status": "stale",
-        "working_days_old": 158,
+        "working_days_old": 159,
         "max_working_days": 3
       },
       "source": "Pettah press archive (Ada Derana and The Morning)"
     },
     "dealer_quotes": {
       "latest_date": "2026-12-13",
-      "age_days": 1,
-      "observed_at": "2026-12-14T15:39:28+00:00",
-      "fetched_at": "2026-12-14T15:39:38+00:00",
+      "age_days": 2,
+      "observed_at": "2026-12-15T20:20:29+00:00",
+      "fetched_at": "2026-12-15T20:20:40+00:00",
       "rows": 2,
       "source": "Published Sri Lankan dealer feed",
       "freshness": {
         "status": "current",
-        "working_days_old": 1,
+        "working_days_old": 2,
         "max_working_days": 3
       }
     }
