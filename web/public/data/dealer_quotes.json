@@ -1,7 +1,7 @@
 {
   "status": "available",
   "source": "Published Sri Lankan dealer feed",
-  "last_fetched_at": "2026-12-15T20:20:40+00:00",
+  "last_fetched_at": "2026-12-16T12:23:59+00:00",
   "rows": [
     {
       "institution": "CMB Gold",
@@ -11,10 +11,10 @@
       "side": "buying",
       "unit": "gram",
       "unit_label": "24ct 1 gram",
-      "price_lkr": 42875.0,
+      "price_lkr": 42500.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -25,10 +25,10 @@
       "side": "buying",
       "unit": "pawn_8g",
       "unit_label": "24ct 8g (1 pawn)",
-      "price_lkr": 343000.0,
+      "price_lkr": 340000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -67,10 +67,10 @@
       "side": "selling",
       "unit": "gram",
       "unit_label": "24ct 1 gram",
-      "price_lkr": 43733.0,
+      "price_lkr": 43350.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -81,10 +81,10 @@
       "side": "selling",
       "unit": "pawn_8g",
       "unit_label": "24ct 8g (1 pawn)",
-      "price_lkr": 349864.0,
+      "price_lkr": 346800.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -95,10 +95,10 @@
       "side": "buying",
       "unit": "gram",
       "unit_label": "22ct 1 gram",
-      "price_lkr": 39302.0,
+      "price_lkr": 38958.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -109,10 +109,10 @@
       "side": "buying",
       "unit": "pawn_8g",
       "unit_label": "22ct 8g (1 pawn)",
-      "price_lkr": 314416.0,
+      "price_lkr": 311664.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -151,10 +151,10 @@
       "side": "selling",
       "unit": "gram",
       "unit_label": "22ct 1 gram",
-      "price_lkr": 40088.0,
+      "price_lkr": 39738.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -165,10 +165,10 @@
       "side": "selling",
       "unit": "pawn_8g",
       "unit_label": "22ct 8g (1 pawn)",
-      "price_lkr": 320704.0,
+      "price_lkr": 317904.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -179,10 +179,10 @@
       "side": "buying",
       "unit": "gram",
       "unit_label": "21ct 1 gram",
-      "price_lkr": 37516.0,
+      "price_lkr": 37188.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -193,10 +193,10 @@
       "side": "buying",
       "unit": "pawn_8g",
       "unit_label": "21ct 8g (1 pawn)",
-      "price_lkr": 300128.0,
+      "price_lkr": 297504.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -235,10 +235,10 @@
       "side": "selling",
       "unit": "gram",
       "unit_label": "21ct 1 gram",
-      "price_lkr": 38266.0,
+      "price_lkr": 37931.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -249,10 +249,10 @@
       "side": "selling",
       "unit": "pawn_8g",
       "unit_label": "21ct 8g (1 pawn)",
-      "price_lkr": 306128.0,
+      "price_lkr": 303448.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -263,10 +263,10 @@
       "side": "buying",
       "unit": "gram",
       "unit_label": "18ct 1 gram",
-      "price_lkr": 32156.0,
+      "price_lkr": 31875.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -277,10 +277,10 @@
       "side": "buying",
       "unit": "pawn_8g",
       "unit_label": "18ct 8g (1 pawn)",
-      "price_lkr": 257248.0,
+      "price_lkr": 255000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -319,10 +319,10 @@
       "side": "selling",
       "unit": "gram",
       "unit_label": "18ct 1 gram",
-      "price_lkr": 32799.0,
+      "price_lkr": 32513.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -333,10 +333,10 @@
       "side": "selling",
       "unit": "pawn_8g",
       "unit_label": "18ct 8g (1 pawn)",
-      "price_lkr": 262392.0,
+      "price_lkr": 260104.0,
       "currency": "LKR",
-      "rate_date": "2026-12-12",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-15",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
     },
     {
@@ -347,10 +347,10 @@
       "side": "benchmark",
       "unit": "troy_ounce",
       "unit_label": "24ct troy ounce",
-      "price_lkr": 1226291.5391,
+      "price_lkr": 1224003.0003,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://www.cbsl.gov.lk/cbsl_custom/exrates/exrates_results.php"
     },
     {
@@ -364,7 +364,7 @@
       "price_lkr": 43125.0,
       "currency": "LKR",
       "rate_date": "2026-12-11",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://devijewellers.lk/gold-rate"
     },
     {
@@ -378,7 +378,7 @@
       "price_lkr": 345000.0,
       "currency": "LKR",
       "rate_date": "2026-12-11",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://devijewellers.lk/gold-rate"
     },
     {
@@ -392,7 +392,7 @@
       "price_lkr": 39675.0,
       "currency": "LKR",
       "rate_date": "2026-12-11",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://devijewellers.lk/gold-rate"
     },
     {
@@ -406,7 +406,7 @@
       "price_lkr": 317400.0,
       "currency": "LKR",
       "rate_date": "2026-12-11",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://devijewellers.lk/gold-rate"
     },
     {
@@ -420,7 +420,7 @@
       "price_lkr": 37734.38,
       "currency": "LKR",
       "rate_date": "2026-12-11",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://devijewellers.lk/gold-rate"
     },
     {
@@ -434,7 +434,7 @@
       "price_lkr": 301875.0,
       "currency": "LKR",
       "rate_date": "2026-12-11",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://devijewellers.lk/gold-rate"
     },
     {
@@ -448,7 +448,7 @@
       "price_lkr": 32343.75,
       "currency": "LKR",
       "rate_date": "2026-12-11",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://devijewellers.lk/gold-rate"
     },
     {
@@ -462,7 +462,7 @@
       "price_lkr": 258750.0,
       "currency": "LKR",
       "rate_date": "2026-12-11",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://devijewellers.lk/gold-rate"
     },
     {
@@ -475,8 +475,8 @@
       "unit_label": "22ct 1 gram",
       "price_lkr": 39912.5,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://ravijewellers.lk/"
     },
     {
@@ -489,8 +489,8 @@
       "unit_label": "22ct 8g (1 pawn)",
       "price_lkr": 319300.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://ravijewellers.lk/"
     },
     {
@@ -504,7 +504,7 @@
       "price_lkr": 43500.0,
       "currency": "LKR",
       "rate_date": "2026-12-13",
-      "observed_at": "2026-12-15T20:20:29+00:00",
+      "observed_at": "2026-12-16T12:23:56+00:00",
       "source_url": "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
     },
     {
@@ -518,7 +518,7 @@
       "price_lkr": 39863.0,
       "currency": "LKR",
       "rate_date": "2026-12-13",
-      "observed_at": "2026-12-15T20:20:29+00:00",
+      "observed_at": "2026-12-16T12:23:56+00:00",
       "source_url": "https://www.sujanijewellers.com/daily-gold-rate-sri-lanka/"
     },
     {
@@ -531,8 +531,8 @@
       "unit_label": "24ct 1 gram",
       "price_lkr": 42750.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -545,8 +545,8 @@
       "unit_label": "24ct 8g (1 pawn)",
       "price_lkr": 342000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -559,8 +559,8 @@
       "unit_label": "24ct 1 gram",
       "price_lkr": 43375.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -573,8 +573,8 @@
       "unit_label": "24ct 8g (1 pawn)",
       "price_lkr": 347000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -587,8 +587,8 @@
       "unit_label": "22ct 1 gram",
       "price_lkr": 38875.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -601,8 +601,8 @@
       "unit_label": "22ct 8g (1 pawn)",
       "price_lkr": 311000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -615,8 +615,8 @@
       "unit_label": "22ct 1 gram",
       "price_lkr": 39750.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -629,8 +629,8 @@
       "unit_label": "22ct 8g (1 pawn)",
       "price_lkr": 318000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -643,8 +643,8 @@
       "unit_label": "21ct 1 gram",
       "price_lkr": 37000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -657,8 +657,8 @@
       "unit_label": "21ct 8g (1 pawn)",
       "price_lkr": 296000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -671,8 +671,8 @@
       "unit_label": "21ct 1 gram",
       "price_lkr": 37875.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -685,8 +685,8 @@
       "unit_label": "21ct 8g (1 pawn)",
       "price_lkr": 303000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -699,8 +699,8 @@
       "unit_label": "18ct 1 gram",
       "price_lkr": 31625.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -713,8 +713,8 @@
       "unit_label": "18ct 8g (1 pawn)",
       "price_lkr": 253000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -727,8 +727,8 @@
       "unit_label": "18ct 1 gram",
       "price_lkr": 32500.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -741,8 +741,8 @@
       "unit_label": "18ct 8g (1 pawn)",
       "price_lkr": 260000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T10:51:00+00:00",
+      "rate_date": "2026-12-16",
+      "observed_at": "2026-12-16T10:51:00+00:00",
       "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     },
     {
@@ -756,7 +756,7 @@
       "price_lkr": 319500.0,
       "currency": "LKR",
       "rate_date": "2026-12-15",
-      "observed_at": "2026-12-15T20:20:29+00:00",
+      "observed_at": "2026-12-16T12:23:56+00:00",
       "source_url": "https://www.voguejewellers.com/today-gold-rate/"
     }
   ]

@@ -786,23 +786,44 @@
     },
     {
       "date": "2026-12-15",
-      "dealer_price_lkr_per_8g": 319300.0,
-      "world_equivalent_lkr_per_8g": 293809.6927067397,
-      "dealer_premium": 0.0831988456921291,
-      "gold_usd_per_oz": 3741.39990234375,
-      "usd_lkr": 333.07330322265625,
+      "dealer_price_lkr_per_8g": 318650.0,
+      "world_equivalent_lkr_per_8g": 284589.2930531471,
+      "dealer_premium": 0.11304625784826428,
+      "gold_usd_per_oz": 3738.10009765625,
+      "usd_lkr": 322.905517578125,
       "gold_date": "2026-12-15",
       "fx_date": "2026-12-15",
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
         "Ravi Jewellers",
         "Vilva Gold",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka",
         "https://ravijewellers.lk/",
         "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
         "https://www.voguejewellers.com/today-gold-rate/"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dealer_price_lkr_per_8g": 318650.0,
+      "world_equivalent_lkr_per_8g": 288990.4618500501,
+      "dealer_premium": 0.09769963817158,
+      "gold_usd_per_oz": 3679.699951171875,
+      "usd_lkr": 333.1033020019531,
+      "gold_date": "2026-12-16",
+      "fx_date": "2026-12-16",
+      "source": "Published dealer listings",
+      "institutions": [
+        "Ravi Jewellers",
+        "Vilva Gold"
+      ],
+      "source_urls": [
+        "https://ravijewellers.lk/",
+        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
       ]
     }
   ],
@@ -1652,25 +1673,48 @@
     {
       "date": "2026-12-15",
       "previous_date": "2026-12-14",
-      "dealer_log_return": -0.0028147008418777375,
-      "world_log_return": 0.013941769270560471,
-      "rupee_log_return": 0.029010197952894338,
-      "dealer_premium_log_return": -0.04576666806533255,
-      "dealer_price_lkr_per_8g": 319300.0,
-      "world_equivalent_lkr_per_8g": 293809.6927067397,
+      "dealer_log_return": -0.004852478802311211,
+      "world_log_return": 0.013059409513466855,
+      "rupee_log_return": -0.0019926324065806847,
+      "dealer_premium_log_return": -0.01591925590919738,
+      "dealer_price_lkr_per_8g": 318650.0,
+      "world_equivalent_lkr_per_8g": 284589.2930531471,
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
         "Ravi Jewellers",
         "Vilva Gold",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka",
         "https://ravijewellers.lk/",
         "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
         "https://www.voguejewellers.com/today-gold-rate/"
       ],
       "gold_date": "2026-12-15",
       "fx_date": "2026-12-15"
+    },
+    {
+      "date": "2026-12-16",
+      "previous_date": "2026-12-15",
+      "dealer_log_return": 0.0,
+      "world_log_return": -0.015746273225009523,
+      "rupee_log_return": 0.03109289290169555,
+      "dealer_premium_log_return": -0.015346619676686026,
+      "dealer_price_lkr_per_8g": 318650.0,
+      "world_equivalent_lkr_per_8g": 288990.4618500501,
+      "source": "Published dealer listings",
+      "institutions": [
+        "Ravi Jewellers",
+        "Vilva Gold"
+      ],
+      "source_urls": [
+        "https://ravijewellers.lk/",
+        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+      ],
+      "gold_date": "2026-12-16",
+      "fx_date": "2026-12-16"
     }
   ],
   "suppressed_moves": [],
