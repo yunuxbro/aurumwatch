@@ -809,21 +809,23 @@
     },
     {
       "date": "2026-12-16",
-      "dealer_price_lkr_per_8g": 318650.0,
-      "world_equivalent_lkr_per_8g": 288998.32316164987,
-      "dealer_premium": 0.09767243587352681,
-      "gold_usd_per_oz": 3679.800048828125,
-      "usd_lkr": 333.1033020019531,
+      "dealer_price_lkr_per_8g": 318000.0,
+      "world_equivalent_lkr_per_8g": 276378.5987245883,
+      "dealer_premium": 0.140279722521937,
+      "gold_usd_per_oz": 3638.800048828125,
+      "usd_lkr": 322.14697265625,
       "gold_date": "2026-12-16",
       "fx_date": "2026-12-16",
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
         "Ravi Jewellers",
         "Vilva Gold"
       ],
       "source_urls": [
         "https://ravijewellers.lk/",
-        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
+        "https://www.cmbgold.lk/srilanka-gold-price-today"
       ]
     }
   ],
@@ -1698,20 +1700,22 @@
     {
       "date": "2026-12-16",
       "previous_date": "2026-12-15",
-      "dealer_log_return": 0.0,
-      "world_log_return": -0.015719070926957738,
-      "rupee_log_return": 0.03109289290169555,
-      "dealer_premium_log_return": -0.01537382197473781,
-      "dealer_price_lkr_per_8g": 318650.0,
-      "world_equivalent_lkr_per_8g": 288998.32316164987,
+      "dealer_log_return": -0.0020419389801258347,
+      "world_log_return": -0.026923516689533498,
+      "rupee_log_return": -0.002351886964265194,
+      "dealer_premium_log_return": 0.027233464673672856,
+      "dealer_price_lkr_per_8g": 318000.0,
+      "world_equivalent_lkr_per_8g": 276378.5987245883,
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
         "Ravi Jewellers",
         "Vilva Gold"
       ],
       "source_urls": [
         "https://ravijewellers.lk/",
-        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
+        "https://www.cmbgold.lk/srilanka-gold-price-today"
       ],
       "gold_date": "2026-12-16",
       "fx_date": "2026-12-16"

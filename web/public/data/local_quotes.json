@@ -1474,31 +1474,35 @@
   {
     "date": "2026-12-16",
     "karat": 22,
-    "price_lkr_per_8g": 318650.0,
+    "price_lkr_per_8g": 318000.0,
     "source_type": "dealer",
     "source": "Published dealer listings",
     "contributors": [
+      "CMB Gold",
       "Ravi Jewellers",
       "Vilva Gold"
     ],
     "source_urls": [
       "https://ravijewellers.lk/",
-      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
     ],
-    "quote_count": 2
+    "quote_count": 3
   },
   {
     "date": "2026-12-16",
     "karat": 24,
-    "price_lkr_per_8g": 347000.0,
+    "price_lkr_per_8g": 346900.0,
     "source_type": "dealer",
     "source": "Published dealer listings",
     "contributors": [
+      "CMB Gold",
       "Vilva Gold"
     ],
     "source_urls": [
-      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
+      "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
     ],
-    "quote_count": 1
+    "quote_count": 2
   }
 ]
