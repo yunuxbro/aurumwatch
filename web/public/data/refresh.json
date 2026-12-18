@@ -1,88 +1,88 @@
 {
   "status": "success",
-  "started_at": "2026-12-17T18:26:39+00:00",
-  "finished_at": "2026-12-17T18:28:17+00:00",
-  "duration_seconds": 98.1,
-  "last_success_at": "2026-12-17T18:28:17+00:00",
+  "started_at": "2026-12-18T06:35:21+00:00",
+  "finished_at": "2026-12-18T06:36:49+00:00",
+  "duration_seconds": 88.1,
+  "last_success_at": "2026-12-18T06:36:49+00:00",
   "error": null,
   "warnings": [],
   "steps": [
     {
       "name": "restore_history",
       "status": "success",
-      "started_at": "2026-12-17T18:26:39+00:00",
+      "started_at": "2026-12-18T06:35:21+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-12-17T18:26:39+00:00",
+      "started_at": "2026-12-18T06:35:21+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
       "status": "success",
-      "started_at": "2026-12-17T18:26:39+00:00",
+      "started_at": "2026-12-18T06:35:21+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "usd_lkr",
       "status": "success",
-      "started_at": "2026-12-17T18:27:41+00:00",
+      "started_at": "2026-12-18T06:36:23+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "dealer_prices",
       "status": "success",
-      "started_at": "2026-12-17T18:27:42+00:00",
+      "started_at": "2026-12-18T06:36:23+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "shop_prices",
       "status": "success",
-      "started_at": "2026-12-17T18:27:45+00:00",
+      "started_at": "2026-12-18T06:36:26+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "backtest",
       "status": "success",
-      "started_at": "2026-12-17T18:27:48+00:00",
+      "started_at": "2026-12-18T06:36:28+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "market_model",
       "status": "success",
-      "started_at": "2026-12-17T18:27:49+00:00",
+      "started_at": "2026-12-18T06:36:29+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "export",
       "status": "success",
-      "started_at": "2026-12-17T18:28:16+00:00",
+      "started_at": "2026-12-18T06:36:48+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "datasets",
       "status": "success",
-      "started_at": "2026-12-17T18:28:17+00:00",
+      "started_at": "2026-12-18T06:36:49+00:00",
       "return_code": 0,
       "error": null
     }
   ],
   "data": {
     "world_gold": {
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "age_days": 0,
-      "rows": 3008,
+      "rows": 3009,
       "freshness": {
         "status": "current",
         "working_days_old": 0,
@@ -91,9 +91,9 @@
       "source": "futures proxy (GC=F), not spot"
     },
     "usdlkr": {
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "age_days": 0,
-      "rows": 3113,
+      "rows": 3114,
       "freshness": {
         "status": "current",
         "working_days_old": 0,
@@ -104,25 +104,25 @@
     },
     "pettah": {
       "latest_date": "2026-05-06",
-      "age_days": 225,
+      "age_days": 226,
       "rows": 14,
       "freshness": {
         "status": "stale",
-        "working_days_old": 161,
+        "working_days_old": 162,
         "max_working_days": 3
       },
       "source": "Pettah press archive (Ada Derana and The Morning)"
     },
     "dealer_quotes": {
       "latest_date": "2026-12-13",
-      "age_days": 4,
-      "observed_at": "2026-12-17T18:27:45+00:00",
-      "fetched_at": "2026-12-17T18:27:48+00:00",
+      "age_days": 5,
+      "observed_at": "2026-12-18T06:36:26+00:00",
+      "fetched_at": "2026-12-18T06:36:28+00:00",
       "rows": 2,
       "source": "Published Sri Lankan dealer feed",
       "freshness": {
         "status": "stale",
-        "working_days_old": 4,
+        "working_days_old": 5,
         "max_working_days": 3
       }
     }
