@@ -106,17 +106,17 @@
         168.05508792827501,
         214.12791870685402,
         194.04850111765452,
-        322.32750807223454,
+        322.3275080722346,
         205.14194109939024
       ],
       "holdout": {
         "mae_bps": 328.4720352299632,
         "rmse_bps": 433.79098631042183,
         "directional_accuracy": 0.5462962962962963,
-        "price_mape_percent": 3.2656284492076275
+        "price_mape_percent": 3.265628449207627
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009020832355571618,
+      "forecast_log_return": 0.009020832355571617,
       "forecast_change_percent": 0.906164268584364,
       "forecast_lkr_per_8g": 282756.77329001663
     },
@@ -145,7 +145,7 @@
         "price_mape_percent": 3.235830953718282
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009314896614277151,
+      "forecast_log_return": 0.009314896614277144,
       "forecast_change_percent": 0.9358415282756383,
       "forecast_lkr_per_8g": 282839.9341776712
     },
@@ -158,21 +158,21 @@
       "walk_forward_mae_bps": 241.66558756276117,
       "walk_forward_fold_mae_bps": [
         161.246926367715,
-        252.88964361473077,
+        252.8896436147308,
         196.3572670929196,
         392.90754676342766,
-        204.92655397501284
+        204.92655397501287
       ],
       "holdout": {
-        "mae_bps": 326.3997278784011,
-        "rmse_bps": 428.80721403213875,
+        "mae_bps": 326.39972787840117,
+        "rmse_bps": 428.807214032139,
         "directional_accuracy": 0.5347222222222222,
-        "price_mape_percent": 3.248925921725184
+        "price_mape_percent": 3.248925921725185
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009291854447047266,
-      "forecast_change_percent": 0.9335157745309797,
-      "forecast_lkr_per_8g": 282833.4170076938
+      "forecast_log_return": 0.009291854447047245,
+      "forecast_change_percent": 0.9335157745309575,
+      "forecast_lkr_per_8g": 282833.41700769373
     }
   ],
   "test_metrics": {
@@ -214,51 +214,51 @@
   "feature_importance": [
     {
       "feature": "benchmark_return_volatility_20",
-      "importance": 0.19952567708194888
+      "importance": 0.19952567708194882
     },
     {
       "feature": "gold_fx_correlation_60",
-      "importance": 0.17241668897450582
+      "importance": 0.17241668897450585
     },
     {
       "feature": "benchmark_return_volatility_60",
-      "importance": 0.07537046663495006
+      "importance": 0.07537046663495012
     },
     {
       "feature": "fx_return_mean_60",
-      "importance": 0.049460324941824105
+      "importance": 0.04946032494182409
     },
     {
       "feature": "gold_return_volatility_20",
-      "importance": 0.049292733943000135
+      "importance": 0.04929273394300011
     },
     {
       "feature": "benchmark_return_volatility_5",
-      "importance": 0.04765817423172256
+      "importance": 0.047658174231722576
     },
     {
       "feature": "benchmark_trend_60",
-      "importance": 0.047201168877129926
+      "importance": 0.047201168877129905
     },
     {
       "feature": "fx_return_mean_20",
-      "importance": 0.04318214550809145
+      "importance": 0.04318214550809146
     },
     {
       "feature": "gold_return_volatility_60",
-      "importance": 0.04082306402539752
+      "importance": 0.04082306402539759
     },
     {
       "feature": "gold_return_volatility_5",
-      "importance": 0.038333014660507446
+      "importance": 0.038333014660507383
     },
     {
       "feature": "fx_return_volatility_20",
-      "importance": 0.035797211659506147
+      "importance": 0.03579721165950613
     },
     {
       "feature": "fx_return_volatility_5",
-      "importance": 0.03527094720988186
+      "importance": 0.03527094720988193
     }
   ],
   "assumptions": [
