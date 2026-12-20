@@ -106,17 +106,17 @@
         168.05508792827501,
         214.12791870685402,
         194.04850111765452,
-        322.3275080722346,
+        322.32750807223454,
         205.14194109939024
       ],
       "holdout": {
         "mae_bps": 328.4720352299632,
         "rmse_bps": 433.79098631042183,
         "directional_accuracy": 0.5462962962962963,
-        "price_mape_percent": 3.265628449207627
+        "price_mape_percent": 3.2656284492076275
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009020832355571617,
+      "forecast_log_return": 0.009020832355571618,
       "forecast_change_percent": 0.906164268584364,
       "forecast_lkr_per_8g": 282756.77329001663
     },
@@ -135,7 +135,7 @@
         160.91913959899364,
         221.79182352425494,
         192.84563297574934,
-        332.0991747138874,
+        332.0991747138873,
         203.36253943591106
       ],
       "holdout": {
@@ -145,7 +145,7 @@
         "price_mape_percent": 3.235830953718282
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009314896614277141,
+      "forecast_log_return": 0.009314896614277151,
       "forecast_change_percent": 0.9358415282756383,
       "forecast_lkr_per_8g": 282839.9341776712
     },
@@ -158,21 +158,21 @@
       "walk_forward_mae_bps": 241.66558756276117,
       "walk_forward_fold_mae_bps": [
         161.246926367715,
-        252.8896436147308,
+        252.88964361473077,
         196.3572670929196,
-        392.9075467634277,
-        204.92655397501287
+        392.90754676342766,
+        204.92655397501284
       ],
       "holdout": {
-        "mae_bps": 326.39972787840117,
-        "rmse_bps": 428.8072140321389,
+        "mae_bps": 326.3997278784011,
+        "rmse_bps": 428.80721403213875,
         "directional_accuracy": 0.5347222222222222,
-        "price_mape_percent": 3.248925921725185
+        "price_mape_percent": 3.248925921725184
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009291854447047235,
-      "forecast_change_percent": 0.9335157745309575,
-      "forecast_lkr_per_8g": 282833.41700769373
+      "forecast_log_return": 0.009291854447047266,
+      "forecast_change_percent": 0.9335157745309797,
+      "forecast_lkr_per_8g": 282833.4170076938
     }
   ],
   "test_metrics": {
@@ -214,51 +214,51 @@
   "feature_importance": [
     {
       "feature": "benchmark_return_volatility_20",
-      "importance": 0.19952567708194882
+      "importance": 0.19952567708194888
     },
     {
       "feature": "gold_fx_correlation_60",
-      "importance": 0.17241668897450585
+      "importance": 0.17241668897450582
     },
     {
       "feature": "benchmark_return_volatility_60",
-      "importance": 0.07537046663495012
+      "importance": 0.07537046663495006
     },
     {
       "feature": "fx_return_mean_60",
-      "importance": 0.04946032494182409
+      "importance": 0.049460324941824105
     },
     {
       "feature": "gold_return_volatility_20",
-      "importance": 0.04929273394300011
+      "importance": 0.049292733943000135
     },
     {
       "feature": "benchmark_return_volatility_5",
-      "importance": 0.047658174231722576
+      "importance": 0.04765817423172256
     },
     {
       "feature": "benchmark_trend_60",
-      "importance": 0.047201168877129905
+      "importance": 0.047201168877129926
     },
     {
       "feature": "fx_return_mean_20",
-      "importance": 0.04318214550809146
+      "importance": 0.04318214550809145
     },
     {
       "feature": "gold_return_volatility_60",
-      "importance": 0.04082306402539759
+      "importance": 0.04082306402539752
     },
     {
       "feature": "gold_return_volatility_5",
-      "importance": 0.038333014660507383
+      "importance": 0.038333014660507446
     },
     {
       "feature": "fx_return_volatility_20",
-      "importance": 0.03579721165950613
+      "importance": 0.035797211659506147
     },
     {
       "feature": "fx_return_volatility_5",
-      "importance": 0.03527094720988193
+      "importance": 0.03527094720988186
     }
   ],
   "assumptions": [

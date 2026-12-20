@@ -872,12 +872,12 @@
     {
       "date": "2026-12-19",
       "dealer_price_lkr_per_8g": 318300.0,
-      "world_equivalent_lkr_per_8g": 288828.87458441925,
-      "dealer_premium": 0.09715995101917763,
+      "world_equivalent_lkr_per_8g": 280217.5420496574,
+      "dealer_premium": 0.12742809688561785,
       "gold_usd_per_oz": 3677.89990234375,
-      "usd_lkr": 333.0799865722656,
+      "usd_lkr": 323.1493225097656,
       "gold_date": "2026-12-18",
-      "fx_date": "2026-12-19",
+      "fx_date": "2026-12-18",
       "source": "Published dealer listings",
       "institutions": [
         "CMB Gold",
@@ -1836,10 +1836,10 @@
       "previous_date": "2026-12-18",
       "dealer_log_return": -0.003136765432689259,
       "world_log_return": 0.0,
-      "rupee_log_return": 0.030268145866439194,
-      "dealer_premium_log_return": -0.033404911299128454,
+      "rupee_log_return": 0.0,
+      "dealer_premium_log_return": -0.003136765432689259,
       "dealer_price_lkr_per_8g": 318300.0,
-      "world_equivalent_lkr_per_8g": 288828.87458441925,
+      "world_equivalent_lkr_per_8g": 280217.5420496574,
       "source": "Published dealer listings",
       "institutions": [
         "CMB Gold",
@@ -1856,7 +1856,7 @@
         "https://www.voguejewellers.com/today-gold-rate/"
       ],
       "gold_date": "2026-12-18",
-      "fx_date": "2026-12-19"
+      "fx_date": "2026-12-18"
     }
   ],
   "suppressed_moves": [],
