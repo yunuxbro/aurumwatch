@@ -3,22 +3,22 @@
   "model": "Historical drift baseline",
   "champion": "historical_drift",
   "champion_is_baseline": true,
-  "best_learned_model": "gradient_boosting",
+  "best_learned_model": "random_forest",
   "selection_method": "lowest mean MAE across 5 expanding-window walk-forward folds (gap = 7 observations) on the development period",
   "target": "forward 7-market-observation log return of the synthetic 22K LKR/8g gold-and-FX benchmark",
   "horizon_market_observations": 7,
-  "market_as_of_date": "2026-12-18",
-  "latest_benchmark_lkr_per_8g": 280217.54204965726,
-  "forecast_log_return": 0.005001942786257241,
-  "forecast_change_percent": 0.5014473385811513,
-  "forecast_lkr_per_8g": 281622.6854565028,
+  "market_as_of_date": "2026-12-21",
+  "latest_benchmark_lkr_per_8g": 288135.5373222351,
+  "forecast_log_return": 0.005003730744147587,
+  "forecast_change_percent": 0.5016270310975735,
+  "forecast_lkr_per_8g": 289580.9030636417,
   "prediction_interval": {
     "nominal_coverage": 0.8,
-    "holdout_coverage": 0.7638888888888888,
-    "lower_lkr_per_8g": 263400.5548841261,
-    "upper_lkr_per_8g": 302306.43086484977,
-    "lower_change_percent": -6.00140413855712,
-    "upper_change_percent": 7.882764459934544,
+    "holdout_coverage": 0.7662037037037037,
+    "lower_lkr_per_8g": 272616.73650548747,
+    "upper_lkr_per_8g": 308660.4442110749,
+    "lower_change_percent": -5.385937798915885,
+    "upper_change_percent": 7.123351419816659,
     "method": "10th-90th percentile of walk-forward out-of-fold residuals, scaled by current 20-observation volatility"
   },
   "models": [
@@ -26,73 +26,47 @@
       "model": "historical_drift",
       "label": "Historical drift baseline",
       "params": {},
-      "walk_forward_mae_bps": 216.97575816493872,
+      "walk_forward_mae_bps": 216.9778389302141,
       "walk_forward_fold_mae_bps": [
-        162.7450752695784,
-        207.28798585186257,
-        196.10365722171457,
-        314.64032399010966,
-        204.10174849142837
+        162.99099394000064,
+        207.8492143559278,
+        195.3044206009566,
+        314.9813747677899,
+        203.7631909863956
       ],
       "holdout": {
-        "mae_bps": 315.0705935217723,
-        "rmse_bps": 414.42693217027835,
+        "mae_bps": 314.13271774466335,
+        "rmse_bps": 413.85244792738615,
         "directional_accuracy": 0.5601851851851852,
-        "price_mape_percent": 3.1444224870489554
+        "price_mape_percent": 3.1347980392726265
       },
       "beats_no_change_holdout": true,
-      "forecast_log_return": 0.005001942786257241,
-      "forecast_change_percent": 0.5014473385811513,
-      "forecast_lkr_per_8g": 281622.6854565028
-    },
-    {
-      "model": "gradient_boosting",
-      "label": "Gradient boosting",
-      "params": {
-        "learning_rate": 0.02,
-        "max_depth": 2
-      },
-      "walk_forward_mae_bps": 220.15820053412736,
-      "walk_forward_fold_mae_bps": [
-        164.93032533037697,
-        222.22123498839068,
-        192.84662187092655,
-        317.071404778543,
-        203.72141570239953
-      ],
-      "holdout": {
-        "mae_bps": 322.6984852837787,
-        "rmse_bps": 422.58997694220375,
-        "directional_accuracy": 0.5069444444444444,
-        "price_mape_percent": 3.219574673713653
-      },
-      "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009632003040212571,
-      "forecast_change_percent": 0.9678540076446751,
-      "forecast_lkr_per_8g": 282929.6387605083
+      "forecast_log_return": 0.005003730744147587,
+      "forecast_change_percent": 0.5016270310975735,
+      "forecast_lkr_per_8g": 289580.9030636417
     },
     {
       "model": "no_change",
       "label": "No-change baseline",
       "params": {},
-      "walk_forward_mae_bps": 220.2311025612039,
+      "walk_forward_mae_bps": 220.24993864392096,
       "walk_forward_fold_mae_bps": [
-        163.17698989881154,
-        211.95681645201452,
-        199.13908471951552,
-        316.89383163801324,
-        209.98879009766475
+        163.4060414470306,
+        212.55978721602173,
+        198.3437537834367,
+        317.0563391969152,
+        209.88377157620062
       ],
       "holdout": {
-        "mae_bps": 318.0960565745287,
-        "rmse_bps": 417.0481011869006,
+        "mae_bps": 317.1582993473674,
+        "rmse_bps": 416.3638246102684,
         "directional_accuracy": null,
-        "price_mape_percent": 3.1905854247270153
+        "price_mape_percent": 3.1809176698564277
       },
       "beats_no_change_holdout": false,
       "forecast_log_return": 0.0,
       "forecast_change_percent": 0.0,
-      "forecast_lkr_per_8g": 280217.54204965726
+      "forecast_lkr_per_8g": 288135.5373222351
     },
     {
       "model": "random_forest",
@@ -101,24 +75,50 @@
         "max_depth": 4,
         "min_samples_leaf": 75
       },
-      "walk_forward_mae_bps": 220.74019138488165,
+      "walk_forward_mae_bps": 220.72784980277484,
       "walk_forward_fold_mae_bps": [
-        168.05508792827501,
-        214.12791870685402,
-        194.04850111765452,
-        322.3275080722346,
-        205.14194109939024
+        168.53038777030028,
+        214.59479169302395,
+        193.31719047727944,
+        322.55163573515523,
+        204.6452433381153
       ],
       "holdout": {
-        "mae_bps": 328.4720352299632,
-        "rmse_bps": 433.79098631042183,
-        "directional_accuracy": 0.5462962962962963,
-        "price_mape_percent": 3.265628449207627
+        "mae_bps": 327.29055266361064,
+        "rmse_bps": 433.00619004519507,
+        "directional_accuracy": 0.5532407407407407,
+        "price_mape_percent": 3.253462062041274
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009020832355571617,
-      "forecast_change_percent": 0.906164268584364,
-      "forecast_lkr_per_8g": 282756.77329001663
+      "forecast_log_return": -0.003704259635122264,
+      "forecast_change_percent": -0.3697407328918323,
+      "forecast_lkr_per_8g": 287070.18287481804
+    },
+    {
+      "model": "gradient_boosting",
+      "label": "Gradient boosting",
+      "params": {
+        "learning_rate": 0.02,
+        "max_depth": 2
+      },
+      "walk_forward_mae_bps": 220.85596636076033,
+      "walk_forward_fold_mae_bps": [
+        168.6065051688489,
+        221.81043893740892,
+        192.9332476689867,
+        317.6318210530747,
+        203.29781897548241
+      ],
+      "holdout": {
+        "mae_bps": 321.5973237192276,
+        "rmse_bps": 421.84720463145504,
+        "directional_accuracy": 0.5208333333333334,
+        "price_mape_percent": 3.2070604125368294
+      },
+      "beats_no_change_holdout": false,
+      "forecast_log_return": 0.002800865444017901,
+      "forecast_change_percent": 0.28047915322615413,
+      "forecast_lkr_per_8g": 288943.6974374601
     },
     {
       "model": "ensemble",
@@ -130,24 +130,24 @@
           "gradient_boosting"
         ]
       },
-      "walk_forward_mae_bps": 222.20366204975926,
+      "walk_forward_mae_bps": 222.34023851284755,
       "walk_forward_fold_mae_bps": [
-        160.91913959899364,
-        221.79182352425494,
-        192.84563297574934,
-        332.0991747138873,
-        203.36253943591106
+        162.71224625366457,
+        221.35907830675262,
+        192.1746229046437,
+        332.51369152188056,
+        202.94155357729636
       ],
       "holdout": {
-        "mae_bps": 324.9522754463958,
-        "rmse_bps": 427.0600035944992,
-        "directional_accuracy": 0.5231481481481481,
-        "price_mape_percent": 3.235830953718282
+        "mae_bps": 323.84733732251846,
+        "rmse_bps": 426.3453286933791,
+        "directional_accuracy": 0.5300925925925926,
+        "price_mape_percent": 3.224045173769311
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009314896614277144,
-      "forecast_change_percent": 0.9358415282756383,
-      "forecast_lkr_per_8g": 282839.9341776712
+      "forecast_log_return": 0.0008266562139365472,
+      "forecast_change_percent": 0.08269979883548384,
+      "forecast_lkr_per_8g": 288373.82483197417
     },
     {
       "model": "ridge",
@@ -155,57 +155,57 @@
       "params": {
         "alpha": 100.0
       },
-      "walk_forward_mae_bps": 241.66558756276117,
+      "walk_forward_mae_bps": 241.43942762927918,
       "walk_forward_fold_mae_bps": [
-        161.246926367715,
-        252.8896436147308,
-        196.3572670929196,
-        392.90754676342766,
-        204.92655397501287
+        161.81494332608955,
+        251.87822476966213,
+        195.4321671101619,
+        393.5749683806854,
+        204.4968345597968
       ],
       "holdout": {
-        "mae_bps": 326.39972787840117,
-        "rmse_bps": 428.807214032139,
-        "directional_accuracy": 0.5347222222222222,
-        "price_mape_percent": 3.248925921725185
+        "mae_bps": 325.2556276403272,
+        "rmse_bps": 428.0211226545912,
+        "directional_accuracy": 0.5393518518518519,
+        "price_mape_percent": 3.237128481389262
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.009291854447047245,
-      "forecast_change_percent": 0.9335157745309575,
-      "forecast_lkr_per_8g": 282833.41700769373
+      "forecast_log_return": 0.003383362832914005,
+      "forecast_change_percent": 0.3389092865380805,
+      "forecast_lkr_per_8g": 289112.0554160366
     }
   ],
   "test_metrics": {
     "champion": {
-      "mae_bps": 315.0705935217723,
-      "rmse_bps": 414.42693217027835,
+      "mae_bps": 314.13271774466335,
+      "rmse_bps": 413.85244792738615,
       "directional_accuracy": 0.5601851851851852,
-      "price_mape_percent": 3.1444224870489554
+      "price_mape_percent": 3.1347980392726265
     },
     "no_change_baseline": {
-      "mae_bps": 318.0960565745287,
-      "rmse_bps": 417.0481011869006,
+      "mae_bps": 317.1582993473674,
+      "rmse_bps": 416.3638246102684,
       "directional_accuracy": null,
-      "price_mape_percent": 3.1905854247270153
+      "price_mape_percent": 3.1809176698564277
     },
-    "mae_difference_champion_minus_baseline_bps": -3.025463052756379,
+    "mae_difference_champion_minus_baseline_bps": -3.025581602704051,
     "paired_block_bootstrap_95ci_mae_difference_bps": [
-      -11.974586770184755,
-      5.610906296609621
+      -12.00239888645288,
+      6.171776440215207
     ],
     "champion_beats_baseline_mae": true
   },
   "evaluation": {
-    "source_rows": 3005,
+    "source_rows": 3006,
     "excluded_invalid_or_duplicate_rows": 0,
-    "labeled_samples": 2879,
-    "development_samples": 2440,
+    "labeled_samples": 2880,
+    "development_samples": 2441,
     "test_samples": 432,
     "walk_forward_folds": 5,
     "development_start_date": "2015-06-24",
-    "development_end_date": "2025-03-12",
-    "test_start_date": "2025-03-24",
-    "test_end_date": "2026-12-09",
+    "development_end_date": "2025-03-13",
+    "test_start_date": "2025-03-25",
+    "test_end_date": "2026-12-10",
     "target_embargo_market_observations": 7
   },
   "feature_count": 37,
@@ -214,51 +214,51 @@
   "feature_importance": [
     {
       "feature": "benchmark_return_volatility_20",
-      "importance": 0.19952567708194882
+      "importance": 0.19805215754783545
     },
     {
       "feature": "gold_fx_correlation_60",
-      "importance": 0.17241668897450585
+      "importance": 0.1727629244639901
     },
     {
       "feature": "benchmark_return_volatility_60",
-      "importance": 0.07537046663495012
+      "importance": 0.0754282850510704
     },
     {
       "feature": "fx_return_mean_60",
-      "importance": 0.04946032494182409
+      "importance": 0.049952820030624304
     },
     {
       "feature": "gold_return_volatility_20",
-      "importance": 0.04929273394300011
+      "importance": 0.04884190470931078
     },
     {
       "feature": "benchmark_return_volatility_5",
-      "importance": 0.047658174231722576
+      "importance": 0.04883321425110065
     },
     {
       "feature": "benchmark_trend_60",
-      "importance": 0.047201168877129905
+      "importance": 0.04692788091593399
     },
     {
       "feature": "fx_return_mean_20",
-      "importance": 0.04318214550809146
+      "importance": 0.0428360156627042
     },
     {
       "feature": "gold_return_volatility_60",
-      "importance": 0.04082306402539759
+      "importance": 0.0405420334159745
     },
     {
       "feature": "gold_return_volatility_5",
-      "importance": 0.038333014660507383
+      "importance": 0.03849669488985932
     },
     {
       "feature": "fx_return_volatility_20",
-      "importance": 0.03579721165950613
+      "importance": 0.03651913165274534
     },
     {
       "feature": "fx_return_volatility_5",
-      "importance": 0.03527094720988193
+      "importance": 0.03461761251092283
     }
   ],
   "assumptions": [

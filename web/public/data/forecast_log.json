@@ -1,15 +1,15 @@
 {
   "summary": {
-    "scored_forecasts": 7,
+    "scored_forecasts": 8,
     "pending_forecasts": 8,
-    "interval_hit_rate": 0.8571428571428571,
+    "interval_hit_rate": 0.875,
     "live_mae_bps": {
-      "historical_drift": 377.98785995933,
-      "gradient_boosting": 365.2259433311597,
-      "no_change": 327.92836566853646,
-      "random_forest": 366.79509571449904,
-      "ensemble": 349.39384383147535,
-      "ridge": 316.16049244876916
+      "historical_drift": 355.88672793127404,
+      "gradient_boosting": 325.8750042439004,
+      "no_change": 318.38735596880105,
+      "random_forest": 346.32460646133023,
+      "ensemble": 322.09798170316077,
+      "ridge": 294.0943344042534
     }
   },
   "entries": [
@@ -187,7 +187,9 @@
         264562.7150184893,
         302454.66300895077
       ],
-      "horizon": 7
+      "horizon": 7,
+      "actual_date": "2026-12-21",
+      "actual_lkr_per_8g": 288135.53732223477
     },
     {
       "made_on": "2026-12-11",
@@ -294,6 +296,24 @@
       "interval_lkr_per_8g": [
         263400.5548841261,
         302306.43086484977
+      ],
+      "horizon": 7
+    },
+    {
+      "made_on": "2026-12-21",
+      "base_lkr_per_8g": 288135.5373222351,
+      "champion": "historical_drift",
+      "forecasts_lkr_per_8g": {
+        "historical_drift": 289580.9030636417,
+        "no_change": 288135.5373222351,
+        "random_forest": 287070.18287481804,
+        "gradient_boosting": 288943.6974374601,
+        "ensemble": 288373.82483197417,
+        "ridge": 289112.0554160366
+      },
+      "interval_lkr_per_8g": [
+        272616.73650548747,
+        308660.4442110749
       ],
       "horizon": 7
     }
