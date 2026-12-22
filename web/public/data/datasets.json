@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:34:10+00:00",
+  "generated_at": "2026-12-22T19:55:33+00:00",
   "license": "CC BY 4.0 for AurumWatch-derived data; source terms apply to the underlying observations.",
   "datasets": [
     {
@@ -27,7 +27,7 @@
       "title": "Sri Lankan dealer gold rates",
       "description": "Published buying, selling and listed rates by shop, karat and unit, each with its own rate date and source link.",
       "source": "Published dealer websites and the CBSL indicative rate",
-      "rows": 1025,
+      "rows": 1061,
       "columns": [
         "date",
         "institution",
@@ -41,8 +41,8 @@
         "fetched_at"
       ],
       "first_date": "2026-10-12",
-      "last_date": "2026-12-21",
-      "size_kb": 159.8
+      "last_date": "2026-12-22",
+      "size_kb": 165.5
     },
     {
       "file": "/data/downloads/pettah_quotes.csv",
