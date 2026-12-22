@@ -1,90 +1,88 @@
 {
   "status": "success",
-  "started_at": "2026-12-21T21:40:30+00:00",
-  "finished_at": "2026-12-21T21:41:23+00:00",
-  "duration_seconds": 53.6,
-  "last_success_at": "2026-12-21T21:41:23+00:00",
+  "started_at": "2026-12-22T07:33:27+00:00",
+  "finished_at": "2026-12-22T07:34:10+00:00",
+  "duration_seconds": 42.9,
+  "last_success_at": "2026-12-22T07:34:10+00:00",
   "error": null,
-  "warnings": [
-    "dealer_prices: requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='lankabizz.net', port=443): Read timed out. (read timeout=30)"
-  ],
+  "warnings": [],
   "steps": [
     {
       "name": "restore_history",
       "status": "success",
-      "started_at": "2026-12-21T21:40:30+00:00",
+      "started_at": "2026-12-22T07:33:27+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-12-21T21:40:30+00:00",
+      "started_at": "2026-12-22T07:33:27+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
       "status": "success",
-      "started_at": "2026-12-21T21:40:30+00:00",
+      "started_at": "2026-12-22T07:33:27+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "usd_lkr",
       "status": "success",
-      "started_at": "2026-12-21T21:40:31+00:00",
+      "started_at": "2026-12-22T07:33:29+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "dealer_prices",
-      "status": "failed",
-      "started_at": "2026-12-21T21:40:32+00:00",
-      "return_code": 1,
-      "error": "requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='lankabizz.net', port=443): Read timed out. (read timeout=30)"
+      "status": "success",
+      "started_at": "2026-12-22T07:33:30+00:00",
+      "return_code": 0,
+      "error": null
     },
     {
       "name": "shop_prices",
       "status": "success",
-      "started_at": "2026-12-21T21:41:03+00:00",
+      "started_at": "2026-12-22T07:33:45+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "backtest",
       "status": "success",
-      "started_at": "2026-12-21T21:41:05+00:00",
+      "started_at": "2026-12-22T07:33:47+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "market_model",
       "status": "success",
-      "started_at": "2026-12-21T21:41:06+00:00",
+      "started_at": "2026-12-22T07:33:48+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "export",
       "status": "success",
-      "started_at": "2026-12-21T21:41:22+00:00",
+      "started_at": "2026-12-22T07:34:09+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "datasets",
       "status": "success",
-      "started_at": "2026-12-21T21:41:23+00:00",
+      "started_at": "2026-12-22T07:34:10+00:00",
       "return_code": 0,
       "error": null
     }
   ],
   "data": {
     "world_gold": {
-      "latest_date": "2026-12-21",
+      "latest_date": "2026-12-22",
       "age_days": 0,
-      "rows": 3010,
+      "rows": 3011,
       "freshness": {
         "status": "current",
         "working_days_old": 0,
@@ -93,9 +91,9 @@
       "source": "futures proxy (GC=F), not spot"
     },
     "usdlkr": {
-      "latest_date": "2026-12-21",
+      "latest_date": "2026-12-22",
       "age_days": 0,
-      "rows": 3115,
+      "rows": 3116,
       "freshness": {
         "status": "current",
         "working_days_old": 0,
@@ -106,25 +104,25 @@
     },
     "pettah": {
       "latest_date": "2026-05-06",
-      "age_days": 229,
+      "age_days": 230,
       "rows": 14,
       "freshness": {
         "status": "stale",
-        "working_days_old": 163,
+        "working_days_old": 164,
         "max_working_days": 3
       },
       "source": "Pettah press archive (Ada Derana and The Morning)"
     },
     "dealer_quotes": {
       "latest_date": "2026-12-19",
-      "age_days": 2,
-      "observed_at": "2026-12-21T21:41:03+00:00",
-      "fetched_at": "2026-12-21T21:41:05+00:00",
-      "rows": 2,
+      "age_days": 3,
+      "observed_at": "2026-12-22T07:33:45+00:00",
+      "fetched_at": "2026-12-22T07:33:46+00:00",
+      "rows": 3,
       "source": "Published Sri Lankan dealer feed",
       "freshness": {
         "status": "current",
-        "working_days_old": 1,
+        "working_days_old": 2,
         "max_working_days": 3
       }
     }
