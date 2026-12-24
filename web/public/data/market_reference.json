@@ -1,48 +1,48 @@
 {
   "status": "current",
-  "gold_usd_per_oz": 3666.60009765625,
+  "gold_usd_per_oz": 3646.699951171875,
   "gold_date": "2026-12-24",
   "gold_age_days": 0,
   "gold_age_working_days": 0,
   "gold_source": "futures proxy (GC=F), not spot",
-  "usd_lkr": 333.2200012207031,
+  "usd_lkr": 333.32000732421875,
   "fx_date": "2026-12-24",
   "fx_age_days": 0,
   "fx_age_working_days": 0,
   "fx_source": "Yahoo Finance LKR=X",
-  "lkr_per_gram_24k": 39281.28346786125,
-  "lkr_per_gram_22k": 36007.84317887281,
-  "lkr_per_gram_18k": 29460.962600895935,
-  "lkr_per_8g_24k": 314250.26774289,
-  "lkr_per_8g_22k": 288062.7454309825,
-  "lkr_per_8g_18k": 235687.70080716748,
+  "lkr_per_gram_24k": 39079.812917694064,
+  "lkr_per_gram_22k": 35823.16184121956,
+  "lkr_per_gram_18k": 29309.859688270546,
+  "lkr_per_8g_24k": 312638.5033415525,
+  "lkr_per_8g_22k": 286585.2947297565,
+  "lkr_per_8g_18k": 234478.87750616437,
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
-    "rate_date": "2026-12-22",
-    "age_days": 2,
-    "working_days_old": 2,
-    "price_lkr_per_8g": 315798.0,
+    "rate_date": "2026-12-24",
+    "age_days": 0,
+    "working_days_old": 0,
+    "price_lkr_per_8g": 316716.0,
     "quote_count": 4,
     "institutions": [
       {
         "name": "CMB Gold",
-        "price_lkr_per_8g": 315096.0,
+        "price_lkr_per_8g": 316032.0,
         "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
       },
       {
         "name": "Ravi Jewellers",
-        "price_lkr_per_8g": 316500.0,
+        "price_lkr_per_8g": 317400.0,
         "source_url": "https://ravijewellers.lk/"
       },
       {
         "name": "Vilva Gold",
-        "price_lkr_per_8g": 315000.0,
+        "price_lkr_per_8g": 316000.0,
         "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
       },
       {
         "name": "Vogue Jewellers",
-        "price_lkr_per_8g": 316500.0,
+        "price_lkr_per_8g": 317500.0,
         "source_url": "https://www.voguejewellers.com/today-gold-rate/"
       }
     ]
