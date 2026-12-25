@@ -977,6 +977,23 @@
         "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
         "https://www.voguejewellers.com/today-gold-rate/"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "dealer_price_lkr_per_8g": 316968.0,
+      "world_equivalent_lkr_per_8g": 286610.8736056324,
+      "dealer_premium": 0.10067536772954888,
+      "gold_usd_per_oz": 3646.699951171875,
+      "usd_lkr": 333.3500061035156,
+      "gold_date": "2026-12-24",
+      "fx_date": "2026-12-25",
+      "source": "Published dealer listings",
+      "institutions": [
+        "CMB Gold"
+      ],
+      "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka"
+      ]
     }
   ],
   "moves": [
@@ -2033,6 +2050,25 @@
       ],
       "gold_date": "2026-12-24",
       "fx_date": "2026-12-24"
+    },
+    {
+      "date": "2026-12-25",
+      "previous_date": "2026-12-24",
+      "dealer_log_return": 0.0007953491433720927,
+      "world_log_return": 0.0,
+      "rupee_log_return": 0.030739706010168972,
+      "dealer_premium_log_return": -0.02994435686679688,
+      "dealer_price_lkr_per_8g": 316968.0,
+      "world_equivalent_lkr_per_8g": 286610.8736056324,
+      "source": "Published dealer listings",
+      "institutions": [
+        "CMB Gold"
+      ],
+      "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka"
+      ],
+      "gold_date": "2026-12-24",
+      "fx_date": "2026-12-25"
     }
   ],
   "suppressed_moves": [],

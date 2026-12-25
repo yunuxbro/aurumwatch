@@ -1,79 +1,79 @@
 {
   "status": "success",
-  "started_at": "2026-12-25T07:40:13+00:00",
-  "finished_at": "2026-12-25T07:40:50+00:00",
-  "duration_seconds": 37.2,
-  "last_success_at": "2026-12-25T07:40:50+00:00",
+  "started_at": "2026-12-25T19:19:35+00:00",
+  "finished_at": "2026-12-25T19:20:09+00:00",
+  "duration_seconds": 34.1,
+  "last_success_at": "2026-12-25T19:20:09+00:00",
   "error": null,
   "warnings": [],
   "steps": [
     {
       "name": "restore_history",
       "status": "success",
-      "started_at": "2026-12-25T07:40:13+00:00",
+      "started_at": "2026-12-25T19:19:35+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "load_pettah",
       "status": "success",
-      "started_at": "2026-12-25T07:40:13+00:00",
+      "started_at": "2026-12-25T19:19:35+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "world_gold",
       "status": "success",
-      "started_at": "2026-12-25T07:40:13+00:00",
+      "started_at": "2026-12-25T19:19:35+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "usd_lkr",
       "status": "success",
-      "started_at": "2026-12-25T07:40:15+00:00",
+      "started_at": "2026-12-25T19:19:37+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "dealer_prices",
       "status": "success",
-      "started_at": "2026-12-25T07:40:16+00:00",
+      "started_at": "2026-12-25T19:19:38+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "shop_prices",
       "status": "success",
-      "started_at": "2026-12-25T07:40:18+00:00",
+      "started_at": "2026-12-25T19:19:40+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "backtest",
       "status": "success",
-      "started_at": "2026-12-25T07:40:20+00:00",
+      "started_at": "2026-12-25T19:19:42+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "market_model",
       "status": "success",
-      "started_at": "2026-12-25T07:40:21+00:00",
+      "started_at": "2026-12-25T19:19:44+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "export",
       "status": "success",
-      "started_at": "2026-12-25T07:40:49+00:00",
+      "started_at": "2026-12-25T19:20:08+00:00",
       "return_code": 0,
       "error": null
     },
     {
       "name": "datasets",
       "status": "success",
-      "started_at": "2026-12-25T07:40:50+00:00",
+      "started_at": "2026-12-25T19:20:09+00:00",
       "return_code": 0,
       "error": null
     }
@@ -116,8 +116,8 @@
     "dealer_quotes": {
       "latest_date": "2026-12-19",
       "age_days": 6,
-      "observed_at": "2026-12-25T07:40:18+00:00",
-      "fetched_at": "2026-12-25T07:40:20+00:00",
+      "observed_at": "2026-12-25T19:19:40+00:00",
+      "fetched_at": "2026-12-25T19:19:42+00:00",
       "rows": 2,
       "source": "Published Sri Lankan dealer feed",
       "freshness": {

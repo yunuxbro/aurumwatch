@@ -19,31 +19,16 @@
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
-    "rate_date": "2026-12-24",
-    "age_days": 1,
-    "working_days_old": 1,
-    "price_lkr_per_8g": 316716.0,
-    "quote_count": 4,
+    "rate_date": "2026-12-25",
+    "age_days": 0,
+    "working_days_old": 0,
+    "price_lkr_per_8g": 316968.0,
+    "quote_count": 1,
     "institutions": [
       {
         "name": "CMB Gold",
-        "price_lkr_per_8g": 316032.0,
+        "price_lkr_per_8g": 316968.0,
         "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
-      },
-      {
-        "name": "Ravi Jewellers",
-        "price_lkr_per_8g": 317400.0,
-        "source_url": "https://ravijewellers.lk/"
-      },
-      {
-        "name": "Vilva Gold",
-        "price_lkr_per_8g": 316000.0,
-        "source_url": "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
-      },
-      {
-        "name": "Vogue Jewellers",
-        "price_lkr_per_8g": 317500.0,
-        "source_url": "https://www.voguejewellers.com/today-gold-rate/"
       }
     ]
   }
