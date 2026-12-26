@@ -981,12 +981,12 @@
     {
       "date": "2026-12-25",
       "dealer_price_lkr_per_8g": 316968.0,
-      "world_equivalent_lkr_per_8g": 286610.8736056324,
-      "dealer_premium": 0.10067536772954888,
+      "world_equivalent_lkr_per_8g": 277934.57622376987,
+      "dealer_premium": 0.13141507373971884,
       "gold_usd_per_oz": 3646.699951171875,
-      "usd_lkr": 333.3500061035156,
+      "usd_lkr": 323.2588195800781,
       "gold_date": "2026-12-24",
-      "fx_date": "2026-12-25",
+      "fx_date": "2026-12-24",
       "source": "Published dealer listings",
       "institutions": [
         "CMB Gold"
@@ -2056,10 +2056,10 @@
       "previous_date": "2026-12-24",
       "dealer_log_return": 0.0007953491433720927,
       "world_log_return": 0.0,
-      "rupee_log_return": 0.030739706010168972,
-      "dealer_premium_log_return": -0.02994435686679688,
+      "rupee_log_return": 0.0,
+      "dealer_premium_log_return": 0.0007953491433720927,
       "dealer_price_lkr_per_8g": 316968.0,
-      "world_equivalent_lkr_per_8g": 286610.8736056324,
+      "world_equivalent_lkr_per_8g": 277934.57622376987,
       "source": "Published dealer listings",
       "institutions": [
         "CMB Gold"
@@ -2068,7 +2068,7 @@
         "https://cmbgold.lk/gold-price-sri-lanka"
       ],
       "gold_date": "2026-12-24",
-      "fx_date": "2026-12-25"
+      "fx_date": "2026-12-24"
     }
   ],
   "suppressed_moves": [],

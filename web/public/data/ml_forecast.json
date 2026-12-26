@@ -145,7 +145,7 @@
         "price_mape_percent": 3.2452823824829613
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.002160340697157827,
+      "forecast_log_return": 0.0021603406971578273,
       "forecast_change_percent": 0.2162675914440637,
       "forecast_lkr_per_8g": 278535.6586375591
     },
