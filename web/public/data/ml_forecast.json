@@ -139,13 +139,13 @@
         202.84751354776972
       ],
       "holdout": {
-        "mae_bps": 326.0052466047847,
+        "mae_bps": 326.00524660478476,
         "rmse_bps": 427.56241908793464,
         "directional_accuracy": 0.5219399538106235,
         "price_mape_percent": 3.2452823824829613
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.0021603406971578273,
+      "forecast_log_return": 0.002160340697157837,
       "forecast_change_percent": 0.2162675914440637,
       "forecast_lkr_per_8g": 278535.6586375591
     },
@@ -155,13 +155,13 @@
       "params": {
         "alpha": 100.0
       },
-      "walk_forward_mae_bps": 241.30702266482763,
+      "walk_forward_mae_bps": 241.30702266482757,
       "walk_forward_fold_mae_bps": [
         160.15888570044416,
         253.12512543733553,
         195.90871617697292,
         392.8870659007728,
-        204.45532010861274
+        204.45532010861268
       ],
       "holdout": {
         "mae_bps": 327.0613678269543,
@@ -170,7 +170,7 @@
         "price_mape_percent": 3.2543494913308977
       },
       "beats_no_change_holdout": false,
-      "forecast_log_return": 0.0014270573675241823,
+      "forecast_log_return": 0.001427057367524211,
       "forecast_change_percent": 0.14280760984275442,
       "forecast_lkr_per_8g": 278331.4879490014
     }

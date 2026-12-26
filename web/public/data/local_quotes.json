@@ -1739,7 +1739,8 @@
       "CMB Gold"
     ],
     "source_urls": [
-      "https://cmbgold.lk/gold-price-sri-lanka"
+      "https://cmbgold.lk/gold-price-sri-lanka",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
     ],
     "quote_count": 1
   },
@@ -1753,7 +1754,22 @@
       "CMB Gold"
     ],
     "source_urls": [
-      "https://cmbgold.lk/gold-price-sri-lanka"
+      "https://cmbgold.lk/gold-price-sri-lanka",
+      "https://www.cmbgold.lk/srilanka-gold-price-today"
+    ],
+    "quote_count": 1
+  },
+  {
+    "date": "2026-12-26",
+    "karat": 22,
+    "price_lkr_per_8g": 317400.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://ravijewellers.lk/"
     ],
     "quote_count": 1
   }

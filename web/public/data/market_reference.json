@@ -19,16 +19,16 @@
   "dealer_reference": {
     "status": "current",
     "source": "Published Sri Lankan dealer rates",
-    "rate_date": "2026-12-25",
-    "age_days": 1,
+    "rate_date": "2026-12-26",
+    "age_days": 0,
     "working_days_old": 0,
-    "price_lkr_per_8g": 316968.0,
+    "price_lkr_per_8g": 317400.0,
     "quote_count": 1,
     "institutions": [
       {
-        "name": "CMB Gold",
-        "price_lkr_per_8g": 316968.0,
-        "source_url": "https://cmbgold.lk/gold-price-sri-lanka"
+        "name": "Ravi Jewellers",
+        "price_lkr_per_8g": 317400.0,
+        "source_url": "https://ravijewellers.lk/"
       }
     ]
   }
