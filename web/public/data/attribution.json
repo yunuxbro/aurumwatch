@@ -958,9 +958,9 @@
     {
       "date": "2026-12-24",
       "dealer_price_lkr_per_8g": 316716.0,
-      "world_equivalent_lkr_per_8g": 277934.57622376987,
-      "dealer_premium": 0.13061972459634674,
-      "gold_usd_per_oz": 3646.699951171875,
+      "world_equivalent_lkr_per_8g": 278300.4137082795,
+      "dealer_premium": 0.12930431818041832,
+      "gold_usd_per_oz": 3651.5,
       "usd_lkr": 323.2588195800781,
       "gold_date": "2026-12-24",
       "fx_date": "2026-12-24",
@@ -981,9 +981,9 @@
     {
       "date": "2026-12-25",
       "dealer_price_lkr_per_8g": 316968.0,
-      "world_equivalent_lkr_per_8g": 277934.57622376987,
-      "dealer_premium": 0.13141507373971884,
-      "gold_usd_per_oz": 3646.699951171875,
+      "world_equivalent_lkr_per_8g": 278300.4137082795,
+      "dealer_premium": 0.1300996673237904,
+      "gold_usd_per_oz": 3651.5,
       "usd_lkr": 323.2588195800781,
       "gold_date": "2026-12-24",
       "fx_date": "2026-12-24",
@@ -999,12 +999,12 @@
     {
       "date": "2026-12-26",
       "dealer_price_lkr_per_8g": 317400.0,
-      "world_equivalent_lkr_per_8g": 286180.97879783594,
-      "dealer_premium": 0.10353840440209794,
-      "gold_usd_per_oz": 3646.699951171875,
-      "usd_lkr": 332.8500061035156,
+      "world_equivalent_lkr_per_8g": 278300.4137082795,
+      "dealer_premium": 0.13146165300648605,
+      "gold_usd_per_oz": 3651.5,
+      "usd_lkr": 323.2588195800781,
       "gold_date": "2026-12-24",
-      "fx_date": "2026-12-26",
+      "fx_date": "2026-12-24",
       "source": "Published dealer listings",
       "institutions": [
         "Ravi Jewellers"
@@ -2048,11 +2048,11 @@
       "date": "2026-12-24",
       "previous_date": "2026-12-22",
       "dealer_log_return": 0.0029027045869831625,
-      "world_log_return": 0.010863052052586695,
+      "world_log_return": 0.012178458468515186,
       "rupee_log_return": 0.00037268999559511925,
-      "dealer_premium_log_return": -0.008333037461198652,
+      "dealer_premium_log_return": -0.009648443877127143,
       "dealer_price_lkr_per_8g": 316716.0,
-      "world_equivalent_lkr_per_8g": 277934.57622376987,
+      "world_equivalent_lkr_per_8g": 278300.4137082795,
       "source": "Published dealer listings",
       "institutions": [
         "CMB Gold",
@@ -2077,7 +2077,7 @@
       "rupee_log_return": 0.0,
       "dealer_premium_log_return": 0.0007953491433720927,
       "dealer_price_lkr_per_8g": 316968.0,
-      "world_equivalent_lkr_per_8g": 277934.57622376987,
+      "world_equivalent_lkr_per_8g": 278300.4137082795,
       "source": "Published dealer listings",
       "institutions": [
         "CMB Gold"
@@ -2094,10 +2094,10 @@
       "previous_date": "2026-12-25",
       "dealer_log_return": 0.0013619856826956322,
       "world_log_return": 0.0,
-      "rupee_log_return": 0.029238655020316855,
-      "dealer_premium_log_return": -0.027876669337621222,
+      "rupee_log_return": 0.0,
+      "dealer_premium_log_return": 0.0013619856826956322,
       "dealer_price_lkr_per_8g": 317400.0,
-      "world_equivalent_lkr_per_8g": 286180.97879783594,
+      "world_equivalent_lkr_per_8g": 278300.4137082795,
       "source": "Published dealer listings",
       "institutions": [
         "Ravi Jewellers"
@@ -2106,7 +2106,7 @@
         "https://ravijewellers.lk/"
       ],
       "gold_date": "2026-12-24",
-      "fx_date": "2026-12-26"
+      "fx_date": "2026-12-24"
     }
   ],
   "suppressed_moves": [],

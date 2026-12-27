@@ -4,12 +4,12 @@
     "pending_forecasts": 8,
     "interval_hit_rate": 0.9090909090909091,
     "live_mae_bps": {
-      "historical_drift": 397.07905084407435,
-      "gradient_boosting": 410.9127576842512,
-      "no_change": 346.86540563090244,
-      "random_forest": 393.9379323821809,
-      "ensemble": 388.96342278861425,
-      "ridge": 362.03957829941174
+      "historical_drift": 395.88322682959404,
+      "gradient_boosting": 409.7169336697709,
+      "no_change": 345.66958161642214,
+      "random_forest": 392.7421083677007,
+      "ensemble": 387.767598774134,
+      "ridge": 360.84375428493144
     }
   },
   "entries": [
@@ -249,7 +249,7 @@
       ],
       "horizon": 7,
       "actual_date": "2026-12-24",
-      "actual_lkr_per_8g": 277934.5762237698
+      "actual_lkr_per_8g": 278300.4137082795
     },
     {
       "made_on": "2026-12-16",
@@ -361,19 +361,19 @@
     },
     {
       "made_on": "2026-12-24",
-      "base_lkr_per_8g": 277934.5762237697,
+      "base_lkr_per_8g": 278300.4137082799,
       "champion": "historical_drift",
       "forecasts_lkr_per_8g": {
-        "historical_drift": 279316.12026964844,
-        "no_change": 277934.5762237697,
-        "gradient_boosting": 279715.6479037678,
-        "random_forest": 277564.1057193555,
-        "ensemble": 278535.6586375591,
-        "ridge": 278331.4879490014
+        "historical_drift": 279683.9038512295,
+        "no_change": 278300.4137082799,
+        "gradient_boosting": 280083.8297629578,
+        "random_forest": 277926.63482417114,
+        "ensemble": 278895.95956610446,
+        "ridge": 278681.7073654527
       },
       "interval_lkr_per_8g": [
-        265623.21702762804,
-        294687.5533916285
+        265948.2278741413,
+        295104.83552745683
       ],
       "horizon": 7
     }
