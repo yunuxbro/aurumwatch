@@ -1,7 +1,7 @@
 {
   "status": "available",
   "source": "Published Sri Lankan dealer feed",
-  "last_fetched_at": "2026-12-27T14:38:08+00:00",
+  "last_fetched_at": "2026-12-28T08:06:37+00:00",
   "rows": [
     {
       "institution": "CMB Gold",
@@ -753,10 +753,10 @@
       "side": "listed",
       "unit": "pawn_8g",
       "unit_label": "per 8 g",
-      "price_lkr": 317500.0,
+      "price_lkr": 316000.0,
       "currency": "LKR",
-      "rate_date": "2026-12-24",
-      "observed_at": "2026-12-27T14:38:06+00:00",
+      "rate_date": "2026-12-28",
+      "observed_at": "2026-12-28T08:06:37+00:00",
       "source_url": "https://www.voguejewellers.com/today-gold-rate/"
     }
   ]
