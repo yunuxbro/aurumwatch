@@ -1822,5 +1822,19 @@
       "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka"
     ],
     "quote_count": 2
+  },
+  {
+    "date": "2026-12-29",
+    "karat": 22,
+    "price_lkr_per_8g": 315600.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Ravi Jewellers"
+    ],
+    "source_urls": [
+      "https://ravijewellers.lk/"
+    ],
+    "quote_count": 1
   }
 ]
