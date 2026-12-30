@@ -1056,10 +1056,10 @@
     {
       "date": "2026-12-29",
       "dealer_price_lkr_per_8g": 315600.0,
-      "world_equivalent_lkr_per_8g": 279767.7436718258,
-      "dealer_premium": 0.12051581690341351,
-      "gold_usd_per_oz": 3554.300048828125,
-      "usd_lkr": 333.8500061035156,
+      "world_equivalent_lkr_per_8g": 272412.1349507689,
+      "dealer_premium": 0.14715946741118735,
+      "gold_usd_per_oz": 3564.199951171875,
+      "usd_lkr": 324.1695556640625,
       "gold_date": "2026-12-29",
       "fx_date": "2026-12-29",
       "source": "Published dealer listings",
@@ -1068,6 +1068,23 @@
       ],
       "source_urls": [
         "https://ravijewellers.lk/"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "dealer_price_lkr_per_8g": 314000.0,
+      "world_equivalent_lkr_per_8g": 281004.3301817777,
+      "dealer_premium": 0.11102290679367322,
+      "gold_usd_per_oz": 3568.300048828125,
+      "usd_lkr": 334.010009765625,
+      "gold_date": "2026-12-30",
+      "fx_date": "2026-12-30",
+      "source": "Published dealer listings",
+      "institutions": [
+        "Vogue Jewellers"
+      ],
+      "source_urls": [
+        "https://www.voguejewellers.com/today-gold-rate/"
       ]
     }
   ],
@@ -2213,11 +2230,11 @@
       "date": "2026-12-29",
       "previous_date": "2026-12-28",
       "dealer_log_return": -0.0006335128498236031,
-      "world_log_return": -0.01363646129514968,
-      "rupee_log_return": 0.03200695606903493,
-      "dealer_premium_log_return": -0.019004007623708852,
+      "world_log_return": -0.010855002075844614,
+      "rupee_log_return": 0.0025818463419559684,
+      "dealer_premium_log_return": 0.007639642884065042,
       "dealer_price_lkr_per_8g": 315600.0,
-      "world_equivalent_lkr_per_8g": 279767.7436718258,
+      "world_equivalent_lkr_per_8g": 272412.1349507689,
       "source": "Published dealer listings",
       "institutions": [
         "Ravi Jewellers"
@@ -2227,6 +2244,25 @@
       ],
       "gold_date": "2026-12-29",
       "fx_date": "2026-12-29"
+    },
+    {
+      "date": "2026-12-30",
+      "previous_date": "2026-12-29",
+      "dealer_log_return": -0.0050826030634656405,
+      "world_log_return": 0.0011496945272695476,
+      "rupee_log_return": 0.02990426302677872,
+      "dealer_premium_log_return": -0.036136560617513906,
+      "dealer_price_lkr_per_8g": 314000.0,
+      "world_equivalent_lkr_per_8g": 281004.3301817777,
+      "source": "Published dealer listings",
+      "institutions": [
+        "Vogue Jewellers"
+      ],
+      "source_urls": [
+        "https://www.voguejewellers.com/today-gold-rate/"
+      ],
+      "gold_date": "2026-12-30",
+      "fx_date": "2026-12-30"
     }
   ],
   "suppressed_moves": [],

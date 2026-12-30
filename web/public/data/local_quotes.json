@@ -1836,5 +1836,19 @@
       "https://ravijewellers.lk/"
     ],
     "quote_count": 1
+  },
+  {
+    "date": "2026-12-30",
+    "karat": 22,
+    "price_lkr_per_8g": 314000.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "Vogue Jewellers"
+    ],
+    "source_urls": [
+      "https://www.voguejewellers.com/today-gold-rate/"
+    ],
+    "quote_count": 1
   }
 ]
