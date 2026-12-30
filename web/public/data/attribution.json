@@ -1072,18 +1072,24 @@
     },
     {
       "date": "2026-12-30",
-      "dealer_price_lkr_per_8g": 314000.0,
-      "world_equivalent_lkr_per_8g": 281004.3301817777,
-      "dealer_premium": 0.11102290679367322,
-      "gold_usd_per_oz": 3568.300048828125,
+      "dealer_price_lkr_per_8g": 313512.0,
+      "world_equivalent_lkr_per_8g": 278759.949580205,
+      "dealer_premium": 0.11748662115376973,
+      "gold_usd_per_oz": 3539.800048828125,
       "usd_lkr": 334.010009765625,
       "gold_date": "2026-12-30",
       "fx_date": "2026-12-30",
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
+        "Ravi Jewellers",
+        "Vilva Gold",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka",
+        "https://ravijewellers.lk/",
+        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
         "https://www.voguejewellers.com/today-gold-rate/"
       ]
     }
@@ -2248,17 +2254,23 @@
     {
       "date": "2026-12-30",
       "previous_date": "2026-12-29",
-      "dealer_log_return": -0.0050826030634656405,
-      "world_log_return": 0.0011496945272695476,
+      "dealer_log_return": -0.00663795211934648,
+      "world_log_return": -0.006869368888707562,
       "rupee_log_return": 0.02990426302677872,
-      "dealer_premium_log_return": -0.036136560617513906,
-      "dealer_price_lkr_per_8g": 314000.0,
-      "world_equivalent_lkr_per_8g": 281004.3301817777,
+      "dealer_premium_log_return": -0.029672846257417635,
+      "dealer_price_lkr_per_8g": 313512.0,
+      "world_equivalent_lkr_per_8g": 278759.949580205,
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
+        "Ravi Jewellers",
+        "Vilva Gold",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka",
+        "https://ravijewellers.lk/",
+        "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
         "https://www.voguejewellers.com/today-gold-rate/"
       ],
       "gold_date": "2026-12-30",
