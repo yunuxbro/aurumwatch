@@ -1095,18 +1095,22 @@
     },
     {
       "date": "2026-12-31",
-      "dealer_price_lkr_per_8g": 313000.0,
-      "world_equivalent_lkr_per_8g": 282086.60778103775,
-      "dealer_premium": 0.1039890469627558,
-      "gold_usd_per_oz": 3581.39990234375,
-      "usd_lkr": 334.07000732421875,
+      "dealer_price_lkr_per_8g": 312800.0,
+      "world_equivalent_lkr_per_8g": 282599.1525819969,
+      "dealer_premium": 0.10153453707350124,
+      "gold_usd_per_oz": 3587.800048828125,
+      "usd_lkr": 334.0799865722656,
       "gold_date": "2026-12-31",
       "fx_date": "2026-12-31",
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
+        "Ravi Jewellers",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka",
+        "https://ravijewellers.lk/",
         "https://www.voguejewellers.com/today-gold-rate/"
       ]
     }
@@ -2296,17 +2300,21 @@
     {
       "date": "2026-12-31",
       "previous_date": "2026-12-30",
-      "dealer_log_return": -0.0016344463122184294,
-      "world_log_return": 0.013436549216248053,
-      "rupee_log_return": 0.03069786132432774,
-      "dealer_premium_log_return": -0.04576885685279422,
-      "dealer_price_lkr_per_8g": 313000.0,
-      "world_equivalent_lkr_per_8g": 282086.60778103775,
+      "dealer_log_return": -0.002273628181216125,
+      "world_log_return": 0.015222005955687264,
+      "rupee_log_return": 0.03072773260514432,
+      "dealer_premium_log_return": -0.04822336674204771,
+      "dealer_price_lkr_per_8g": 312800.0,
+      "world_equivalent_lkr_per_8g": 282599.1525819969,
       "source": "Published dealer listings",
       "institutions": [
+        "CMB Gold",
+        "Ravi Jewellers",
         "Vogue Jewellers"
       ],
       "source_urls": [
+        "https://cmbgold.lk/gold-price-sri-lanka",
+        "https://ravijewellers.lk/",
         "https://www.voguejewellers.com/today-gold-rate/"
       ],
       "gold_date": "2026-12-31",

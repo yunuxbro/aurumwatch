@@ -1876,14 +1876,32 @@
   {
     "date": "2026-12-31",
     "karat": 22,
-    "price_lkr_per_8g": 313000.0,
+    "price_lkr_per_8g": 312800.0,
     "source_type": "dealer",
     "source": "Published dealer listings",
     "contributors": [
+      "CMB Gold",
+      "Ravi Jewellers",
       "Vogue Jewellers"
     ],
     "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka",
+      "https://ravijewellers.lk/",
       "https://www.voguejewellers.com/today-gold-rate/"
+    ],
+    "quote_count": 3
+  },
+  {
+    "date": "2026-12-31",
+    "karat": 24,
+    "price_lkr_per_8g": 340680.0,
+    "source_type": "dealer",
+    "source": "Published dealer listings",
+    "contributors": [
+      "CMB Gold"
+    ],
+    "source_urls": [
+      "https://cmbgold.lk/gold-price-sri-lanka"
     ],
     "quote_count": 1
   }
