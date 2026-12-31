@@ -1073,10 +1073,10 @@
     {
       "date": "2026-12-30",
       "dealer_price_lkr_per_8g": 313512.0,
-      "world_equivalent_lkr_per_8g": 278759.949580205,
-      "dealer_premium": 0.11748662115376973,
-      "gold_usd_per_oz": 3539.800048828125,
-      "usd_lkr": 334.010009765625,
+      "world_equivalent_lkr_per_8g": 269907.6147995896,
+      "dealer_premium": 0.14975790381554965,
+      "gold_usd_per_oz": 3533.60009765625,
+      "usd_lkr": 323.9705810546875,
       "gold_date": "2026-12-30",
       "fx_date": "2026-12-30",
       "source": "Published dealer listings",
@@ -1090,6 +1090,23 @@
         "https://cmbgold.lk/gold-price-sri-lanka",
         "https://ravijewellers.lk/",
         "https://vilvagoldbuyer.lk/gold-price-today-in-sri-lanka",
+        "https://www.voguejewellers.com/today-gold-rate/"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "dealer_price_lkr_per_8g": 313000.0,
+      "world_equivalent_lkr_per_8g": 282086.60778103775,
+      "dealer_premium": 0.1039890469627558,
+      "gold_usd_per_oz": 3581.39990234375,
+      "usd_lkr": 334.07000732421875,
+      "gold_date": "2026-12-31",
+      "fx_date": "2026-12-31",
+      "source": "Published dealer listings",
+      "institutions": [
+        "Vogue Jewellers"
+      ],
+      "source_urls": [
         "https://www.voguejewellers.com/today-gold-rate/"
       ]
     }
@@ -2255,11 +2272,11 @@
       "date": "2026-12-30",
       "previous_date": "2026-12-29",
       "dealer_log_return": -0.00663795211934648,
-      "world_log_return": -0.006869368888707562,
-      "rupee_log_return": 0.02990426302677872,
-      "dealer_premium_log_return": -0.029672846257417635,
+      "world_log_return": -0.008622402120603969,
+      "rupee_log_return": -0.0006139864031043673,
+      "dealer_premium_log_return": 0.0025984364043618573,
       "dealer_price_lkr_per_8g": 313512.0,
-      "world_equivalent_lkr_per_8g": 278759.949580205,
+      "world_equivalent_lkr_per_8g": 269907.6147995896,
       "source": "Published dealer listings",
       "institutions": [
         "CMB Gold",
@@ -2275,6 +2292,25 @@
       ],
       "gold_date": "2026-12-30",
       "fx_date": "2026-12-30"
+    },
+    {
+      "date": "2026-12-31",
+      "previous_date": "2026-12-30",
+      "dealer_log_return": -0.0016344463122184294,
+      "world_log_return": 0.013436549216248053,
+      "rupee_log_return": 0.03069786132432774,
+      "dealer_premium_log_return": -0.04576885685279422,
+      "dealer_price_lkr_per_8g": 313000.0,
+      "world_equivalent_lkr_per_8g": 282086.60778103775,
+      "source": "Published dealer listings",
+      "institutions": [
+        "Vogue Jewellers"
+      ],
+      "source_urls": [
+        "https://www.voguejewellers.com/today-gold-rate/"
+      ],
+      "gold_date": "2026-12-31",
+      "fx_date": "2026-12-31"
     }
   ],
   "suppressed_moves": [],
